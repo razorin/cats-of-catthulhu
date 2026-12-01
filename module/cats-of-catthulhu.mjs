@@ -134,3 +134,60 @@ Hooks.on("updateActor", (actor) => {
     CatthulhuGMAssistant._instance.render();
   }
 });
+
+/**
+ * Integración nativa con Dice So Nice!
+ * Registra los Dados de Gato (dg y d6) con las caras oficiales del Nekonomicón
+ * (1-2 Gatito Triste en rosa-ciruela, 3-6 Gatito Feliz en dorado ojo de gato) y sus bump maps.
+ */
+Hooks.once("diceSoNiceReady", async (dice3d) => {
+  try {
+    dice3d.addSystem(
+      { id: CATTHULHU.SYSTEM_ID, name: "Cats of Catthulhu (Dados de Gato)" },
+      "preferred"
+    );
+
+    await dice3d.addColorset(
+      {
+        name: "catthulhu-abyssal",
+        description: "Cats of Catthulhu — Abisal y Oro",
+        category: "Cats of Catthulhu",
+        foreground: "#f2e963",
+        background: "#143c42",
+        outline: "#0a1b1e",
+        edge: "#0a1b1e",
+        texture: "none",
+        material: "plastic",
+      },
+      "preferred"
+    );
+
+    const labels = CATTHULHU.DICE_3D.faces;
+    const bumpMaps = CATTHULHU.DICE_3D.bumps;
+
+    // Dado nativo de Gato (dg -> 2dg, 3dg, 1dg)
+    dice3d.addDicePreset(
+      {
+        type: "dg",
+        labels,
+        bumpMaps,
+        system: CATTHULHU.SYSTEM_ID,
+        colorset: "catthulhu-abyssal",
+      },
+      "d6"
+    );
+
+    // También disponible como preset para d6 estándar
+    dice3d.addDicePreset({
+      type: "d6",
+      labels,
+      bumpMaps,
+      system: CATTHULHU.SYSTEM_ID,
+      colorset: "catthulhu-abyssal",
+    });
+
+    console.log("Cats of Catthulhu | Preset 3D de Dados de Gato registrado en Dice So Nice!");
+  } catch (err) {
+    console.warn("Cats of Catthulhu | No se pudo registrar el preset 3D en Dice So Nice!", err);
+  }
+});

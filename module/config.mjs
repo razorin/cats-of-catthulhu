@@ -25,6 +25,25 @@ export const CATTHULHU = {
     mouth: "systems/cats-of-catthulhu/assets/icons/mouth.svg",
   },
 
+  DICE_3D: {
+    faces: [
+      "systems/cats-of-catthulhu/assets/dice/dsn-face-1.png",
+      "systems/cats-of-catthulhu/assets/dice/dsn-face-2.png",
+      "systems/cats-of-catthulhu/assets/dice/dsn-face-3.png",
+      "systems/cats-of-catthulhu/assets/dice/dsn-face-4.png",
+      "systems/cats-of-catthulhu/assets/dice/dsn-face-5.png",
+      "systems/cats-of-catthulhu/assets/dice/dsn-face-6.png",
+    ],
+    bumps: [
+      "systems/cats-of-catthulhu/assets/dice/dsn-bump-1.png",
+      "systems/cats-of-catthulhu/assets/dice/dsn-bump-2.png",
+      "systems/cats-of-catthulhu/assets/dice/dsn-bump-3.png",
+      "systems/cats-of-catthulhu/assets/dice/dsn-bump-4.png",
+      "systems/cats-of-catthulhu/assets/dice/dsn-bump-5.png",
+      "systems/cats-of-catthulhu/assets/dice/dsn-bump-6.png",
+    ],
+  },
+
   DIFICULTADES: {
     facil: {
       id: "facil",

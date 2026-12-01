@@ -33,24 +33,6 @@ export function registerSystemSettings() {
     default: true,
   });
 
-  game.settings.register(ns, "ruleScentMarking", {
-    name: "CATTHULHU.Settings.RuleScentMarking.Name",
-    hint: "CATTHULHU.Settings.RuleScentMarking.Hint",
-    scope: "world",
-    config: true,
-    type: Boolean,
-    default: true,
-  });
-
-  game.settings.register(ns, "ruleOneThing", {
-    name: "CATTHULHU.Settings.RuleOneThing.Name",
-    hint: "CATTHULHU.Settings.RuleOneThing.Hint",
-    scope: "world",
-    config: true,
-    type: Boolean,
-    default: true,
-  });
-
   game.settings.register(ns, "showDiceNumbers", {
     name: "CATTHULHU.Settings.ShowDiceNumbers.Name",
     hint: "CATTHULHU.Settings.ShowDiceNumbers.Hint",

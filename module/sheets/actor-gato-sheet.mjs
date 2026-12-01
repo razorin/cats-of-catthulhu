@@ -43,7 +43,6 @@ export class CatthulhuGatoSheet extends api.HandlebarsApplicationMixin(sheets.Ac
       openItem: this._onOpenItem,
       deleteItem: this._onDeleteItem,
       createItem: this._onCreateItem,
-      clearScents: this._onClearScents,
       reviveCat: this._onReviveCat,
     },
   };
@@ -146,8 +145,6 @@ export class CatthulhuGatoSheet extends api.HandlebarsApplicationMixin(sheets.Ac
       woundStateLabel: game.i18n.localize(system.estadoHeridaLabel),
       woundStateDesc: game.i18n.localize(system.estadoHeridaDesc),
       canPettingCure: getSetting("rulePettingCure", true) && system.chuches.value === 0,
-      showScentMarking: getSetting("ruleScentMarking", true),
-      showOneThing: getSetting("ruleOneThing", true),
       estilosVidaOptions: Object.fromEntries(
         Object.entries(CATTHULHU.ESTILOS_VIDA).map(([k, v]) => [k, game.i18n.localize(v.label)])
       ),
@@ -411,15 +408,6 @@ export class CatthulhuGatoSheet extends api.HandlebarsApplicationMixin(sheets.Ac
       },
     ]);
     created?.sheet?.render({ force: true });
-  }
-
-  static async _onClearScents() {
-    await this.actor.update({
-      "system.marcado.cosa1": "",
-      "system.marcado.cosa2": "",
-      "system.marcado.cosa3": "",
-      "system.marcado.glandulasVacias": false,
-    });
   }
 
   static async _onReviveCat() {

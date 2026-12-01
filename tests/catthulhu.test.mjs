@@ -51,11 +51,18 @@ test("system.json es válido y sus rutas principales existen", async () => {
   }
 });
 
-test("todos los iconos de CATTHULHU.ICONS existen en disco", async () => {
+test("todos los iconos y texturas 3D de Dados de Gato existen en disco", async () => {
   for (const [key, relPath] of Object.entries(CATTHULHU.ICONS)) {
     const local = relPath.replace(/^systems\/cats-of-catthulhu\//, "");
     await fs.access(path.join(ROOT, local));
     assert.ok(local.endsWith(".svg"), `Icono ${key} debería ser SVG`);
+  }
+  assert.equal(CATTHULHU.DICE_3D.faces.length, 6);
+  assert.equal(CATTHULHU.DICE_3D.bumps.length, 6);
+  for (const relPath of [...CATTHULHU.DICE_3D.faces, ...CATTHULHU.DICE_3D.bumps]) {
+    const local = relPath.replace(/^systems\/cats-of-catthulhu\//, "");
+    await fs.access(path.join(ROOT, local));
+    assert.ok(local.endsWith(".png"), `Textura 3D debería ser PNG: ${relPath}`);
   }
 });
 

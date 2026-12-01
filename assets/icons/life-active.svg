@@ -1,11 +1,17 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 36 36">
-  <!-- Corazón con orejitas de gato (Vida activa) -->
-  <path d="M18 32.5 C16.4 31.2, 4.2 22.8, 4.2 14.2 C4.2 10.0, 6.8 7.0, 10.4 6.6 L8.8 2.2 L15.0 6.8 C16.2 7.4, 17.2 8.2, 18 9.2 C18.8 8.2, 19.8 7.4, 21.0 6.8 L27.2 2.2 L25.6 6.6 C29.2 7.0, 31.8 10.0, 31.8 14.2 C31.8 22.8, 19.6 31.2, 18 32.5 Z" fill="#e5dc4d" stroke="#10181a" stroke-width="1.6" stroke-linejoin="round"/>
-  <!-- Brillo sutil superior -->
-  <path d="M9.6 12.2 C9.6 10.5, 10.8 9.6, 12.4 9.6" fill="none" stroke="#fff8b8" stroke-width="1.4" stroke-linecap="round"/>
-  <!-- Carita felina minimalista -->
-  <circle cx="13.6" cy="16.2" r="1.5" fill="#10181a"/>
-  <circle cx="22.4" cy="16.2" r="1.5" fill="#10181a"/>
-  <path d="M16.5 18.8 L19.5 18.8 L18 20.5 Z" fill="#10181a"/>
-  <path d="M15.2 22.0 Q18 23.9 20.8 22.0" fill="none" stroke="#10181a" stroke-width="1.4" stroke-linecap="round"/>
+  <!-- Medallón oscuro abisal -->
+  <circle cx="18" cy="18" r="16.5" fill="#0f2327" stroke="#c8be38" stroke-width="1.5"/>
+  <!-- Contorno almendrado del ojo felino con comisura puntiaguda -->
+  <path d="M4.5 18.5 C8.5 11.2, 13.5 9.2, 18.5 9.6 C24.0 10.0, 28.5 13.2, 31.8 18.0 C28.2 24.4, 23.2 26.8, 17.8 26.6 C12.4 26.4, 8.2 23.6, 4.5 18.5 Z" fill="#17383d" stroke="#081012" stroke-width="1.4" stroke-linejoin="round"/>
+  <!-- Iris circular dorado luminoso (clave visual de ojo) -->
+  <circle cx="18.2" cy="18.1" r="7.4" fill="#ebe250" stroke="#9e8f1c" stroke-width="1.1"/>
+  <!-- Halo interno más cálido del iris -->
+  <circle cx="18.2" cy="18.1" r="5.6" fill="#f7ef7a"/>
+  <!-- Pupila vertical felina centrada DENTRO del iris (no parte el icono en 2) -->
+  <path d="M18.2 12.1 C19.8 14.8, 19.8 21.4, 18.2 24.1 C16.6 21.4, 16.6 14.8, 18.2 12.1 Z" fill="#0c1214"/>
+  <!-- Doble brillo especular blanco (hace que el cerebro lo lea al instante como OJO) -->
+  <circle cx="15.3" cy="15.0" r="1.9" fill="#ffffff"/>
+  <circle cx="21.0" cy="20.6" r="0.95" fill="#ffffff" opacity="0.85"/>
+  <!-- Párpado superior grueso (enmarca el ojo felino) -->
+  <path d="M4.2 18.6 C8.4 10.6, 13.5 8.6, 18.6 9.0 C24.4 9.5, 29.0 12.8, 32.2 17.8" fill="none" stroke="#eee564" stroke-width="1.6" stroke-linecap="round"/>
 </svg>

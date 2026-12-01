@@ -41,55 +41,6 @@
     {{/if}}
   </div>
 
-  {{!-- REGLAS DE PATA EN MESA: Marcado (3 cosas apestosas) y En la boca (La gegla de uma cosha) --}}
-  <div class="cat-two-col">
-    {{#if showScentMarking}}
-    <div class="cat-panel-card">
-      <div class="cat-panel-head">
-        <h3><img src="{{icons.scent}}" alt="" class="cat-inline-icon" /> {{localize "CATTHULHU.Scent.Title"}}</h3>
-        <button type="button" class="cat-btn-mini" data-action="clearScents" data-tooltip="{{localize 'CATTHULHU.Scent.ClearTooltip'}}">
-          <i class="fas fa-eraser"></i> {{localize "CATTHULHU.Scent.Clear"}}
-        </button>
-      </div>
-      <p class="cat-section-note">{{localize "CATTHULHU.Scent.Hint"}}</p>
-      <div class="cat-scent-slots">
-        <input type="text" name="system.marcado.cosa1" value="{{system.marcado.cosa1}}" placeholder="{{localize 'CATTHULHU.Scent.Slot1'}}" />
-        <input type="text" name="system.marcado.cosa2" value="{{system.marcado.cosa2}}" placeholder="{{localize 'CATTHULHU.Scent.Slot2'}}" />
-        <input type="text" name="system.marcado.cosa3" value="{{system.marcado.cosa3}}" placeholder="{{localize 'CATTHULHU.Scent.Slot3'}}" />
-      </div>
-      <label class="cat-check-row">
-        <input type="checkbox" name="system.marcado.glandulasVacias" {{checked system.marcado.glandulasVacias}} />
-        <span>{{localize "CATTHULHU.Scent.EmptyGlands"}}</span>
-      </label>
-    </div>
-    {{/if}}
-
-    {{#if showOneThing}}
-    <div class="cat-panel-card {{#if system.enBoca.activo}}is-carrying{{/if}}">
-      <div class="cat-panel-head">
-        <h3><img src="{{icons.mouth}}" alt="" class="cat-inline-icon" /> {{localize "CATTHULHU.OneThing.Title"}}</h3>
-      </div>
-      <p class="cat-section-note">{{localize "CATTHULHU.OneThing.Hint"}}</p>
-      <label class="cat-check-row">
-        <input type="checkbox" name="system.enBoca.activo" {{checked system.enBoca.activo}} />
-        <span>{{localize "CATTHULHU.OneThing.CarryingToggle"}}</span>
-      </label>
-      <input
-        type="text"
-        class="cat-mouth-input"
-        name="system.enBoca.objeto"
-        value="{{system.enBoca.objeto}}"
-        placeholder="{{localize 'CATTHULHU.OneThing.Placeholder'}}"
-      />
-      {{#if system.enBoca.activo}}
-      <div class="cat-pencil-reminder">
-        <i class="fas fa-pencil-alt"></i> {{localize "CATTHULHU.OneThing.PencilReminder"}}
-      </div>
-      {{/if}}
-    </div>
-    {{/if}}
-  </div>
-
   {{!-- HISTORIA Y NOTAS --}}
   <div class="cat-two-col">
     <div class="cat-panel-card">

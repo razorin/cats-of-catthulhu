@@ -91,6 +91,9 @@ export class CatthulhuRoller {
 
     const reroll = new Roll("1dg");
     await reroll.evaluate();
+    if (game.dice3d) {
+      await game.dice3d.showForRoll(reroll, game.user, true);
+    }
     const newValue = reroll.dice[0]?.results?.[0]?.result ?? 3;
     const oldValue = flag.values[dieIndex];
 
