@@ -1,14 +1,15 @@
 @import url("https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&family=EB+Garamond:ital,wght@0,400;0,600;0,700;1,400&family=Special+Elite&display=swap");
 
 /* ============================================================
-   CATS OF CATTHULHU — DIRECCIÓN DE ARTE ABISAL + TARJETA FELINA
-   Paleta inspirada en las portadas oficiales + El Nekonomicón
+   CATS OF CATTHULHU — TEMA OSCURO ABISAL LOVECRAFTIANO
+   Paleta fiel a las portadas oficiales (obsidiana, verde abisal,
+   dorado ojo de gato y ciruela tentáculo)
    ============================================================ */
 
 :root {
-  --cat-obsidian: #0e1416;
-  --cat-obsidian-2: #151f22;
-  --cat-obsidian-3: #1b282c;
+  --cat-obsidian: #0d1315;
+  --cat-obsidian-2: #141e21;
+  --cat-obsidian-3: #1a272b;
   --cat-abyssal: #123c42;
   --cat-abyssal-mid: #1d5c64;
   --cat-teal: #4eb8ae;
@@ -26,14 +27,6 @@
   --cat-border: rgba(78, 184, 174, 0.28);
   --cat-border-gold: rgba(216, 206, 60, 0.45);
 
-  /* Tarjeta de índice clásica (guiño editorial a pág. 32) */
-  --cat-paper: #f3ead5;
-  --cat-paper-alt: #ebe0c6;
-  --cat-paper-ink: #1b2224;
-  --cat-paper-muted: #576366;
-  --cat-rule-red: #b53a2f;
-  --cat-rule-blue: rgba(46, 156, 216, 0.34);
-
   --cat-font-display: "Cinzel", Georgia, serif;
   --cat-font-body: "EB Garamond", Georgia, serif;
   --cat-font-type: "Special Elite", "Courier New", monospace;
@@ -50,7 +43,7 @@
   background:
     radial-gradient(ellipse at 18% 0%, rgba(30, 96, 104, 0.45), transparent 55%),
     radial-gradient(ellipse at 92% 100%, rgba(92, 35, 62, 0.35), transparent 50%),
-    linear-gradient(180deg, #10181b 0%, #0c1214 100%);
+    linear-gradient(180deg, #10181b 0%, #0b1113 100%);
   border: 1px solid var(--cat-border-gold);
   box-shadow: 0 12px 36px rgba(0, 0, 0, 0.72), inset 0 0 0 1px rgba(78, 184, 174, 0.14);
 }
@@ -78,12 +71,11 @@
   overflow: hidden;
 }
 
-/* Inputs oscuros por defecto */
 .catthulhu input[type="text"],
 .catthulhu input[type="number"],
 .catthulhu select,
 .catthulhu textarea {
-  background: rgba(11, 18, 20, 0.78);
+  background: rgba(9, 15, 17, 0.84);
   border: 1px solid rgba(78, 184, 174, 0.32);
   border-radius: 5px;
   color: var(--cat-text);
@@ -125,45 +117,66 @@
 
 .cat-header-top {
   display: grid;
-  grid-template-columns: 112px 1fr;
+  grid-template-columns: 118px 1fr;
   gap: 14px;
-  align-items: start;
+  align-items: center;
 }
 
+/* Retrato oscuro abisal: ocupa 100% del marco, sin recorte/zoom ni relleno pastel */
 .cat-portrait-frame {
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  background: var(--cat-paper);
-  padding: 5px 5px 3px;
-  border-radius: 6px;
-  border: 2px solid var(--cat-gold);
-  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.5);
+  position: relative;
+  width: 118px;
+  height: 118px;
+  border-radius: 8px;
+  border: 2px solid var(--cat-border-gold);
+  background: radial-gradient(circle at 50% 45%, #163137 0%, #0a1012 100%);
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.55), inset 0 0 0 1px rgba(78, 184, 174, 0.2);
+  overflow: hidden;
   cursor: pointer;
-  transition: transform 0.16s ease, box-shadow 0.16s ease;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: border-color 0.16s ease, box-shadow 0.16s ease;
 }
 
 .cat-portrait-frame:hover {
-  transform: translateY(-1px);
-  box-shadow: 0 6px 18px rgba(216, 206, 60, 0.26);
+  border-color: var(--cat-gold-bright);
+  box-shadow: 0 6px 20px rgba(216, 206, 60, 0.28);
 }
 
 .cat-portrait-img {
-  width: 98px;
-  height: 98px;
-  object-fit: cover;
-  border-radius: 4px;
-  border: 1px solid #2b3436;
-  background: #10181a;
+  width: 100% !important;
+  height: 100% !important;
+  max-width: 100%;
+  max-height: 100%;
+  object-fit: contain !important;
+  object-position: center;
+  display: block;
+  border: none !important;
+  background: transparent;
 }
 
-.cat-portrait-caption {
-  font-family: var(--cat-font-type);
-  font-size: 9.5px;
-  color: #3c4648;
-  margin-top: 3px;
-  text-align: center;
-  line-height: 1.1;
+.cat-portrait-overlay {
+  position: absolute;
+  bottom: 5px;
+  right: 5px;
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  background: rgba(11, 18, 20, 0.85);
+  border: 1px solid var(--cat-border-gold);
+  color: var(--cat-gold-bright);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 11px;
+  opacity: 0;
+  transition: opacity 0.15s ease;
+  pointer-events: none;
+}
+
+.cat-portrait-frame:hover .cat-portrait-overlay {
+  opacity: 1;
 }
 
 .cat-header-identity {
@@ -185,8 +198,8 @@
   font-size: 22px !important;
   font-weight: 700;
   color: var(--cat-gold-bright) !important;
-  background: rgba(9, 15, 17, 0.55) !important;
-  border: 1px solid rgba(216, 206, 60, 0.28) !important;
+  background: rgba(9, 15, 17, 0.65) !important;
+  border: 1px solid rgba(216, 206, 60, 0.3) !important;
   padding: 4px 10px !important;
   letter-spacing: 0.03em;
 }
@@ -210,7 +223,8 @@
   width: 22px;
   height: 22px;
   border-radius: 50%;
-  border: none;
+  object-fit: contain;
+  border: none !important;
 }
 
 .cat-submeta-row {
@@ -255,7 +269,10 @@
   font-size: 13px;
 }
 
-/* Barra de botones principales */
+/* ============================================================
+   BOTONES GLOBALES DEL SISTEMA
+   ============================================================ */
+
 .cat-action-bar {
   display: flex;
   gap: 8px;
@@ -373,12 +390,12 @@
 .cat-resources-strip {
   margin-top: 10px;
   display: grid;
-  grid-template-columns: 1fr 1.15fr 1.35fr;
+  grid-template-columns: 1fr 1.15fr 1.4fr;
   gap: 10px;
 }
 
 .cat-resource-box {
-  background: rgba(10, 18, 20, 0.72);
+  background: rgba(10, 18, 20, 0.76);
   border: 1px solid var(--cat-border);
   border-radius: 7px;
   padding: 6px 9px;
@@ -477,12 +494,12 @@
 
 .cat-token-btn.cat-wound-btn.is-empty,
 .cat-token-btn.cat-life-btn.is-empty {
-  opacity: 0.72;
+  opacity: 0.78;
   filter: none;
 }
 
 .cat-lives-row {
-  gap: 4px;
+  gap: 5px;
 }
 
 .cat-life-btn {
@@ -565,7 +582,7 @@
 }
 
 /* ============================================================
-   CUERPO DE LA FICHA — HÍBRIDO TARJETA DE ÍNDICE + PANELES ABISALES
+   CUERPO DE LA FICHA — 100% COHESIÓN OSCURA ABISAL
    ============================================================ */
 
 .cat-ficha-grid {
@@ -575,43 +592,38 @@
   align-items: start;
 }
 
-/* Tarjeta de índice clásica contrastada (pág. 32 del Nekonomicón) */
+/* Bloque de identidad felina integrado en el tema oscuro abisal */
 .cat-index-card {
   background:
-    repeating-linear-gradient(
-      to bottom,
-      transparent 0px,
-      transparent 29px,
-      var(--cat-rule-blue) 29px,
-      var(--cat-rule-blue) 30px
-    ),
-    linear-gradient(180deg, var(--cat-paper) 0%, var(--cat-paper-alt) 100%);
-  color: var(--cat-paper-ink);
+    radial-gradient(ellipse at 0% 0%, rgba(28, 86, 94, 0.25), transparent 60%),
+    linear-gradient(180deg, rgba(16, 28, 32, 0.94) 0%, rgba(11, 19, 22, 0.97) 100%);
+  color: var(--cat-text);
   border-radius: 7px;
-  border: 2px solid var(--cat-gold);
+  border: 1px solid var(--cat-border-gold);
   box-shadow: 0 6px 20px rgba(0, 0, 0, 0.45);
   overflow: hidden;
 }
 
 .cat-index-card-header {
-  padding: 8px 12px 6px;
-  border-bottom: 2px solid var(--cat-rule-red);
+  padding: 8px 12px 7px;
+  border-bottom: 1px solid rgba(216, 206, 60, 0.32);
   text-align: center;
-  background: rgba(243, 234, 213, 0.85);
+  background: linear-gradient(90deg, rgba(16, 48, 53, 0.72), rgba(28, 17, 29, 0.65));
 }
 
 .cat-index-title {
-  font-family: var(--cat-font-type);
+  font-family: var(--cat-font-display);
   font-size: 12px;
-  color: var(--cat-rule-red);
-  letter-spacing: 0.04em;
+  font-weight: 700;
+  color: var(--cat-gold-bright);
+  letter-spacing: 0.06em;
 }
 
 .cat-index-body {
-  padding: 10px 12px 8px;
+  padding: 10px 12px 10px;
   display: flex;
   flex-direction: column;
-  gap: 8px;
+  gap: 9px;
 }
 
 .cat-ruled-row-2 {
@@ -623,35 +635,15 @@
 .cat-ruled-field {
   display: flex;
   flex-direction: column;
-  gap: 2px;
+  gap: 3px;
 }
 
 .cat-ruled-field label {
-  font-family: var(--cat-font-type);
-  font-size: 11px;
-  color: #364548;
-  letter-spacing: 0.02em;
-}
-
-.cat-index-card input[type="text"],
-.cat-index-card select {
-  background: rgba(255, 252, 244, 0.72);
-  border: 1px solid rgba(27, 34, 36, 0.25);
-  color: var(--cat-paper-ink);
-  font-family: var(--cat-font-body);
-  font-size: 14px;
-  padding: 4px 7px;
-}
-
-.cat-index-card select option {
-  background: var(--cat-paper);
-  color: var(--cat-paper-ink);
-}
-
-.cat-index-card input[type="text"]:focus,
-.cat-index-card select:focus {
-  border-color: var(--cat-abyssal-mid);
-  box-shadow: 0 0 0 2px rgba(29, 92, 100, 0.22);
+  font-family: var(--cat-font-display);
+  font-size: 10.5px;
+  color: var(--cat-gold);
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
 }
 
 .cat-ruled-checkbox {
@@ -664,30 +656,29 @@
   align-items: center;
   gap: 6px;
   font-family: var(--cat-font-body);
-  font-size: 13.5px;
-  color: var(--cat-paper-ink);
+  font-size: 14px;
+  text-transform: none;
+  letter-spacing: normal;
+  color: var(--cat-text);
   cursor: pointer;
 }
 
 .cat-field-tip {
   font-size: 11.5px;
   line-height: 1.25;
-  color: var(--cat-paper-muted);
-  font-style: italic;
-}
-
-.cat-field-tip.dark {
   color: var(--cat-text-muted);
+  font-style: italic;
 }
 
 .cat-index-divider {
   display: flex;
   align-items: center;
   gap: 8px;
-  margin-top: 2px;
-  font-family: var(--cat-font-type);
+  margin-top: 3px;
+  font-family: var(--cat-font-display);
   font-size: 11px;
-  color: var(--cat-rule-red);
+  color: var(--cat-teal);
+  letter-spacing: 0.06em;
   text-transform: uppercase;
 }
 
@@ -696,17 +687,17 @@
   content: "";
   flex: 1;
   height: 1px;
-  background: rgba(181, 58, 47, 0.4);
+  background: rgba(78, 184, 174, 0.3);
 }
 
 .cat-index-card-footer {
-  padding: 5px 10px;
-  border-top: 1px solid rgba(27, 34, 36, 0.2);
-  background: rgba(235, 224, 198, 0.88);
+  padding: 6px 10px;
+  border-top: 1px solid rgba(78, 184, 174, 0.22);
+  background: rgba(9, 15, 17, 0.75);
   text-align: center;
   font-family: var(--cat-font-type);
   font-size: 10px;
-  color: #4b5557;
+  color: var(--cat-text-muted);
 }
 
 /* Paneles abisales (Arquetipo, Trasfondo, Experiencias, Reglas de Pata) */
@@ -717,7 +708,7 @@
 }
 
 .cat-panel-card {
-  background: rgba(16, 28, 31, 0.84);
+  background: rgba(15, 27, 30, 0.88);
   border: 1px solid var(--cat-border);
   border-radius: 7px;
   padding: 10px 12px;
@@ -781,7 +772,8 @@
   height: 38px;
   border-radius: 6px;
   border: 1px solid var(--cat-border-gold);
-  object-fit: cover;
+  background: #0b1214;
+  object-fit: contain;
   flex-shrink: 0;
 }
 
@@ -929,6 +921,7 @@
   width: 28px;
   height: 28px;
   border-radius: 5px;
+  object-fit: contain;
   border: none !important;
 }
 
@@ -1120,11 +1113,12 @@
 
 .cat-creature-img,
 .cat-item-img {
-  width: 72px;
-  height: 72px;
+  width: 76px;
+  height: 76px;
   border-radius: 7px;
-  border: 2px solid var(--cat-gold);
-  object-fit: cover;
+  border: 2px solid var(--cat-border-gold);
+  background: radial-gradient(circle at 50% 45%, #163137 0%, #0a1012 100%);
+  object-fit: contain !important;
   cursor: pointer;
   flex-shrink: 0;
 }
@@ -1204,18 +1198,102 @@
 }
 
 /* ============================================================
-   DIÁLOGOS DE TIRADA Y ASISTENTE DEL DG
+   DIÁLOGOS DE TIRADA (INCLUYENDO BOTONES DE FOOTER DIALOGV2)
    ============================================================ */
 
 .catthulhu-dialog .window-content {
-  padding: 12px 14px;
+  padding: 12px 14px 14px;
   overflow-y: auto;
+  gap: 10px;
+}
+
+.catthulhu-dialog .dialog-content {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
 }
 
 .catthulhu-dialog-form {
   display: flex;
   flex-direction: column;
   gap: 10px;
+}
+
+/* Botones integrados del pie de DialogV2 (reemplaza los botones grises por defecto de Foundry) */
+.catthulhu-dialog .form-footer,
+.catthulhu-dialog footer.form-footer,
+.catthulhu-dialog .dialog-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  padding-top: 10px;
+  margin-top: 4px;
+  border-top: 1px solid rgba(78, 184, 174, 0.24);
+}
+
+.catthulhu-dialog .form-footer button,
+.catthulhu-dialog .dialog-buttons button {
+  flex: 1 1 auto;
+  min-height: 36px;
+  padding: 7px 14px;
+  border-radius: 6px;
+  border: 1px solid rgba(78, 184, 174, 0.4);
+  background: linear-gradient(135deg, rgba(22, 42, 46, 0.95) 0%, rgba(12, 22, 25, 0.98) 100%);
+  color: var(--cat-text);
+  font-family: var(--cat-font-display);
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  cursor: pointer;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.4);
+  transition: transform 0.14s ease, filter 0.14s ease, border-color 0.14s ease, box-shadow 0.14s ease;
+}
+
+.catthulhu-dialog .form-footer button:hover,
+.catthulhu-dialog .dialog-buttons button:hover {
+  transform: translateY(-1px);
+  filter: brightness(1.12);
+  border-color: var(--cat-gold);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.55);
+}
+
+.catthulhu-dialog .form-footer button[data-action="roll"],
+.catthulhu-dialog .form-footer button[data-action="yes"],
+.catthulhu-dialog .form-footer button.default {
+  background: linear-gradient(135deg, #1f6c75 0%, #123e45 100%);
+  border-color: var(--cat-gold);
+  color: var(--cat-gold-bright);
+  box-shadow: 0 3px 12px rgba(28, 102, 110, 0.45);
+}
+
+.catthulhu-dialog .form-footer button[data-action="roll"]:hover,
+.catthulhu-dialog .form-footer button[data-action="yes"]:hover,
+.catthulhu-dialog .form-footer button.default:hover {
+  box-shadow: 0 4px 16px rgba(216, 206, 60, 0.3);
+}
+
+.catthulhu-dialog .form-footer button[data-action="blaze"] {
+  background: linear-gradient(135deg, #72284a 0%, #43162b 100%);
+  border-color: var(--cat-plum-rose);
+  color: #ffe3ee;
+}
+
+.catthulhu-dialog .form-footer button[data-action="cancel"],
+.catthulhu-dialog .form-footer button[data-action="no"] {
+  flex: 0 1 auto;
+  background: rgba(14, 21, 24, 0.9);
+  border-color: rgba(147, 173, 175, 0.3);
+  color: var(--cat-text-muted);
+}
+
+.catthulhu-dialog .form-footer button[data-action="cancel"]:hover,
+.catthulhu-dialog .form-footer button[data-action="no"]:hover {
+  color: var(--cat-text);
+  border-color: rgba(147, 173, 175, 0.6);
 }
 
 .cat-dialog-banner {
@@ -1260,7 +1338,7 @@
 }
 
 .cat-diff-card {
-  padding: 7px 9px;
+  padding: 8px 10px;
   border-radius: 6px;
   background: rgba(12, 22, 25, 0.85);
   border: 1px solid rgba(78, 184, 174, 0.28);
@@ -1353,7 +1431,10 @@
   color: var(--cat-text);
 }
 
-/* Asistente del Director de Gatos */
+/* ============================================================
+   ASISTENTE DEL DIRECTOR DE GATOS
+   ============================================================ */
+
 .cat-gm-btn-grid {
   display: grid;
   grid-template-columns: 1fr 1fr;
@@ -1389,7 +1470,8 @@
   height: 34px;
   border-radius: 5px;
   border: 1px solid var(--cat-border-gold);
-  object-fit: cover;
+  background: #0b1214;
+  object-fit: contain;
   cursor: pointer;
 }
 
@@ -1454,16 +1536,60 @@
 }
 
 /* ============================================================
-   TARJETAS DE CHAT (DADOS DE GATO, DOBLES, SILENCIO, GATERÍOS)
+   MENSAJES Y TARJETAS DE CHAT (ANULA EL MARCO POR DEFECTO DE FOUNDRY)
    ============================================================ */
 
-.cat-chat-card {
+.chat-message:has(.cat-chat-card) {
   background:
-    radial-gradient(ellipse at 10% 0%, rgba(28, 92, 98, 0.35), transparent 55%),
-    linear-gradient(180deg, #121c1f 0%, #0d1416 100%);
-  border: 1px solid var(--cat-border-gold);
-  border-radius: 8px;
-  padding: 9px 10px;
+    radial-gradient(ellipse at 12% 0%, rgba(28, 92, 98, 0.32), transparent 55%),
+    linear-gradient(180deg, #121c1f 0%, #0b1114 100%) !important;
+  border: 1px solid rgba(216, 206, 60, 0.45) !important;
+  border-radius: 8px !important;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.55) !important;
+  color: var(--cat-text) !important;
+  padding: 8px 9px !important;
+}
+
+.chat-message:has(.cat-chat-card.is-noncat),
+.chat-message:has(.cat-chat-card.mode-muerte),
+.chat-message:has(.cat-chat-card.event-blaze) {
+  background:
+    radial-gradient(ellipse at 15% 0%, rgba(95, 34, 64, 0.38), transparent 55%),
+    linear-gradient(180deg, #18121a 0%, #0e0b10 100%) !important;
+  border-color: rgba(223, 129, 159, 0.58) !important;
+}
+
+.chat-message:has(.cat-chat-card) .message-header {
+  color: var(--cat-text-muted) !important;
+  border-bottom: 1px solid rgba(78, 184, 174, 0.2);
+  padding-bottom: 4px;
+  margin-bottom: 6px;
+}
+
+.chat-message:has(.cat-chat-card) .message-header .message-sender {
+  color: var(--cat-gold-bright) !important;
+  font-family: var(--cat-font-display);
+  font-size: 12.5px;
+  letter-spacing: 0.03em;
+}
+
+.chat-message:has(.cat-chat-card) .message-header .message-metadata,
+.chat-message:has(.cat-chat-card) .message-header a {
+  color: var(--cat-text-muted) !important;
+}
+
+.chat-message:has(.cat-chat-card) .message-content {
+  padding: 0;
+  margin: 0;
+  background: transparent;
+  border: none;
+}
+
+.cat-chat-card {
+  background: transparent;
+  border: none;
+  border-radius: 0;
+  padding: 2px 0 0;
   color: var(--cat-text);
   font-family: var(--cat-font-body);
   display: flex;
@@ -1471,28 +1597,21 @@
   gap: 8px;
 }
 
-.cat-chat-card.is-noncat,
-.cat-chat-card.mode-muerte {
-  border-color: var(--cat-plum-rose);
-  background:
-    radial-gradient(ellipse at 15% 0%, rgba(95, 34, 64, 0.4), transparent 55%),
-    linear-gradient(180deg, #18131a 0%, #0f0d12 100%);
-}
-
 .cat-chat-header {
   display: flex;
   align-items: center;
   gap: 8px;
-  border-bottom: 1px solid rgba(78, 184, 174, 0.22);
+  border-bottom: 1px solid rgba(78, 184, 174, 0.2);
   padding-bottom: 6px;
 }
 
 .cat-chat-avatar {
-  width: 36px;
-  height: 36px;
+  width: 38px;
+  height: 38px;
   border-radius: 6px;
-  border: 1px solid var(--cat-gold);
-  object-fit: cover;
+  border: 1px solid var(--cat-border-gold);
+  background: #0a1012;
+  object-fit: contain;
   flex-shrink: 0;
 }
 
@@ -1547,78 +1666,111 @@
   color: #c8dcd9;
 }
 
-/* Bandeja de Dados de Gato */
+/* ============================================================
+   BANDEJA DE DADOS DE GATO (CARA LIMPIA + VALOR DEBAJO SIN CORTES)
+   ============================================================ */
+
 .cat-chat-dice-tray {
   display: flex;
   justify-content: center;
   align-items: flex-start;
-  gap: 12px;
-  padding: 6px 4px;
+  gap: 14px;
+  padding: 8px 6px 4px;
+  background: rgba(7, 13, 15, 0.55);
+  border: 1px solid rgba(78, 184, 174, 0.16);
+  border-radius: 6px;
 }
 
 .cat-die-slot {
   display: flex;
   flex-direction: column;
   align-items: center;
-  gap: 4px;
+  gap: 5px;
 }
 
 .cat-die-face-wrap {
-  position: relative;
-  width: 48px;
-  height: 48px;
-}
-
-.cat-die-face {
-  width: 48px;
-  height: 48px;
-  border: none !important;
-  filter: drop-shadow(0 3px 6px rgba(0, 0, 0, 0.55));
-}
-
-.cat-die-slot.is-rerolled .cat-die-face {
-  filter: drop-shadow(0 0 6px rgba(216, 206, 60, 0.75));
-}
-
-.cat-die-num {
-  position: absolute;
-  bottom: -4px;
-  right: -4px;
-  min-width: 18px;
-  height: 18px;
-  padding: 0 3px;
-  border-radius: 999px;
-  background: #0d1517;
-  border: 1px solid var(--cat-gold);
-  color: var(--cat-gold-bright);
-  font-family: var(--cat-font-type);
-  font-size: 10.5px;
+  width: 54px;
+  height: 54px;
   display: flex;
   align-items: center;
   justify-content: center;
 }
 
-.cat-die-tag {
-  position: absolute;
-  top: -5px;
-  left: -5px;
-  width: 18px;
-  height: 18px;
-  border-radius: 50%;
+.cat-die-face {
+  width: 54px !important;
+  height: 54px !important;
+  max-width: 54px;
+  max-height: 54px;
+  object-fit: contain;
+  display: block;
+  border: none !important;
+  filter: drop-shadow(0 3px 6px rgba(0, 0, 0, 0.6));
+}
+
+.cat-die-slot.is-rerolled .cat-die-face {
+  filter: drop-shadow(0 0 7px rgba(216, 206, 60, 0.8));
+}
+
+.cat-die-meta {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 4px;
+}
+
+.cat-die-num {
+  min-width: 22px;
+  padding: 1px 6px;
+  border-radius: 4px;
+  background: rgba(12, 22, 25, 0.92);
+  border: 1px solid rgba(216, 206, 60, 0.35);
+  color: var(--cat-gold-bright);
+  font-family: var(--cat-font-type);
+  font-size: 12px;
+  font-weight: 700;
+  line-height: 1.3;
+  text-align: center;
+}
+
+.cat-die-slot.is-fail .cat-die-num {
+  border-color: rgba(223, 129, 159, 0.45);
+  color: #f4b6ca;
+}
+
+.cat-die-gatet {
+  padding: 1px 5px;
+  border-radius: 4px;
   background: var(--cat-gold);
   color: #101618;
   font-size: 11px;
   font-weight: 700;
-  display: flex;
-  align-items: center;
-  justify-content: center;
+  line-height: 1.3;
+}
+
+/* Estilo limpio para tiradas directas /roll 2dg en el tooltip nativo de Foundry */
+.dice-tooltip .dice-rolls .roll.die.cat-die {
+  background-image: none !important;
+  background-color: #163b40 !important;
+  border: 1px solid var(--cat-border-gold) !important;
+  border-radius: 4px;
+  color: var(--cat-gold-bright) !important;
+  font-family: var(--cat-font-type);
+  font-size: 13px;
+  font-weight: 700;
+  line-height: 22px;
+}
+
+.dice-tooltip .dice-rolls .roll.die.cat-die.cat-sad {
+  background-color: #4b1d33 !important;
+  border-color: var(--cat-plum-rose) !important;
+  color: #ffdce8 !important;
 }
 
 .cat-reroll-chip {
   display: inline-flex;
   align-items: center;
   gap: 3px;
-  padding: 2px 6px;
+  padding: 2px 7px;
   border-radius: 999px;
   background: rgba(216, 206, 60, 0.18);
   border: 1px solid var(--cat-gold);
@@ -1820,7 +1972,7 @@
   border: none !important;
 }
 
-/* Tarjetas de evento (Cascabel, Caricias, Destello de Gloria, Recuperación) */
+/* Tarjetas de evento */
 .cat-event-subtitle {
   font-size: 12px;
   color: var(--cat-teal);
@@ -1845,16 +1997,4 @@
   font-style: italic;
   font-size: 12px;
   color: var(--cat-gold);
-}
-
-.cat-event-card.event-blaze {
-  border-color: var(--cat-gold-bright);
-  background:
-    radial-gradient(circle at 50% 0%, rgba(216, 206, 60, 0.3), transparent 60%),
-    linear-gradient(180deg, #3a1527 0%, #120d14 100%);
-}
-
-.cat-event-card.event-bell {
-  border-color: var(--cat-gold);
-  background: linear-gradient(180deg, #1a3b40 0%, #0f1b1e 100%);
 }

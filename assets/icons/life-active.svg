@@ -1,5 +1,11 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32">
-  <circle cx="16" cy="16" r="14" fill="#143a40" stroke="#e5dc4d" stroke-width="2"/>
-  <path d="M6 16 Q16 7 26 16 Q16 25 6 16 Z" fill="#e5dc4d"/>
-  <ellipse cx="16" cy="16" rx="2.4" ry="6.2" fill="#101719"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 36 36">
+  <!-- Corazón con orejitas de gato (Vida activa) -->
+  <path d="M18 32.5 C16.4 31.2, 4.2 22.8, 4.2 14.2 C4.2 10.0, 6.8 7.0, 10.4 6.6 L8.8 2.2 L15.0 6.8 C16.2 7.4, 17.2 8.2, 18 9.2 C18.8 8.2, 19.8 7.4, 21.0 6.8 L27.2 2.2 L25.6 6.6 C29.2 7.0, 31.8 10.0, 31.8 14.2 C31.8 22.8, 19.6 31.2, 18 32.5 Z" fill="#e5dc4d" stroke="#10181a" stroke-width="1.6" stroke-linejoin="round"/>
+  <!-- Brillo sutil superior -->
+  <path d="M9.6 12.2 C9.6 10.5, 10.8 9.6, 12.4 9.6" fill="none" stroke="#fff8b8" stroke-width="1.4" stroke-linecap="round"/>
+  <!-- Carita felina minimalista -->
+  <circle cx="13.6" cy="16.2" r="1.5" fill="#10181a"/>
+  <circle cx="22.4" cy="16.2" r="1.5" fill="#10181a"/>
+  <path d="M16.5 18.8 L19.5 18.8 L18 20.5 Z" fill="#10181a"/>
+  <path d="M15.2 22.0 Q18 23.9 20.8 22.0" fill="none" stroke="#10181a" stroke-width="1.4" stroke-linecap="round"/>
 </svg>

@@ -1,16 +1,13 @@
 <header class="cat-sheet-header {{#if system.sinVidas}}is-deceased{{/if}}">
   <div class="cat-header-top">
-    {{!-- Retrato con marco tipo ficha clásica "¡Dibuja tu gatito aquí!" --}}
-    <div class="cat-portrait-frame">
+    {{!-- Retrato del gato a tamaño completo en marco oscuro abisal --}}
+    <div class="cat-portrait-frame" data-action="onEditImage" data-field="img" data-tooltip="{{localize 'CATTHULHU.Sheet.ChangePortrait'}}">
       <img
         class="cat-portrait-img"
         src="{{actor.img}}"
         alt="{{actor.name}}"
-        data-action="onEditImage"
-        data-field="img"
-        data-tooltip="{{localize 'CATTHULHU.Sheet.ChangePortrait'}}"
       />
-      <span class="cat-portrait-caption">{{localize "CATTHULHU.Sheet.DrawKitty"}}</span>
+      <span class="cat-portrait-overlay"><i class="fas fa-camera"></i></span>
     </div>
 
     {{!-- Identidad principal + barra de acciones --}}
@@ -124,7 +121,7 @@
         {{#if (gt system.heridas.value 0)}}
         <div class="cat-heal-actions">
           <button type="button" class="cat-btn-mini" data-action="healWithLife" data-tooltip="{{localize 'CATTHULHU.Recovery.LifeTooltip'}}">
-            <i class="fas fa-eye"></i> -1
+            <i class="fas fa-heart"></i> -1
           </button>
           {{#if (gt system.chuches.value 0)}}
           <button type="button" class="cat-btn-mini" data-action="healWithChuche" data-tooltip="{{localize 'CATTHULHU.Recovery.ChucheTooltip'}}">

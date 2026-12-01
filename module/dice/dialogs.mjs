@@ -83,7 +83,6 @@ export class CatthulhuDialogs {
             const esGatet = fd.get("esGatet") === "on";
             const esGloria = dificultad === "extremo" && fd.get("esGloria") === "on";
             const gastarVidaAuto = esGloria && fd.get("gastarVidaAuto") === "on";
-            const motivo = String(fd.get("motivo") || "").trim();
 
             return CatthulhuRoller.roll({
               actor,
@@ -92,7 +91,6 @@ export class CatthulhuDialogs {
               esGatet,
               esGloria,
               gastarVidaAuto,
-              motivo,
             });
           },
         },
@@ -102,16 +100,14 @@ export class CatthulhuDialogs {
                 action: "blaze",
                 label: game.i18n.localize("CATTHULHU.Dialog.BlazeOfGlory"),
                 icon: "fas fa-fire",
-                callback: async (_event, _button, dialog) => {
-                  const form = dialog.element.querySelector("form");
-                  const motivo = String(new FormData(form).get("motivo") || "").trim();
+                callback: async () => {
                   const confirmed = await DialogV2.confirm({
                     window: { title: game.i18n.localize("CATTHULHU.Blaze.ConfirmTitle") },
                     classes: ["catthulhu", "catthulhu-dialog"],
                     content: `<p>${game.i18n.format("CATTHULHU.Blaze.ConfirmBody", { name: actor.name })}</p>`,
                   });
                   if (!confirmed) return null;
-                  return CatthulhuRoller.blazeOfGlory(actor, motivo);
+                  return CatthulhuRoller.blazeOfGlory(actor);
                 },
               },
             ]
@@ -170,7 +166,6 @@ export class CatthulhuDialogs {
             const exitoAuto = fd.get("exitoAuto") === "on";
             const esMuerteSubita = isCat && fd.get("esMuerteSubita") === "on";
             const esPresa = isCreature && fd.get("esPresa") === "on";
-            const motivo = String(fd.get("motivo") || "").trim();
 
             return CatthulhuRoller.roll({
               actor,
@@ -179,7 +174,6 @@ export class CatthulhuDialogs {
               exitoAuto,
               esMuerteSubita,
               esPresa,
-              motivo,
             });
           },
         },
@@ -207,11 +201,7 @@ export class CatthulhuDialogs {
             <p>${game.i18n.localize("CATTHULHU.DeathsDoor.Desc")}</p>
           </div>
         </div>
-        <div class="cat-form-group">
-          <label>${game.i18n.localize("CATTHULHU.Dialog.ReasonLabel")}</label>
-          <input type="text" name="motivo" placeholder="${game.i18n.localize("CATTHULHU.DeathsDoor.Placeholder")}" />
-        </div>
-        <label class="cat-check-row">
+        <label class="cat-check-row strong">
           <input type="checkbox" name="gastarVidaAuto" checked />
           <span>${game.i18n.format("CATTHULHU.DeathsDoor.SpendLife", { vidas: actor.system.vidas.value })}</span>
         </label>
@@ -238,7 +228,6 @@ export class CatthulhuDialogs {
               actor,
               mode: "muerte",
               gastarVidaAuto: fd.get("gastarVidaAuto") === "on",
-              motivo: String(fd.get("motivo") || "").trim(),
             });
           },
         },

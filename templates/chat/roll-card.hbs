@@ -28,19 +28,23 @@
   <p class="cat-chat-motivo">{{motivo}}</p>
   {{/if}}
 
-  {{!-- Dados de Gato con caras vectoriales del Nekonomicón --}}
+  {{!-- Dados de Gato: cara limpia arriba + valor centrado debajo (como pág. 17 del Nekonomicón) --}}
   <div class="cat-chat-dice-tray">
     {{#each diceDisplay as |die|}}
     <div class="cat-die-slot {{#if die.isSuccess}}is-success{{else}}is-fail{{/if}} {{#if die.autoUpgraded}}is-auto{{/if}} {{#if die.rerolled}}is-rerolled{{/if}}">
       <div class="cat-die-face-wrap">
         <img src="{{die.img}}" alt="{{die.value}}" class="cat-die-face" />
+      </div>
+      {{#if (or ../showNumbers die.autoUpgraded)}}
+      <div class="cat-die-meta">
         {{#if ../showNumbers}}
         <span class="cat-die-num">{{die.value}}</span>
         {{/if}}
         {{#if die.autoUpgraded}}
-        <span class="cat-die-tag" title="GATET">★</span>
+        <span class="cat-die-gatet" title="GATET">★</span>
         {{/if}}
       </div>
+      {{/if}}
       {{#if (and die.canReroll ../isCatActor)}}
       <button
         type="button"

@@ -27,7 +27,17 @@ export function createCatDieClass() {
 
     /** @override */
     getResultLabel(result) {
-      return result.result >= 3 ? `😺 (${result.result})` : `😿 (${result.result})`;
+      return String(result.result);
+    }
+
+    /** @override */
+    getResultCSS(result) {
+      return [
+        "cat-die",
+        result.result >= 3 ? "cat-happy" : "cat-sad",
+        result.result === 6 ? "max" : null,
+        result.result === 1 ? "min" : null,
+      ].filter(Boolean);
     }
   };
 }
