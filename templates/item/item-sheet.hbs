@@ -1,0 +1,125 @@
+<div class="cat-item-sheet item-type-{{item.type}}">
+  <header class="cat-item-header">
+    <img
+      class="cat-item-img"
+      src="{{item.img}}"
+      alt="{{item.name}}"
+      data-action="onEditImage"
+      data-field="img"
+    />
+    <div class="cat-item-head-meta">
+      <span class="cat-item-type-badge">{{typeLabel}}</span>
+      <input class="cat-name-input" type="text" name="name" value="{{item.name}}" />
+    </div>
+  </header>
+
+  <div class="cat-item-body">
+    {{#if (eq item.type "arquetipo")}}
+    <div class="cat-panel-card">
+      <div class="cat-two-col">
+        <div class="cat-form-group">
+          <label>{{localize "CATTHULHU.Archetype.Key"}}</label>
+          <select name="system.clave">
+            {{selectOptions arquetipoClaveOptions selected=system.clave}}
+          </select>
+        </div>
+        <div class="cat-form-group">
+          <label>{{localize "CATTHULHU.Archetype.Nickname"}}</label>
+          <input type="text" name="system.apodo" value="{{system.apodo}}" placeholder="{{localize 'CATTHULHU.Archetype.NicknamePlaceholder'}}" />
+        </div>
+      </div>
+
+      <div class="cat-form-group">
+        <label>{{localize "CATTHULHU.Archetype.Always"}}</label>
+        <input type="text" name="system.siempre" value="{{system.siempre}}" placeholder="{{localize 'CATTHULHU.Archetype.AlwaysPlaceholder'}}" />
+      </div>
+
+      <div class="cat-form-group">
+        <label>{{localize "CATTHULHU.Archetype.EasyTasks"}}</label>
+        <textarea name="system.conFacilidad" rows="3" placeholder="{{localize 'CATTHULHU.Archetype.LinesPlaceholder'}}">{{system.conFacilidad}}</textarea>
+      </div>
+
+      <div class="cat-form-group">
+        <label>{{localize "CATTHULHU.Archetype.LuckyTasks"}}</label>
+        <textarea name="system.conSuerte" rows="3" placeholder="{{localize 'CATTHULHU.Archetype.LinesPlaceholder'}}">{{system.conSuerte}}</textarea>
+      </div>
+
+      <div class="cat-creature-traits">
+        <label class="cat-check-row">
+          <input type="checkbox" name="system.actuaPrimero" {{checked system.actuaPrimero}} />
+          <span>{{localize "CATTHULHU.Archetype.FlagActsFirst"}}</span>
+        </label>
+        <label class="cat-check-row">
+          <input type="checkbox" name="system.exitoGaterio" {{checked system.exitoGaterio}} />
+          <span>{{localize "CATTHULHU.Archetype.FlagScuffleAuto"}}</span>
+        </label>
+        <label class="cat-check-row">
+          <input type="checkbox" name="system.cariciasAuto" {{checked system.cariciasAuto}} />
+          <span>{{localize "CATTHULHU.Archetype.FlagAutoPets"}}</span>
+        </label>
+        <label class="cat-check-row">
+          <input type="checkbox" name="system.sensibleSueno" {{checked system.sensibleSueno}} />
+          <span>{{localize "CATTHULHU.Archetype.FlagDreamSense"}}</span>
+        </label>
+      </div>
+    </div>
+    {{/if}}
+
+    {{#if (eq item.type "trasfondo")}}
+    <div class="cat-panel-card">
+      <div class="cat-two-col">
+        <div class="cat-form-group">
+          <label>{{localize "CATTHULHU.Background.SuggestedLifestyle"}}</label>
+          <select name="system.estiloVida">
+            {{selectOptions estiloVidaOptions selected=system.estiloVida}}
+          </select>
+        </div>
+        <div class="cat-form-group">
+          <label>{{localize "CATTHULHU.Background.SuggestedBreed"}}</label>
+          <select name="system.tipoRaza">
+            {{selectOptions tipoRazaOptions selected=system.tipoRaza}}
+          </select>
+        </div>
+      </div>
+
+      <div class="cat-two-col">
+        <div class="cat-form-group">
+          <label>{{localize "CATTHULHU.Background.SuggestedArchetype"}}</label>
+          <input type="text" name="system.arquetipoSugerido" value="{{system.arquetipoSugerido}}" placeholder="Gatóbata, Mimiado, Gatillo..." />
+        </div>
+        <div class="cat-form-group">
+          <label>{{localize "CATTHULHU.Background.Hook"}}</label>
+          <input type="text" name="system.ventaja" value="{{system.ventaja}}" placeholder="{{localize 'CATTHULHU.Background.HookPlaceholder'}}" />
+        </div>
+      </div>
+
+      <label class="cat-check-row">
+        <input type="checkbox" name="system.usadoSesion" {{checked system.usadoSesion}} />
+        <span>{{localize "CATTHULHU.Background.Used"}}</span>
+      </label>
+    </div>
+    {{/if}}
+
+    {{#if (eq item.type "experiencia")}}
+    <div class="cat-panel-card">
+      <div class="cat-form-group">
+        <label>{{localize "CATTHULHU.Experience.Origin"}}</label>
+        <input type="text" name="system.origen" value="{{system.origen}}" placeholder="{{localize 'CATTHULHU.Experience.OriginPlaceholder'}}" />
+      </div>
+      <div class="cat-form-group">
+        <label>{{localize "CATTHULHU.Experience.GatetContext"}}</label>
+        <input type="text" name="system.contextoGatet" value="{{system.contextoGatet}}" placeholder="{{localize 'CATTHULHU.Experience.GatetPlaceholder'}}" />
+      </div>
+    </div>
+    {{/if}}
+
+    <div class="cat-panel-card">
+      <div class="cat-panel-head">
+        <h3><i class="fas fa-feather-alt"></i> {{localize "CATTHULHU.Sheet.Description"}}</h3>
+      </div>
+      <prose-mirror name="system.descripcion" value="{{system.descripcion}}" toggled compact>
+        {{{descripcionHTML}}}
+      </prose-mirror>
+    </div>
+  </div>
+</div>

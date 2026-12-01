@@ -1,0 +1,72 @@
+<form class="catthulhu-dialog-form">
+  {{#if woundNotice}}
+  <div class="cat-dialog-banner banner-plum">
+    <img src="{{icons.wound}}" alt="" class="cat-dialog-icon" />
+    <div>
+      <strong>{{localize "CATTHULHU.Dialog.WoundReminder"}}: {{woundNotice.label}}</strong>
+      <p>{{woundNotice.desc}}</p>
+    </div>
+  </div>
+  {{/if}}
+
+  <div class="cat-form-group">
+    <label>{{localize "CATTHULHU.Dialog.ReasonLabel"}}</label>
+    <input type="text" name="motivo" placeholder="{{localize 'CATTHULHU.Dialog.ReasonPlaceholder'}}" />
+  </div>
+
+  <div class="cat-form-group">
+    <label>{{localize "CATTHULHU.Dialog.DifficultyLabel"}}</label>
+    <div class="cat-diff-grid">
+      {{#each dificultades}}
+      <label class="cat-diff-option {{#if extreme}}is-extreme{{/if}}">
+        <input type="radio" name="dificultad" value="{{id}}" {{#if checked}}checked{{/if}} />
+        <div class="cat-diff-card">
+          <strong>{{labelText}}</strong>
+          <span>{{hintText}}</span>
+        </div>
+      </label>
+      {{/each}}
+    </div>
+  </div>
+
+  <div class="cat-dialog-gatet-box">
+    <label class="cat-check-row strong">
+      <input type="checkbox" name="esGatet" />
+      <span>{{localize "CATTHULHU.Dialog.GatetToggle"}}</span>
+    </label>
+    <p class="cat-dialog-help">{{localize "CATTHULHU.Dialog.GatetHelp"}}</p>
+
+    {{#if isCat}}
+    <div class="cat-gatet-summary">
+      {{#if arquetipo}}
+      <span class="cat-tag tag-gold"><i class="fas fa-paw"></i> {{arquetipo.name}}</span>
+      {{/if}}
+      {{#if trasfondo}}
+      <span class="cat-tag tag-teal"><i class="fas fa-scroll"></i> {{trasfondo.name}}</span>
+      {{/if}}
+      {{#each experiencias}}
+      <span class="cat-tag tag-subtle"><i class="fas fa-sparkles"></i> {{name}}</span>
+      {{/each}}
+    </div>
+    {{/if}}
+  </div>
+
+  <div class="cat-dialog-banner banner-plum" data-extreme-notice style="display:none;">
+    <img src="{{icons.wound}}" alt="" class="cat-dialog-icon" />
+    <div>
+      <strong>{{localize "CATTHULHU.Dialog.ExtremeWarningTitle"}}</strong>
+      <p>{{localize "CATTHULHU.Dialog.ExtremeWarningBody"}}</p>
+    </div>
+  </div>
+
+  <div class="cat-gloria-box" data-gloria-row style="display:none;">
+    <label class="cat-check-row strong">
+      <input type="checkbox" name="esGloria" />
+      <span>{{localize "CATTHULHU.Dialog.GloriaToggle"}}</span>
+    </label>
+    <label class="cat-check-row sub">
+      <input type="checkbox" name="gastarVidaAuto" checked />
+      <span>{{localize "CATTHULHU.Dialog.GloriaSpendLife"}} ({{vidasRestantes}}/7)</span>
+    </label>
+  </div>
+</form>

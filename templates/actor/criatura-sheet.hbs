@@ -1,0 +1,106 @@
+<div class="cat-creature-sheet">
+  <header class="cat-creature-header">
+    <img
+      class="cat-creature-img"
+      src="{{actor.img}}"
+      alt="{{actor.name}}"
+      data-action="onEditImage"
+      data-field="img"
+    />
+    <div class="cat-creature-title-col">
+      <input class="cat-name-input" type="text" name="name" value="{{actor.name}}" placeholder="{{localize 'CATTHULHU.Creature.NamePlaceholder'}}" />
+      <input class="cat-summary-input" type="text" name="system.resumen" value="{{system.resumen}}" placeholder="{{localize 'CATTHULHU.Creature.SummaryPlaceholder'}}" />
+
+      <div class="cat-action-bar">
+        <button type="button" class="cat-btn cat-btn-plum" data-action="rollScuffle">
+          <img src="{{icons.dieSad}}" alt="" class="cat-btn-die" />
+          <span>{{localize "CATTHULHU.Actions.Scuffle"}} ({{system.dadosGaterio}}dG)</span>
+        </button>
+        {{#if system.usaLogicaInvertida}}
+        <button type="button" class="cat-btn cat-btn-subtle" data-action="rollBipedCheck" data-tooltip="{{localize 'CATTHULHU.GM.BipedosHint'}}">
+          <i class="fas fa-user"></i>
+          <span>{{localize "CATTHULHU.GM.Bipedos"}}</span>
+        </button>
+        {{/if}}
+      </div>
+    </div>
+  </header>
+
+  {{#if system.usaLogicaInvertida}}
+  <div class="cat-inverted-banner">
+    <img src="{{icons.dieSad}}" alt="" />
+    <span>{{localize "CATTHULHU.Creature.InvertedLogicBanner"}}</span>
+  </div>
+  {{/if}}
+
+  <div class="cat-panel-card">
+    <div class="cat-two-col">
+      <div class="cat-form-group">
+        <label>{{localize "CATTHULHU.Creature.Nature"}}</label>
+        <select name="system.naturaleza">
+          {{selectOptions naturalezaOptions selected=system.naturaleza}}
+        </select>
+      </div>
+      <div class="cat-form-group">
+        <label>{{localize "CATTHULHU.Creature.Size"}}</label>
+        <select name="system.tamano">
+          {{selectOptions tamanoOptions selected=system.tamano}}
+        </select>
+        <small class="cat-field-tip dark">{{tamanoHint}}</small>
+      </div>
+    </div>
+
+    <div class="cat-creature-traits">
+      <label class="cat-check-row">
+        <input type="checkbox" name="system.esPresa" {{checked system.esPresa}} />
+        <span>{{localize "CATTHULHU.Creature.IsPrey"}}</span>
+      </label>
+      <label class="cat-check-row">
+        <input type="checkbox" name="system.belicoso" {{checked system.belicoso}} />
+        <span>{{localize "CATTHULHU.Creature.IsFierce"}}</span>
+      </label>
+      <label class="cat-check-row">
+        <input type="checkbox" name="system.inmuneAturdir" {{checked system.inmuneAturdir}} />
+        <span>{{localize "CATTHULHU.Creature.StunImmune"}}</span>
+      </label>
+    </div>
+
+    <div class="cat-creature-wounds">
+      <span class="cat-resource-title">{{localize "CATTHULHU.Resources.Wounds"}} ({{woundStateLabel}})</span>
+      <div class="cat-token-row">
+        {{#each heridaSlots}}
+        <button
+          type="button"
+          class="cat-token-btn cat-wound-btn {{#if filled}}is-active{{else}}is-empty{{/if}}"
+          data-action="setHerida"
+          data-index="{{index}}"
+        >
+          {{#if filled}}
+          <img src="{{../icons.wound}}" alt="Herida" />
+          {{else}}
+          <img src="{{../icons.woundEmpty}}" alt="Sin herida" />
+          {{/if}}
+        </button>
+        {{/each}}
+      </div>
+    </div>
+  </div>
+
+  <div class="cat-panel-card">
+    <div class="cat-panel-head">
+      <h3><i class="fas fa-book-dead"></i> {{localize "CATTHULHU.Sheet.Description"}}</h3>
+    </div>
+    <prose-mirror name="system.descripcion" value="{{system.descripcion}}" toggled compact>
+      {{{descripcionHTML}}}
+    </prose-mirror>
+  </div>
+
+  <div class="cat-panel-card">
+    <div class="cat-panel-head">
+      <h3><i class="fas fa-sticky-note"></i> {{localize "CATTHULHU.Sheet.Notes"}}</h3>
+    </div>
+    <prose-mirror name="system.notas" value="{{system.notas}}" toggled compact>
+      {{{notasHTML}}}
+    </prose-mirror>
+  </div>
+</div>

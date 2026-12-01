@@ -1,0 +1,422 @@
+[
+  {
+    "_id": "catHist000000001",
+    "name": "Escurridizo gato callejero",
+    "type": "trasfondo",
+    "img": "systems/cats-of-catthulhu/assets/icons/trasfondo.svg",
+    "system": {
+      "estiloVida": "salvaje",
+      "tipoRaza": "mestizo",
+      "arquetipoSugerido": "Gatóbata",
+      "ventaja": "Conoce rutas de huida, sombras seguras y escondrijos urbanos para robar o escapar.",
+      "usadoSesion": false,
+      "descripcion": "<p>El Escurridizo gato callejero sabe que, para que te atrapen, primero tienen que verte. Saltando de sombra en sombra, silencioso como un céfiro, este gato roba lo que necesita para sobrevivir y es el primero en salir por patas cuando el peligro supera la recompensa. Es un superviviente.</p>"
+    }
+  },
+  {
+    "_id": "catHist000000002",
+    "name": "Orgulloso gato callejero",
+    "type": "trasfondo",
+    "img": "systems/cats-of-catthulhu/assets/icons/trasfondo.svg",
+    "system": {
+      "estiloVida": "salvaje",
+      "tipoRaza": "puraRaza",
+      "arquetipoSugerido": "Gatóbata",
+      "ventaja": "Su porte aristocrático entre tejados y callejones impone respeto y atrae desafíos o aliados.",
+      "usadoSesion": false,
+      "descripcion": "<p>El Orgulloso gato callejero se pavonea entre tejados y callejones. Sabe que es el mejor y siempre responde a los desafíos. Después de todo, incluso en las calles, de raza le viene al gato.</p>"
+    }
+  },
+  {
+    "_id": "catHist000000003",
+    "name": "Vagabundo lastimero",
+    "type": "trasfondo",
+    "img": "systems/cats-of-catthulhu/assets/icons/trasfondo.svg",
+    "system": {
+      "estiloVida": "salvaje",
+      "tipoRaza": "mestizo",
+      "arquetipoSugerido": "Mimiado",
+      "ventaja": "Sus ojitos tristes y aspecto desvalido ablandan cualquier corazón humano para lograr refugio o comida.",
+      "usadoSesion": false,
+      "descripcion": "<p>El Vagabundo lastimero engorda incluso sin asistencia humana regular. Solo basta un vistazo a esos enormes ojitos tristes y ese pelaje enmarañado para ablandar cualquier corazón. ¡Pobrecito! Ojalá pudiéramos quedárnoslo. Quizás quiera una manta...</p>"
+    }
+  },
+  {
+    "_id": "catHist000000004",
+    "name": "Amigo de todos",
+    "type": "trasfondo",
+    "img": "systems/cats-of-catthulhu/assets/icons/trasfondo.svg",
+    "system": {
+      "estiloVida": "salvaje",
+      "tipoRaza": "puraRaza",
+      "arquetipoSugerido": "Mimiado",
+      "ventaja": "Una vez por sesión puede dar con información y rumores entre su vasto círculo de admiradores.",
+      "usadoSesion": false,
+      "descripcion": "<p>El Amigo de todos se ha hecho un círculo de asociados, desde otros gatos callejeros hasta amigables trabajadores de restaurantes, pasando por gatos caseros en sus ventanas y amables viejecitas. Un cuenco de leche por aquí, un sitio calentito donde dormir todos juntos, sobras de calidad... es lo que este espíritu llama la buena vida. Una vez por sesión, a discreción del Director de Gatos, puede dar con información y rumores entre su vasto círculo de admiradores.</p>"
+    }
+  },
+  {
+    "_id": "catHist000000005",
+    "name": "Campeón de callejón",
+    "type": "trasfondo",
+    "img": "systems/cats-of-catthulhu/assets/icons/trasfondo.svg",
+    "system": {
+      "estiloVida": "salvaje",
+      "tipoRaza": "mestizo",
+      "arquetipoSugerido": "Gatillo",
+      "ventaja": "Los otros gatos lo tratan con respeto y cautela; puede imponer su reputación en un territorio.",
+      "usadoSesion": false,
+      "descripcion": "<p>Un Campeón de callejón acecha su territorio cual destacado Gatillo: uno duro de roer. Los otros gatos lo tratan con respeto y cautela porque la mayoría de los felinos no quieren vérselas con él. Por otro lado, otros Gatillos pueden querer batirse en duelo de zarpas con el Campeón, ya que la reputación, como moneda de cambio, salta de patas frecuentemente. Un gato que acaba de empezar no tendrá todavía su propio territorio, pero un Campeón de callejón consolidado puede convertirse en el mandamás por defecto de un territorio bien definido.</p>"
+    }
+  },
+  {
+    "_id": "catHist000000006",
+    "name": "Ronin",
+    "type": "trasfondo",
+    "img": "systems/cats-of-catthulhu/assets/icons/trasfondo.svg",
+    "system": {
+      "estiloVida": "salvaje",
+      "tipoRaza": "puraRaza",
+      "arquetipoSugerido": "Gatillo",
+      "ventaja": "Guerrero errante cuya fama y código marcial abren puertas o encargos entre otros felinos.",
+      "usadoSesion": false,
+      "descripcion": "<p>En cuanto al Ronin, no solo reparte con regularidad, sino que además lo hace con estilo. Vagabundea como un guerrero de élite, probando constantemente sus habilidades de combate y granjeándose una reputación. Es posible que otros gatos acudan al Ronin en tiempos de necesidad para suplicarle poner sus zarpas al servicio de su empresa. Un Personaje Gato principiante no tendrá mucha reputación, por lo que no se le ofrecerán las mejores recompensas, pero habrá momentos en los que no habrá nadie más disponible o dispuesto a aceptar el trabajo. Esa es la oportunidad para el Ronin de ganar fama, lo que siempre es mejor que unas pocas cabezas de pescado mohosas. En teoría.</p>"
+    }
+  },
+  {
+    "_id": "catHist000000007",
+    "name": "Predicador callejero",
+    "type": "trasfondo",
+    "img": "systems/cats-of-catthulhu/assets/icons/trasfondo.svg",
+    "system": {
+      "estiloVida": "salvaje",
+      "tipoRaza": "mestizo",
+      "arquetipoSugerido": "Profeta Tigre",
+      "ventaja": "Interpreta las enseñanzas de Fftar-Axlan de forma práctica; otros gatos acuden a él buscando consejo.",
+      "usadoSesion": false,
+      "descripcion": "<p>Otros gatos acuden al Predicador callejero en busca de consejos del día a día tales como el parto, la enfermedad, enfrentarse a bandas de perros o cómo no morir de inanición. Interpreta las enseñanzas de Fftar-Axlan de forma práctica, improvisando reglas en algunas ocasiones y basándose en su propia experiencia y sabiduría en otras. Cuanto más tiempo ejerza el Predicador y más prósperos sean aquellos que acuden a él, más crecerá su influencia.</p>"
+    }
+  },
+  {
+    "_id": "catHist000000008",
+    "name": "Profeta clandestino",
+    "type": "trasfondo",
+    "img": "systems/cats-of-catthulhu/assets/icons/trasfondo.svg",
+    "system": {
+      "estiloVida": "salvaje",
+      "tipoRaza": "puraRaza",
+      "arquetipoSugerido": "Profeta Tigre",
+      "ventaja": "Visiones arcanas del multiverso y el papel cósmico de la felinidad; buscado por sabiduría oculta.",
+      "usadoSesion": false,
+      "descripcion": "<p>El Profeta clandestino evita los asuntos cotidianos, considerándolos poco importantes en el gran diseño cósmico. Él tiene inmensas visiones del multiverso y el papel crucial de la felinidad en él. Aquellos que buscan sabiduría arcana acuden al Profeta para que los aconseje; a cambio, les encomendará arriesgadas misiones cuyos objetivos escapan a lo racional.</p>"
+    }
+  },
+  {
+    "_id": "catHist000000009",
+    "name": "Mendigo astuto",
+    "type": "trasfondo",
+    "img": "systems/cats-of-catthulhu/assets/icons/trasfondo.svg",
+    "system": {
+      "estiloVida": "salvaje",
+      "tipoRaza": "mestizo",
+      "arquetipoSugerido": "Bipedólogo",
+      "ventaja": "Cala rápidamente los horarios humanos, rutinas de un territorio y la ruta de escape más rápida.",
+      "usadoSesion": false,
+      "descripcion": "<p>El Mendigo astuto conoce los peligros de vivir en los márgenes del mundo humano y guarda todo un repertorio de trucos para sobrevivir. Este pillo con ojos de lince entiende la inexplicable costumbre humana de los horarios, como a qué hora llega el lechero o cuándo cierra la puerta de una fábrica, y cala rápidamente las rutinas de un nuevo territorio. Ha visto a demasiados amigos correr entre el tráfico o saltar descuidadamente a un patio guardado por perros, y se mueve con cautela todo el rato, con un ojo siempre puesto en la ruta de escape más rápida.</p>"
+    }
+  },
+  {
+    "_id": "catHist000000010",
+    "name": "Príncipe (o Princesa) perdido/a",
+    "type": "trasfondo",
+    "img": "systems/cats-of-catthulhu/assets/icons/trasfondo.svg",
+    "system": {
+      "estiloVida": "salvaje",
+      "tipoRaza": "puraRaza",
+      "arquetipoSugerido": "Bipedólogo",
+      "ventaja": "Recuerda comodidades y costumbres de hogares privilegiados y detecta qué humanos lo acogerían.",
+      "usadoSesion": false,
+      "descripcion": "<p>El Príncipe perdido (o Princesa perdida) nació en un ambiente más privilegiado, o quizás fuera su madre quien le habló de comodidad y seguridad cuando todavía ni siquiera había abierto los ojos. Parece perpetuamente fuera de lugar en las calles, tanto para él mismo como para los demás. El trato hostil desconcierta al Príncipe Perdido (o Princesa Perdida) quien sabe en su interior que las cosas no deberían ser tan difíciles. Busca cuidadosamente en los humanos la señal de aquel que lo acogerá y devolverá, con gratitud, a la vida para la que nació.</p>"
+    }
+  },
+  {
+    "_id": "catHist000000011",
+    "name": "Atrapamoscas",
+    "type": "trasfondo",
+    "img": "systems/cats-of-catthulhu/assets/icons/trasfondo.svg",
+    "system": {
+      "estiloVida": "casero",
+      "tipoRaza": "mestizo",
+      "arquetipoSugerido": "Gatóbata",
+      "ventaja": "Cazador implacable de insectos, objetos móviles, motas de luz y reflejos en interiores.",
+      "usadoSesion": false,
+      "descripcion": "<p>Puede que el Atrapamoscas duerma en un hogar humano, pero eso no significa que no sea un poderoso cazador. Todo pequeño heraldo del dios Insecto que se atreva a arrastrarse o volar dentro de la casa del Atrapamoscas estará condenado: será pateado en el aire o contra la pared y quedará espachurrado sin compasión. Lo mismo ocurre con las pelusas, los tapones de botella, las gomas del pelo, reflejos errantes, motas de polvo a la luz del sol y, por supuesto, los ilógicos y revoloteantes ojos rojos del dios Máquina. Algunos dicen que el Atrapamoscas no puede resistirse a una persecución. Él diría que se trata, más bien, de no perder práctica.</p>"
+    }
+  },
+  {
+    "_id": "catHist000000012",
+    "name": "Gato araña",
+    "type": "trasfondo",
+    "img": "systems/cats-of-catthulhu/assets/icons/trasfondo.svg",
+    "system": {
+      "estiloVida": "casero",
+      "tipoRaza": "puraRaza",
+      "arquetipoSugerido": "Gatóbata",
+      "ventaja": "Domina todas las alturas y rincones sombríos de una casa para espiar a bípedos sin ser visto.",
+      "usadoSesion": false,
+      "descripcion": "<p>No contento con cazar bichos y otras pequeñas alimañas, el Gato araña acecha astutamente a los propios humanos. Un Gato araña domina todas y cada una de las cimas de la casa: desde los marcos de las puertas hasta armarios, barandillas y repisas de chimeneas; también conoce los rincones sombríos bajo los muebles, tras las puertas y el ocasional cesto de la ropa. Su objetivo es espiar a los bípedos sin ser visto. Deben ser vigilados, ya que incluso el mejor humano podría caer presa de la influencia de un dios oscuro y hacer cosas malas. Si es descubierto, el Gato araña brinca al ataque, pateando una cara o placando un tobillo simplemente para demostrar que puede, solo para salir corriendo a toda velocidad después.</p>"
+    }
+  },
+  {
+    "_id": "catHist000000013",
+    "name": "Gato faldero",
+    "type": "trasfondo",
+    "img": "systems/cats-of-catthulhu/assets/icons/trasfondo.svg",
+    "system": {
+      "estiloVida": "casero",
+      "tipoRaza": "mestizo",
+      "arquetipoSugerido": "Mimiado",
+      "ventaja": "Sabe cuidar, guiar, retener o despertar a los humanos con mimos y atención perfectamente medida.",
+      "usadoSesion": false,
+      "descripcion": "<p>Es cierto que el Gato faldero pasa mucho tiempo en el regazo de los humanos, pero no solo para dormir. Los bípedos necesitan un montón de cuidado y atención, y este minino se ha puesto como misión proporcionársela. A veces tratan de levantarse demasiado pronto y hay que mantenerlos en la cama bajo el cómodo peso de un felino; otras, duermen demasiado, casi a punto de saltarse las horas de rellenado de la comida, y necesitan que se lo recuerden vehementemente. De vez en cuando, un humano también necesita besitos de nariz, calor en los pies, ejercicio, mimos solidarios o una buena sorpresa, y el Gato faldero siempre cumple.</p>"
+    }
+  },
+  {
+    "_id": "catHist000000014",
+    "name": "Bebé malcriado",
+    "type": "trasfondo",
+    "img": "systems/cats-of-catthulhu/assets/icons/trasfondo.svg",
+    "system": {
+      "estiloVida": "casero",
+      "tipoRaza": "puraRaza",
+      "arquetipoSugerido": "Mimiado",
+      "ventaja": "Sabe exigir obediencia a sus sirvientes humanos mediante miradas, gruñidos o toques de zarpa.",
+      "usadoSesion": false,
+      "descripcion": "<p>El Bebé malcriado también suele ocupar un regazo, pero no para servir a ningún humano, y es mejor para ellos que no lo acaricien ni mucho ni poco. Una sesión de mimos tampoco es ninguna excusa para llegar tarde al rellenado. Dado que la Gran Idea declara a los humanos como sirvientes, el Bebé se siente en su derecho de explotarlos para su deseo y capricho. Aquellos que flaquean se ganan un recordatorio, desde una mirada hasta un gruñido o un toque de las zarpas bien calculado.</p>"
+    }
+  },
+  {
+    "_id": "catHist000000015",
+    "name": "Ratonero",
+    "type": "trasfondo",
+    "img": "systems/cats-of-catthulhu/assets/icons/trasfondo.svg",
+    "system": {
+      "estiloVida": "casero",
+      "tipoRaza": "mestizo",
+      "arquetipoSugerido": "Gatillo",
+      "ventaja": "Patrulla incansable y cazador experto de ratas, ratones y sirvientes del dios Rata.",
+      "usadoSesion": false,
+      "descripcion": "<p>Los Ratoneros suelen mirar con desprecio a aquellos que aceptan cobijo y compañía humana sin dar nada a cambio. Ya vivan en una casa o un granero, el Ratonero patrulla en busca de alimañas y convierte los problemas en fuente de alimento y orgullo. Ratas en el grano, conejos en el jardín, ratones en las despensas y muchos otros pueden convertirse en presa del Ratonero y, para el dios Rata, su nombre es Enemigo.</p>"
+    }
+  },
+  {
+    "_id": "catHist000000016",
+    "name": "Semental",
+    "type": "trasfondo",
+    "img": "systems/cats-of-catthulhu/assets/icons/trasfondo.svg",
+    "system": {
+      "estiloVida": "casero",
+      "tipoRaza": "puraRaza",
+      "arquetipoSugerido": "Gatillo",
+      "ventaja": "Físico superior, determinación indomable y numerosos conocidos (y descendientes) en el vecindario.",
+      "usadoSesion": false,
+      "descripcion": "<p>El Semental, normalmente un macho intacto, considera privilegio y labor suya pasar su físico superior y su naturaleza firme a las futuras generaciones tantas veces como sea posible. Cualquier miembro fértil del sexo opuesto es una pareja potencial, aunque otros Pura raza similares siempre tienen prioridad. Al contrario que el Criador, el Semental no tolera interferencia humana o gatuna en su selección personal de afortunados amantes.</p>"
+    }
+  },
+  {
+    "_id": "catHist000000017",
+    "name": "Holgazán",
+    "type": "trasfondo",
+    "img": "systems/cats-of-catthulhu/assets/icons/trasfondo.svg",
+    "system": {
+      "estiloVida": "casero",
+      "tipoRaza": "mestizo",
+      "arquetipoSugerido": "Profeta Tigre",
+      "ventaja": "Al dormir más que nadie, extrae sabiduría crucial del Sueño justo en el momento oportuno.",
+      "usadoSesion": false,
+      "descripcion": "<p>Los Holgazanes duermen incluso más que otros Profetas Tigre, hasta el punto de molestarles los momentos de vigilia incluso para comer. Un personaje Holgazán siempre arrastra las patas, es el último en actuar y el primero en convertir un aburrido retraso en siesta. Otros encuentran esta pereza molesta, pero, a veces, los Holgazanes sacan sabiduría del Sueño en momentos cruciales.</p>"
+    }
+  },
+  {
+    "_id": "catHist000000018",
+    "name": "Madre (o Padre) de todos",
+    "type": "trasfondo",
+    "img": "systems/cats-of-catthulhu/assets/icons/trasfondo.svg",
+    "system": {
+      "estiloVida": "casero",
+      "tipoRaza": "puraRaza",
+      "arquetipoSugerido": "Profeta Tigre",
+      "ventaja": "Su empatía y firmeza calman a gatos ariscos, perros hostiles y humanos atormentados.",
+      "usadoSesion": false,
+      "descripcion": "<p>La Madre (o Padre) de todos es un alma sabia que cree que el saber más elevado es la amabilidad. Ve al gatito asustado en el gato más arisco, el aliado potencial en el perro que gruñe y la salvación en el alma del humano más cruel. Todas las criaturas sufren, y el sufrimiento merece consuelo. Sin embargo, el mal comportamiento debe siempre frenarse y corregirse.</p>"
+    }
+  },
+  {
+    "_id": "catHist000000019",
+    "name": "Switcher",
+    "type": "trasfondo",
+    "img": "systems/cats-of-catthulhu/assets/icons/trasfondo.svg",
+    "system": {
+      "estiloVida": "casero",
+      "tipoRaza": "mestizo",
+      "arquetipoSugerido": "Bipedólogo",
+      "ventaja": "Ha memorizado secuencias y gestos rituales para accionar interruptores, armarios, radios, teléfonos y puertas.",
+      "usadoSesion": false,
+      "descripcion": "<p>Incluso más que el resto de Toqueteadores, el Switcher observa cuando los humanos usan sus artilugios y memoriza las secuencias y gestos rituales que manipulan armarios cerrados, interruptores de pared, pianos, radios, balanzas, retretes, ordenadores, teléfonos, puertas que se abren o deslizan e incluso las peligrosas cosas afiladas y las que queman en las habitaciones de comida.</p>"
+    }
+  },
+  {
+    "_id": "catHist000000020",
+    "name": "Alma sensible",
+    "type": "trasfondo",
+    "img": "systems/cats-of-catthulhu/assets/icons/trasfondo.svg",
+    "system": {
+      "estiloVida": "casero",
+      "tipoRaza": "puraRaza",
+      "arquetipoSugerido": "Bipedólogo",
+      "ventaja": "Lee vínculos de miedo, obligación, avaricia y amor entre humanos y predice sus reacciones.",
+      "usadoSesion": false,
+      "descripcion": "<p>Calculador, tímido, silencioso y solitario. El Alma sensible es uno de los gatos menos resueltos. No fija sus ojos y orejas en dedos o artilugios, sino en los más críticos patrones de conducta del comportamiento humano: la forma en la que crean vínculos de miedo, obligación, avaricia y amor. El Sensible puede predecir lo que hará este humano cuando este otro llegue tarde a casa, hasta qué punto puede un gato salirse con la suya con cierta gente o si un bípedo de la familia percibe a un recién llegado como un peligro y si debería.</p>"
+    }
+  },
+  {
+    "_id": "catHist000000021",
+    "name": "Gato de circo",
+    "type": "trasfondo",
+    "img": "systems/cats-of-catthulhu/assets/icons/trasfondo.svg",
+    "system": {
+      "estiloVida": "concurso",
+      "tipoRaza": "mestizo",
+      "arquetipoSugerido": "Gatóbata",
+      "ventaja": "Descubre similitud entre un desafío y uno de sus trucos entrenados (ej. saltar a través del fuego) para facilitar el éxito.",
+      "usadoSesion": false,
+      "descripcion": "<p>Los Gatos de circo se han sometido a largos periodos de entrenamiento con seres humanos, principalmente, por supuesto, para enseñarles a ofrecer las recompensas en el momento adecuado. En el transcurso de una aventura, un Gato de circo puede descubrir que cierto desafío tiene similitud con uno de sus trucos en concreto, por lo que el éxito es más fácil de conseguir. Por ejemplo, quizás esté acostumbrado al «aro de llamas» y pueda saltar aquel pequeño fuego sin miedo.</p>"
+    }
+  },
+  {
+    "_id": "catHist000000022",
+    "name": "Artista refinado",
+    "type": "trasfondo",
+    "img": "systems/cats-of-catthulhu/assets/icons/trasfondo.svg",
+    "system": {
+      "estiloVida": "concurso",
+      "tipoRaza": "puraRaza",
+      "arquetipoSugerido": "Gatóbata",
+      "ventaja": "Disciplina perfeccionista y dominio acrobático imperturbable ante cualquier público o presión.",
+      "usadoSesion": false,
+      "descripcion": "<p>Entrenadores, asociados, público callejero, estadios llenos... Ninguno significa nada. El único público que importa es el mismo Arte, y su único testigo cualificado es el Artista refinado. Hacer el siguiente truco a la perfección: esos son los únicos instantes que merecen ser llamados vida. Pero la perfección siempre se escapa con cada nuevo éxito que revela un abismo entre lo ideal y lo real. No podemos sino fallar. Pero no aceptamos el fracaso. Volvemos a intentarlo.</p>"
+    }
+  },
+  {
+    "_id": "catHist000000023",
+    "name": "Favorito del público",
+    "type": "trasfondo",
+    "img": "systems/cats-of-catthulhu/assets/icons/trasfondo.svg",
+    "system": {
+      "estiloVida": "concurso",
+      "tipoRaza": "mestizo",
+      "arquetipoSugerido": "Mimiado",
+      "ventaja": "Hechiza a multitudes de cualquier especie para ponerlas de su lado con sus pataletas y carisma.",
+      "usadoSesion": false,
+      "descripcion": "<p>¿Por qué someterse a las humillaciones de una carrera? ¿Por qué tolerar los torpes acicalamientos, los viajes nauseabundos, el aire frío, las habitaciones asfixiantes, la bazofia, la miríada incesante de bípedos torpes trastabillando de aquí para allá o el tres veces maldito ruido? ¡Porque les encantas, cariño! El Favorito del público hechiza a un gran número de seres sin importar la especie o el lugar. Sus muchas vulnerabilidades y pataletas invitan al público a adorarle y a tenerlos de su lado. Hacerles querer que ganes es el mayor placer.</p>"
+    }
+  },
+  {
+    "_id": "catHist000000024",
+    "name": "Favorito de los jueces",
+    "type": "trasfondo",
+    "img": "systems/cats-of-catthulhu/assets/icons/trasfondo.svg",
+    "system": {
+      "estiloVida": "concurso",
+      "tipoRaza": "puraRaza",
+      "arquetipoSugerido": "Mimiado",
+      "ventaja": "Huele el flujo del poder: identifica al instante al perro alfa, líder humano o autoridad felina.",
+      "usadoSesion": false,
+      "descripcion": "<p>Un ruido apenas perceptible puede hacer que el Favorito de los jueces huela el poder. Ya sea en el suelo de un concurso felino o en la habitación con solo un purrñado de humanos, sabe elegir a quién impresionar y a quién ignorar sin peligro. El mismo método aplica incluso fuera del enrarecido mundo de los trofeos: ¿cuál de estos perros es el alfa? ¿Qué humano dirige al resto? ¿Qué gatos reconocen la autoridad de aquel anciano de la esquina y cuáles no? Descubre el flujo del poder y hace lo que sea necesario para agradar a aquellos que lo manejan.</p>"
+    }
+  },
+  {
+    "_id": "catHist000000025",
+    "name": "Portento físico",
+    "type": "trasfondo",
+    "img": "systems/cats-of-catthulhu/assets/icons/trasfondo.svg",
+    "system": {
+      "estiloVida": "concurso",
+      "tipoRaza": "mestizo",
+      "arquetipoSugerido": "Gatillo",
+      "ventaja": "Musculatura entrenada y conocimiento anatómico propio de la forma ideal de Fftar-Axlan.",
+      "usadoSesion": false,
+      "descripcion": "<p>Al igual que el Artista considera que nadie está cualificado para juzgar el Arte, el Portento físico se deleita, alardea y trabaja en la perfección física para exactamente una purrsona: él mismo. Estos hombros son la encarnación de la forma ideal de Fftar-Axlan... aunque la curva del tendón central podría ser un poco más pronunciada. Patear ayuda. Estos cuartos traseros son ideales para propulsarlo por encima de aquel perro patán... Un poquito más de carne en la dieta y más brincos por la mañana para fortalecerlos un pelín más.</p>"
+    }
+  },
+  {
+    "_id": "catHist000000026",
+    "name": "Criador",
+    "type": "trasfondo",
+    "img": "systems/cats-of-catthulhu/assets/icons/trasfondo.svg",
+    "system": {
+      "estiloVida": "concurso",
+      "tipoRaza": "puraRaza",
+      "arquetipoSugerido": "Gatillo",
+      "ventaja": "Acostumbrado a jaulas, confinamiento y persecuciones de codiciosos cultistas de Mammon.",
+      "usadoSesion": false,
+      "descripcion": "<p>El trabajo del Criador, al contrario que el autoproclamado Semental, está supervisado por los humanos. Por razones de moda gatuna generalmente ocultas a los propios gatos, los humanos consideran valiosa la herencia genética de este felino. Para una hembra, esto puede significar una vida de confinamiento y cada celo una oportunidad para sus dueños y no para ella misma. Incluso los Criadores macho, aliviados de la carga de la preñez y el parto, suelen vivir enjaulados como una mera máquina biológica. Escapar de dichas circunstancias puede catapultar al Criador a una vida de aventura y persecución por cultistas humanos de Mammon.</p>"
+    }
+  },
+  {
+    "_id": "catHist000000027",
+    "name": "Belleza nerviosa",
+    "type": "trasfondo",
+    "img": "systems/cats-of-catthulhu/assets/icons/trasfondo.svg",
+    "system": {
+      "estiloVida": "concurso",
+      "tipoRaza": "mestizo",
+      "arquetipoSugerido": "Profeta Tigre",
+      "ventaja": "En profunda sintonía con el Sueño; percibe con facilidad el mal y las fauces del Caos en la vigilia.",
+      "usadoSesion": false,
+      "descripcion": "<p>Para la Belleza nerviosa, en armonía con lo espiritual, el mundo físico tiene poco sentido. Una y otra vez alguien la saca del Sueño, donde la canción de los vivientes aviva la llama que dispersa las nieblas de la entropía y muestra un mundo de tintineantes objetos inertes, ajetreo e incomprensibles escenas. Los humanos la adoran, ¿y qué? La mayoría de las veces, cuando los acontecimientos de la vigilia revelan algo de significado, muestran el mal y las fauces del Caos.</p>"
+    }
+  },
+  {
+    "_id": "catHist000000028",
+    "name": "Diva",
+    "type": "trasfondo",
+    "img": "systems/cats-of-catthulhu/assets/icons/trasfondo.svg",
+    "system": {
+      "estiloVida": "concurso",
+      "tipoRaza": "puraRaza",
+      "arquetipoSugerido": "Profeta Tigre",
+      "ventaja": "Autoridad majestuosa que silencia a todos en la sala cuando decide dispensar su sabiduría.",
+      "usadoSesion": false,
+      "descripcion": "<p>Qué cruz, el conocimiento. Estos cachorros necesitan sabiduría, es cierto, pobrecitos, ¿pero de verdad se espera de uno que la dé bajo estas condiciones? Todo el mundo atento, dejad de juguetear. Uno necesita agua, ¿cómo esperan que hable si no? Pero vaya, qué ofendidos se muestran algunos cuando casi no usaban este cojín que uno, simplemente, necesita ahora. Bueno, será suficiente. ¿Está todo el mundo prestando atención? ¿Mmm? Escuchad, entonces, las palabras de la Diva.</p>"
+    }
+  },
+  {
+    "_id": "catHist000000029",
+    "name": "Experto trotamundos",
+    "type": "trasfondo",
+    "img": "systems/cats-of-catthulhu/assets/icons/trasfondo.svg",
+    "system": {
+      "estiloVida": "concurso",
+      "tipoRaza": "mestizo",
+      "arquetipoSugerido": "Bipedólogo",
+      "ventaja": "Reconoce paralelismos con alguno de los cientos de lugares que visitó para ganar ventaja en la escena.",
+      "usadoSesion": false,
+      "descripcion": "<p>La mente de un gato puede ver el mundo como un complejo mapa de escenas conectadas por transiciones más o menos memorables. El Experto trotamundos conoce cientos de sitios, conectados por horas, días o semanas de viaje. A lo largo del curso de una aventura, el gato puede descubrir algo sobre una situación, no importa cuán extraña sea, que le recuerda a algún sitio que una vez visitó, y usar esta familiarización para tener ventaja.</p>"
+    }
+  },
+  {
+    "_id": "catHist000000030",
+    "name": "Sabio del conocimiento foráneo",
+    "type": "trasfondo",
+    "img": "systems/cats-of-catthulhu/assets/icons/trasfondo.svg",
+    "system": {
+      "estiloVida": "concurso",
+      "tipoRaza": "puraRaza",
+      "arquetipoSugerido": "Bipedólogo",
+      "ventaja": "Reconoce idiomas, símbolos, objetos, olores o costumbres foráneas ajenas al escenario para sacar información útil.",
+      "usadoSesion": false,
+      "descripcion": "<p>El comportamiento humano varía dependiendo del lugar. Un Bipedólogo ambicioso que quiera entender a los Primeros Sirvientes debería estudiarlos en más de un territorio. Algunos viven en museos, universidades o librerías; otros, acompañan a exploradores y trotamundos. Ya sea por contacto físico o estudio, el Sabio del conocimiento foráneo ha sido expuesto a ideas, idiomas, imaginerías, objetos, olores, animales y bípedos de muchas partes del mundo. En el transcurso de una aventura, un Sabio puede reconocer algo alógeno al escenario y sacar de ello información útil.</p>"
+    }
+  }
+]

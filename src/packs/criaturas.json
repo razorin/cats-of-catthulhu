@@ -1,0 +1,138 @@
+[
+  {
+    "_id": "catCrit000000001",
+    "name": "Ratón / Pequeña Alimaña",
+    "type": "criatura",
+    "img": "systems/cats-of-catthulhu/assets/icons/criatura.svg",
+    "system": {
+      "naturaleza": "noGato",
+      "tamano": "presa",
+      "esPresa": true,
+      "belicoso": false,
+      "inmuneAturdir": false,
+      "resumen": "Presa escurridiza (1dG). Al ser herida muere; al ser agarrada queda a merced del gato.",
+      "heridas": { "value": 0, "max": 3 },
+      "descripcion": "<p>Pequeñas alimañas para las que los gatos cazadores han evolucionado. En Gateríos se consideran <strong>Presas</strong> y tiran un solo dado de Gato (1dG). Aturdir a un ratón lo hace volar, dejándolo semiinconsciente; herirlo lo mata al instante.</p>",
+      "notas": "<p>Recuerda: como No-Gato, solo consigue éxito con 1–2 (Gatito Triste).</p>"
+    }
+  },
+  {
+    "_id": "catCrit000000002",
+    "name": "Insecto / Heraldo del Dios Insecto",
+    "type": "criatura",
+    "img": "systems/cats-of-catthulhu/assets/icons/criatura.svg",
+    "system": {
+      "naturaleza": "noGato",
+      "tamano": "presa",
+      "esPresa": true,
+      "belicoso": false,
+      "inmuneAturdir": false,
+      "resumen": "Presa diminuta (1dG) o espía menor del dios Insecto.",
+      "heridas": { "value": 0, "max": 3 },
+      "descripcion": "<p>Cualquier insecto común —o un pequeño heraldo del dios Insecto— que se atreva a arrastrarse o volar al alcance de las zarpas de un gato. Tira 1dG en Gateríos y muere si sufre el efecto Herir.</p>",
+      "notas": ""
+    }
+  },
+  {
+    "_id": "catCrit000000003",
+    "name": "Rata de Ciudad Adulta",
+    "type": "criatura",
+    "img": "systems/cats-of-catthulhu/assets/icons/criatura.svg",
+    "system": {
+      "naturaleza": "noGato",
+      "tamano": "gato",
+      "esPresa": false,
+      "belicoso": true,
+      "inmuneAturdir": false,
+      "resumen": "Roedor agresivo con dientes afilados (2dG + 1 éxito automático).",
+      "heridas": { "value": 0, "max": 3 },
+      "descripcion": "<p>Las ratas de alcantarilla y los siervos aguerridos del dios Rata no son simples presas indefensas: muerden con saña y luchan acorraladas. Cuenta con dientes afilados (éxito automático en Gateríos).</p>",
+      "notas": "<p>Un Gatillo puede atrapar una rata de ciudad adulta con suerte.</p>"
+    }
+  },
+  {
+    "_id": "catCrit000000004",
+    "name": "Gato Callejero Rival",
+    "type": "criatura",
+    "img": "systems/cats-of-catthulhu/assets/icons/gato.svg",
+    "system": {
+      "naturaleza": "gatoRival",
+      "tamano": "gato",
+      "esPresa": false,
+      "belicoso": false,
+      "inmuneAturdir": false,
+      "resumen": "Felino territorial dispuesto a bufar y disputar el callejón (2dG).",
+      "heridas": { "value": 0, "max": 3 },
+      "descripcion": "<p>Un gato rival que defiende su territorio o un cubo de basura prometedor. Recuerda que <strong>Aturdir</strong> a otro gato cuenta como ganar la pelea sin derramar sangre; <strong>Herir</strong> es algo muy serio y provoca una herida real.</p>",
+      "notas": "<p>Activa 'Belicoso' si este rival es un Gatillo veterano.</p>"
+    }
+  },
+  {
+    "_id": "catCrit000000005",
+    "name": "Perro Guardián Grande",
+    "type": "criatura",
+    "img": "systems/cats-of-catthulhu/assets/icons/criatura.svg",
+    "system": {
+      "naturaleza": "noGato",
+      "tamano": "grande",
+      "esPresa": false,
+      "belicoso": true,
+      "inmuneAturdir": false,
+      "resumen": "Rival grande y feroz con fauces peligrosas (2dG + 1 éxito automático).",
+      "heridas": { "value": 0, "max": 3 },
+      "descripcion": "<p>Un perro grande y territorial. Se le puede aturdir bufándole, arqueando la espalda y erizando la cola para hacerle frenar temporalmente. Si agarra a un gato con sus fauces, podrá lanzarlo por los aires en el siguiente asalto que gane.</p>",
+      "notas": "<p>Las heridas causadas por un gato apenas le hacen daño real debido a su tamaño.</p>"
+    }
+  },
+  {
+    "_id": "catCrit000000006",
+    "name": "Humano / Simple Bípedo",
+    "type": "criatura",
+    "img": "systems/cats-of-catthulhu/assets/icons/criatura.svg",
+    "system": {
+      "naturaleza": "noGato",
+      "tamano": "grande",
+      "esPresa": false,
+      "belicoso": false,
+      "inmuneAturdir": false,
+      "resumen": "Bípedo distraído (Simples Bípedos: necesita 2 éxitos para entender al gato).",
+      "heridas": { "value": 0, "max": 3 },
+      "descripcion": "<p>Un humano corriente —mayordomo, vecino, guardián o propietario— que vive en la feliz ignorancia de la Gran Lucha. Entender incluso las necesidades más básicas de un gato es un <strong>Desafío Difícil</strong> para él (usa el botón <em>Simples Bípedos</em>). Influenciar su mente requiere contacto sereno y un Desafío Difícil (el Profeta Tigre es GATET).</p>",
+      "notas": ""
+    }
+  },
+  {
+    "_id": "catCrit000000007",
+    "name": "Cultista de un Dios Animal",
+    "type": "criatura",
+    "img": "systems/cats-of-catthulhu/assets/icons/criatura.svg",
+    "system": {
+      "naturaleza": "noGato",
+      "tamano": "grande",
+      "esPresa": false,
+      "belicoso": true,
+      "inmuneAturdir": false,
+      "resumen": "Bípedo fanático al servicio de oscuras cábalas y rituales impíos (2dG + belicoso).",
+      "heridas": { "value": 0, "max": 3 },
+      "descripcion": "<p>Miembro de una siniestra conspiración dedicada a recrear patrones físicos perfectos e invocar presencias de otras dimensiones. Puede ir armado con escobas, cuchillos rituales o redes para gatos.</p>",
+      "notas": "<p>Si agarra a un gato con las manos, puede arrojarlo en el siguiente asalto.</p>"
+    }
+  },
+  {
+    "_id": "catCrit000000008",
+    "name": "Sirviente del Caos (Chuchgoth)",
+    "type": "criatura",
+    "img": "systems/cats-of-catthulhu/assets/icons/criatura.svg",
+    "system": {
+      "naturaleza": "noGato",
+      "tamano": "monstruoso",
+      "esPresa": false,
+      "belicoso": true,
+      "inmuneAturdir": true,
+      "resumen": "Entidad sobrenatural enorme con demasiados ojos y tentáculos (usa Muerte Súbita).",
+      "heridas": { "value": 0, "max": 3 },
+      "descripcion": "<p>Un monstruoso sirviente traído a través de una fisura dimensional como la de Purr-Niggupuaj. Demasiado grande y alienígena para notar los intentos normales de Aturdir o Herir; frenarlo requiere valor extremo, ingenio o un Gaterío a <strong>Muerte Súbita</strong>.</p>",
+      "notas": "<p>El Director de Gatos puede permitir que afecte a múltiples combatientes a la vez.</p>"
+    }
+  }
+]

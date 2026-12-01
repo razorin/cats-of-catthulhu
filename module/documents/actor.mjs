@@ -1,0 +1,156 @@
+import { CATTHULHU } from "../config.mjs";
+
+/**
+ * Documento Actor personalizado para Cats of Catthulhu (Gato y Criatura/No-Gato).
+ */
+export class CatthulhuActor extends Actor {
+  /** @override */
+  async _preCreate(data, options, user) {
+    await super._preCreate(data, options, user);
+    const updates = {};
+
+    if (!data.img || data.img === "icons/svg/mystery-man.svg") {
+      updates.img = CATTHULHU.ICONS[this.type] ?? CATTHULHU.ICONS.gato;
+    }
+
+    if (this.type === "gato") {
+      updates.prototypeToken = foundry.utils.mergeObject(
+        {
+          actorLink: true,
+          disposition: CONST.TOKEN_DISPOSITIONS.FRIENDLY,
+          displayName: CONST.TOKEN_DISPLAY_MODES.HOVER,
+          displayBars: CONST.TOKEN_DISPLAY_MODES.HOVER,
+          bar1: { attribute: "heridas" },
+          bar2: { attribute: "chuches" },
+        },
+        data.prototypeToken ?? {}
+      );
+    } else if (this.type === "criatura") {
+      updates.prototypeToken = foundry.utils.mergeObject(
+        {
+          actorLink: false,
+          disposition: CONST.TOKEN_DISPOSITIONS.HOSTILE,
+          displayName: CONST.TOKEN_DISPLAY_MODES.HOVER,
+          displayBars: CONST.TOKEN_DISPLAY_MODES.HOVER,
+          bar1: { attribute: "heridas" },
+        },
+        data.prototypeToken ?? {}
+      );
+    }
+
+    if (Object.keys(updates).length > 0) {
+      this.updateSource(updates);
+    }
+  }
+
+  /** Arquetipo activo del Personaje Gato (primer ítem de tipo arquetipo). */
+  get arquetipo() {
+    return this.items.find((i) => i.type === "arquetipo") ?? null;
+  }
+
+  /** Trasfondo / Historia Gatuna activa del Personaje Gato. */
+  get trasfondo() {
+    return this.items.find((i) => i.type === "trasfondo") ?? null;
+  }
+
+  /** Experiencias ganadas por el Personaje Gato. */
+  get experiencias() {
+    return this.items.filter((i) => i.type === "experiencia");
+  }
+
+  /** Gasta una Chuche (si dispone de ellas). */
+  async gastarChuche(cantidad = 1) {
+    if (this.type !== "gato") return false;
+    const actual = this.system.chuches.value;
+    if (actual < cantidad) {
+      ui.notifications?.warn(game.i18n.localize("CATTHULHU.Warnings.NoChuches"));
+      return false;
+    }
+    await this.update({ "system.chuches.value": Math.max(0, actual - cantidad) });
+    return true;
+  }
+
+  /** Gana una Chuche hasta el máximo de 3. */
+  async ganarChuche(cantidad = 1) {
+    if (this.type !== "gato") return false;
+    const { value, max } = this.system.chuches;
+    if (value >= max) {
+      ui.notifications?.info(game.i18n.localize("CATTHULHU.Warnings.MaxChuches"));
+      return false;
+    }
+    await this.update({ "system.chuches.value": Math.min(max, value + cantidad) });
+    return true;
+  }
+
+  /** Gasta una de las 7 vidas irremplazables. */
+  async gastarVida(cantidad = 1) {
+    if (this.type !== "gato") return false;
+    const actual = this.system.vidas.value;
+    if (actual <= 0) {
+      ui.notifications?.warn(game.i18n.localize("CATTHULHU.Warnings.NoLives"));
+      return false;
+    }
+    const nueva = Math.max(0, actual - cantidad);
+    const updateData = { "system.vidas.value": nueva };
+    if (nueva === 0) updateData["system.muerto"] = true;
+    await this.update(updateData);
+    return true;
+  }
+
+  /** Aplica heridas (0..3). Avisa si el gato ya estaba Moribundo. */
+  async sufrirHerida(cantidad = 1) {
+    const actual = this.system.heridas.value;
+    const max = this.system.heridas.max ?? 3;
+    if (this.type === "gato" && actual >= max) {
+      await this.update({ "system.muerto": true });
+      ui.notifications?.error(
+        game.i18n.format("CATTHULHU.Warnings.MoribundDeath", { name: this.name })
+      );
+      return { died: true, heridas: max };
+    }
+    const nueva = Math.min(max, actual + cantidad);
+    await this.update({ "system.heridas.value": nueva });
+    return { died: false, heridas: nueva };
+  }
+
+  /** Cura heridas (mínimo 0). */
+  async curarHerida(cantidad = 1) {
+    const actual = this.system.heridas.value;
+    if (actual <= 0) return false;
+    await this.update({ "system.heridas.value": Math.max(0, actual - cantidad) });
+    return true;
+  }
+
+  /** Sacrifica todas las vidas en un Destello de Gloria. */
+  async activarDestelloGloria() {
+    if (this.type !== "gato") return false;
+    await this.update({
+      "system.vidas.value": 0,
+      "system.muerto": true,
+    });
+    return true;
+  }
+
+  /** Reinicia recursos de inicio de sesión para un Gato. */
+  async reiniciarSesion({ curarHeridas = false } = {}) {
+    if (this.type !== "gato") return;
+    const updates = {
+      "system.chuches.value": 1,
+      "system.marcado.glandulasVacias": false,
+    };
+    if (curarHeridas) {
+      updates["system.heridas.value"] = 0;
+    }
+    await this.update(updates);
+
+    const trasfondosUsados = this.items.filter(
+      (i) => i.type === "trasfondo" && i.system.usadoSesion
+    );
+    if (trasfondosUsados.length > 0) {
+      await this.updateEmbeddedDocuments(
+        "Item",
+        trasfondosUsados.map((t) => ({ _id: t.id, "system.usadoSesion": false }))
+      );
+    }
+  }
+}

@@ -1,0 +1,455 @@
+{
+  "TYPES": {
+    "Actor": {
+      "gato": "Personaje Gato",
+      "criatura": "Criatura / No-Gato"
+    },
+    "Item": {
+      "arquetipo": "Arquetipo",
+      "trasfondo": "Historia Gatuna",
+      "experiencia": "Experiencia"
+    }
+  },
+  "CATTHULHU": {
+    "Any": "Cualquiera",
+    "Sheet": {
+      "Gato": "Hoja de Personaje Gato",
+      "Criatura": "Hoja de Criatura / No-Gato",
+      "Item": "Hoja de Ítem Felino",
+      "Tabs": {
+        "Ficha": "Ficha Felina",
+        "Aventuras": "Experiencias y Pata",
+        "Chuleta": "Reglas y Tablas"
+      },
+      "ChangePortrait": "Haz clic para cambiar el retrato del gato",
+      "DrawKitty": "¡Dibuja tu gatito aquí!",
+      "CatNamePlaceholder": "Nombre del gato...",
+      "Player": "Jugador",
+      "NoNumbersMotto": "No se admiten números · ¡Que no se te olvide ser genial!",
+      "BeAwesomeMotto": "No se admiten números · Se permite su copia para uso prrrrrsonal · ¡Que no se te olvide ser genial!",
+      "IndexCardTitle": "Cats of Catthulhu — HOJA DE PERSONAJE",
+      "OtherNames": "Otros nombres / apodos",
+      "OtherNamesPlaceholder": "Lord Rexington, Muerdecuellos, «gato»...",
+      "Lifestyle": "Estilo de vida",
+      "BreedType": "Linaje",
+      "BreedName": "Raza",
+      "BreedPlaceholder": "Siamés, Bosque noruego, Común...",
+      "Hunting": "La caza",
+      "PhysicalDescription": "Descripción física",
+      "FurColor": "Color del pelaje",
+      "FurColorPlaceholder": "Negro, carey, calicó, blanco, atigrado...",
+      "FurLength": "Tipo de pelo",
+      "EyeColor": "Color de ojos",
+      "EyeColorPlaceholder": "Ámbar, verde, heterocromía...",
+      "Voice": "Voz / maullido",
+      "VoicePlaceholder": "Agudo, grave y rasgado, silencioso...",
+      "Sex": "Sexo",
+      "SexPlaceholder": "Macho, hembra...",
+      "Neutered": "Castrado / esterilizado",
+      "Marks": "Cicatrices, marcas o dedos de más",
+      "MarksPlaceholder": "Oreja mordida, olor a callejón, siete dedos...",
+      "Archetype": "Arquetipo",
+      "Background": "Historia Gatuna (Trasfondo)",
+      "Experiences": "Experiencias",
+      "ExperiencesHint": "Frases ganadas al sobrevivir a aventuras. No usan números y ayudan a convencer al DG de que eres el GATET.",
+      "AddExperience": "Nueva Experiencia",
+      "NoExperiences": "Aún no tiene Experiencias. Arrastra desde el compendio o crea una nueva tras vuestra primera aventura.",
+      "DropArchetype": "Arrastra aquí un Arquetipo del compendio (Gatóbata, Mimiado, Gatillo, Profeta Tigre o Bipedólogo) o crea uno personalizado.",
+      "DropBackground": "Arrastra aquí una Historia Gatuna del compendio (30 historias oficiales) o crea la tuya propia.",
+      "CreateCustom": "Crear propio",
+      "EditItem": "Editar",
+      "RemoveItem": "Quitar",
+      "SendToChat": "Mostrar en el chat",
+      "History": "Historia del gato",
+      "Notes": "Notas de campaña",
+      "Description": "Descripción",
+      "NoDescription": "Sin descripción adicional."
+    },
+    "Actions": {
+      "Challenge": "Desafío",
+      "Scuffle": "Gaterío",
+      "Perception": "Percepción",
+      "PerceptionHint": "Tirada rápida de 2dG para ver, oler o escuchar algo",
+      "DeathsDoor": "Muerte"
+    },
+    "Resources": {
+      "Chuches": "Chuches",
+      "ChuchesHint": "Máx. 3 · Repite 1 dado",
+      "ChucheSlot": "Clic para ajustar Chuches (máx. 3)",
+      "Wounds": "Heridas",
+      "WoundSlot": "Clic para ajustar Heridas (gatito vendado)",
+      "Lives": "Siete Vidas",
+      "LifeSlot": "Clic para ajustar las vidas restantes del gato"
+    },
+    "Lives": {
+      "Ordinal": "En su {ordinal}.ª vida",
+      "LastLife": "¡7.ª y última vida!",
+      "Deceased": "En el paraíso de Fftar-Axlan",
+      "DeceasedBanner": "Este valiente gato ha agotado sus siete vidas y caza eternamente junto a Fftar-Axlan.",
+      "Revive": "Restaurar vida"
+    },
+    "Difficulty": {
+      "Facil": "Fácil",
+      "FacilHint": "Requiere 1 éxito (Gatito Feliz)",
+      "Normal": "Normal",
+      "NormalHint": "1 éxito: progreso parcial · 2 éxitos: superado",
+      "Dificil": "Difícil",
+      "DificilHint": "Requiere 2 éxitos (ambos dados)",
+      "Extremo": "Extremo",
+      "ExtremoHint": "Solo GATET · Sin autoéxito ni Chuches · Cada fallo = 1 herida"
+    },
+    "Lifestyle": {
+      "Salvaje": "Gato salvaje",
+      "SalvajeHint": "Vive en la calle, buhardillas o naturaleza sin humanos fijos.",
+      "Casero": "Gato casero",
+      "CaseroHint": "Convive con humanos adoptados en un hogar común.",
+      "Concurso": "Gato de concurso",
+      "ConcursoHint": "Rodeado de lujo y mimos; sabe de caviar pero poco de ratones."
+    },
+    "BreedType": {
+      "Mestizo": "Mestizo",
+      "MestizoHint": "Fuerte, ágil y fácil de pasar desapercibido entre otros gatos.",
+      "PuraRaza": "Pura raza",
+      "PuraRazaHint": "Destaca y recibe mejor trato humano, pero tiene constitución más delicada."
+    },
+    "FurLength": {
+      "Corto": "Pelo corto",
+      "CortoHint": "Difícil de rastrear y menos vulnerable a agarrones; ideal para Gatillos.",
+      "Largo": "Pelo largo",
+      "LargoHint": "Resiste bien el frío y deslumbra a humanos, pero deja pelusas delatoras.",
+      "SinPelo": "Sin pelo",
+      "SinPeloHint": "Se escurre con facilidad, pero sufre el frío y destaca en la multitud."
+    },
+    "Hunting": {
+      "Supervivencia": "Caza para sobrevivir",
+      "Diversion": "Caza por diversión entre latitas",
+      "Ratonero": "Ratonero profesional / gato de granero",
+      "Juguetes": "Solo caza ovillos y láseres",
+      "Flojera": "Le da flojera cazar"
+    },
+    "WoundState": {
+      "Sano": "Sano",
+      "SanoDesc": "En perfecto estado felino.",
+      "Herido": "Herido",
+      "HeridoDesc": "Pierde GATET en desafíos físicos y estos suben 1 paso de dificultad (Fácil→Normal→Difícil→Extremo).",
+      "Incapacitado": "Incapacitado",
+      "IncapacitadoDesc": "No puede intentar desafíos físicos ni defenderse; los no físicos suben 1 paso de dificultad.",
+      "Moribundo": "Moribundo",
+      "MoribundoDesc": "Inconsciente. Solo se comunica en el Sueño. Morirá al final de la sesión sin ayuda extraordinaria; cualquier daño adicional lo mata al instante."
+    },
+    "Recovery": {
+      "LifeTooltip": "Gastar 1 Vida para recuperarse instantáneamente de 1 herida (siesta e invocación a Fftar-Axlan)",
+      "ChucheTooltip": "Gastar 1 Chuche (al final de la sesión) para curar 1 herida",
+      "LifeTitle": "Recuperación instantánea (Vida gastada)",
+      "LifeBody": "{name} se echa una rápida siesta, invoca a Fftar-Axlan en el Sueño, se lava y regresa como nuevo sacrificando una de sus siete vidas para siempre.",
+      "ChucheTitle": "Recuperación con Chuche",
+      "ChucheBody": "{name} gasta una Chuche al final de la aventura para lamer sus heridas y recuperarse."
+    },
+    "PettingCure": {
+      "Button": "Caricias (×3)",
+      "Tooltip": "La regla de sin Chuches: consigue exactamente 3 caricias de un humano amable para recuperar 1 Chuche.",
+      "Title": "La cura por caricias (Sin Chuches)",
+      "Body": "{name} persuade a un humano amable para recibir exactamente tres caricias detrás de las orejas y recupera 1 Chuche.",
+      "BodyMimiado": "¡Como Mimiado, {name} derrite el corazón de un humano sin esfuerzo, recibe sus tres caricias exactas y recupera 1 Chuche!"
+    },
+    "ArchetypeKey": {
+      "Bipedologo": "Bipedólogo (Toqueteador)",
+      "Gatillo": "Gatillo",
+      "Gatobata": "Gatóbata",
+      "Mimiado": "Mimiado",
+      "ProfetaTigre": "Profeta Tigre",
+      "Personalizado": "Personalizado"
+    },
+    "Archetype": {
+      "Key": "Arquetipo base",
+      "Nickname": "Mote / subtítulo",
+      "NicknamePlaceholder": "Ej. Toqueteador",
+      "Always": "Siempre...",
+      "AlwaysPlaceholder": "Ej. Siempre actúa el primero.",
+      "EasyTasks": "Con facilidad...",
+      "LuckyTasks": "Con suerte...",
+      "LinesPlaceholder": "Una capacidad o ejemplo por línea...",
+      "FlagActsFirst": "Actúa el primero (Gatóbata)",
+      "FlagScuffleAuto": "Éxito automático en Gateríos (Gatillo)",
+      "FlagAutoPets": "Siempre consigue caricias humanas (Mimiado)",
+      "FlagDreamSense": "Sensible al Sueño y vibraciones cósmicas (Profeta Tigre)"
+    },
+    "Background": {
+      "SuggestedLifestyle": "Estilo de vida sugerido",
+      "SuggestedBreed": "Linaje sugerido",
+      "SuggestedArchetype": "Arquetipo sugerido",
+      "Hook": "Gancho (1 vez/sesión)",
+      "HookPlaceholder": "Información o ventaja que recuerda de su pasado...",
+      "Available": "Disponible (1/sesión)",
+      "Used": "Usado esta sesión",
+      "OncePerSessionHint": "Una vez por sesión puedes usar el pasado de tu gato para pedir información útil o una ventaja al DG.",
+      "UsedTitle": "Historia Gatuna invocada",
+      "UsedBody": "{name} recuerda una lección aprendida en su pasado y solicita al Director de Gatos información útil o una ventaja en la escena."
+    },
+    "Experience": {
+      "Origin": "Aventura / origen",
+      "OriginPlaceholder": "Sesión o incidente donde la aprendió...",
+      "GatetContext": "Cuándo ayuda a ser GATET",
+      "GatetPlaceholder": "Ej. Conoce puertas automáticas o sirvientes del dios Insecto..."
+    },
+    "Scent": {
+      "Title": "Marcado (Tres cosas apestosas)",
+      "Hint": "Restriega la cara o patas para volver familiar hasta 3 personas, animales, lugares u objetos (dura hasta 24 h).",
+      "Slot1": "1.ª cosa marcada con olor...",
+      "Slot2": "2.ª cosa marcada con olor...",
+      "Slot3": "3.ª cosa marcada con olor...",
+      "EmptyGlands": "Glándulas vacías (necesitan tiempo para recargarse)",
+      "Clear": "Limpiar",
+      "ClearTooltip": "Borrar las marcas de olor (lluvia, limpieza o paso de 24 h)"
+    },
+    "OneThing": {
+      "Title": "La Gegla de Uma Cosha",
+      "Hint": "Un gato solo puede llevar una cosa a la vez en la boca o arrastrándola con los dientes.",
+      "CarryingToggle": "Llevando un objeto en la boca",
+      "Placeholder": "Qué lleva en la boca (llave, ratón, talismán...)",
+      "PencilReminder": "¡Recuerda hablar con un lápiz entre los dientes! Si te lo quitas, el gato suelta el objeto."
+    },
+    "Creature": {
+      "NamePlaceholder": "Nombre de la criatura o bípedo...",
+      "SummaryPlaceholder": "Ej. Perro guardián, cultista humano, ratón asustado...",
+      "Nature": "Naturaleza",
+      "Size": "Tamaño relativo",
+      "IsPrey": "Es Presa (tira solo 1dG en Gateríos)",
+      "IsFierce": "Belicoso / dientes afilados (1 éxito automático en Gateríos)",
+      "StunImmune": "Inmune a Aturdir (muy grande o sobrenaturalmente estúpido)",
+      "InvertedTitle": "Lógica de Dados de Gato para No-Gatos",
+      "InvertedLogicBanner": "Los dados siempre son para los gatos: 1–2 (Gatito Triste) es ÉXITO para esta criatura; 3–6 (Gatito Feliz) es FALLO para ella (bueno para los gatos)."
+    },
+    "CreatureNature": {
+      "NoGato": "No-Gato (1–2 éxito enemigo · 3–6 bueno para los gatos)",
+      "GatoRival": "Gato rival (3–6 éxito · 1–2 fallo)"
+    },
+    "CreatureSize": {
+      "Presa": "Presa (ratón, insecto, polluelo)",
+      "PresaHint": "Si un gato la hiere muere; si la agarra queda a su merced.",
+      "Gato": "Tamaño gato (otro felino, rata grande)",
+      "GatoHint": "Aturdir a otro gato gana la pelea; herir provoca 1 herida grave.",
+      "Grande": "Grande (perro, humano)",
+      "GrandeHint": "Empujar solo retrocede 1 paso; las heridas felinas apenas le dañan.",
+      "Monstruoso": "Monstruoso / sobrenatural",
+      "MonstruosoHint": "Ignora Aturdir normal; usa Muerte Súbita para frenarlo."
+    },
+    "ScuffleEffect": {
+      "Declared": "Efecto de Gaterío",
+      "Esquivar": "Esquivar",
+      "EsquivarShort": "Elude por completo todos los ataques del rival y puede aprovechar para huir.",
+      "Aturdir": "Aturdir",
+      "AturdirShort": "Confunde o sorprende al rival (impide actuar; gana peleas contra otros gatos).",
+      "Empujar": "Empujar",
+      "EmpujarShort": "Hace tambalearse al rival unos pasos hacia donde el ganador elija.",
+      "Agarrar": "Agarrar",
+      "AgarrarShort": "Se engancha con uñas y dientes; inmoviliza presas o cuelga de un humano.",
+      "Herir": "Herir",
+      "HerirShort": "Va a por sangre (mata presas pequeñas; provoca 1 herida seria a otro gato)."
+    },
+    "RollMode": {
+      "Desafio": "Desafío",
+      "Gaterio": "Gaterío",
+      "Muerte": "Encuentro con la muerte",
+      "Percepcion": "Percepción",
+      "SuerteFallo": "Fallo técnico (DG)",
+      "SuerteMenor": "Suerte menor (DG)",
+      "SuerteAciaga": "Suerte aciaga (DG)",
+      "Bipedos": "Simples Bípedos"
+    },
+    "Outcome": {
+      "DesafioExito": "¡Desafío superado!",
+      "DesafioParcial": "Progreso parcial",
+      "DesafioFracaso": "Fracaso",
+      "MuerteIleso": "¡Escapa ileso!",
+      "MuerteEscapa": "Escapa con una herida",
+      "MuerteFin": "Sin suerte... El gato muere",
+      "GaterioFuerte": "Asalto dominante (2+ éxitos)",
+      "GaterioUno": "1 éxito en el Gaterío",
+      "GaterioCero": "Sin éxitos en el asalto",
+      "PercepcionClara": "Se percata con total claridad",
+      "PercepcionParcial": "Se percata de lo que sucede",
+      "PercepcionNada": "No se ve ni los bigotes",
+      "SuerteFalloBien": "Todo funciona según lo previsto",
+      "SuerteFalloMal": "¡Fallo técnico! Algo se tuerce",
+      "SuerteMenorBien": "Sale a favor de los gatos",
+      "SuerteMenorMal": "Ocurre lo opuesto a lo que querían",
+      "SuerteAciagaBien": "Resisten la presión oscura",
+      "SuerteAciagaMal": "La oscuridad aprieta un poco más la soga",
+      "BipedosEntienden": "El bípedo comprende al gato",
+      "BipedosDensos": "Bípedo demasiado denso (no lo entiende)"
+    },
+    "Special": {
+      "GatillazoTitle": "¡GATILLAZO! (Dobles unos)",
+      "GatillazoDesc": "Fracaso estrepitoso y embarazoso. El jugador que tiró describe primero lo que sale mal (el DG puede premiar el ingenio con una Chuche).",
+      "BochornosoTitle": "¡ÉXITO BOCHORNOSO! (GATET + Dobles unos)",
+      "BochornosoDesc": "Obtienes el éxito automático por ser GATET en un desafío Fácil, ¡pero de la manera más ridícula y vergonzosa posible! Descríbelo tú primero.",
+      "MedianocheTitle": "¡MEDIANOCHE! (Dobles seises)",
+      "MedianocheDesc": "¡Éxito espectacular y triunfal! El jugador que realizó la tirada describe primero esta hazaña felina inolvidable.",
+      "SilencioUnosTitle": "¡REGLA DEL SILENCIO — MFDMTYCLC! (Triples unos)",
+      "SilencioSeisesTitle": "¡REGLA DEL SILENCIO — MFDMTYCLC! (Triples seises)",
+      "SilencioDesc": "1 entre 216: ¡Todo el mundo en la mesa guarda silencio absoluto! Nadie puede sugerir nada; solo el jugador que tiró describe el destino épico o catastrófico de su gato."
+    },
+    "Dialog": {
+      "ChallengeTitle": "Tirada de Desafío (2dG)",
+      "ChallengeTitleActor": "Desafío — {name}",
+      "ScuffleTitle": "Tirada de Gaterío",
+      "ScuffleTitleActor": "Gaterío — {name}",
+      "ReasonLabel": "¿Qué intenta hacer el gato?",
+      "ReasonPlaceholder": "Abrir el picaporte, saltar el muro, detectar un culto...",
+      "DifficultyLabel": "Dificultad del Desafío",
+      "GatetToggle": "Es el Gato Adecuado Tiene el Trabajo (GATET)",
+      "GatetHelp": "En Fácil/Normal/Difícil convierte un fallo en éxito automático. En Extremo es obligatorio para poder intentarlo (sin éxito automático).",
+      "ExtremeWarningTitle": "Desafío Extremo (Solo GATET)",
+      "ExtremeWarningBody": "No cuenta con éxito automático ni permite usar Chuches. Cada Gatito Triste provoca 1 herida (o daño equivalente a criterio del DG).",
+      "GloriaToggle": "¡GLORIA! (Intento glorioso: tira 3dG gastando 1 Vida)",
+      "GloriaSpendLife": "Descontar 1 Vida automáticamente de la ficha",
+      "WoundReminder": "Recordatorio de herida",
+      "RollCatDice": "Tirar Dados de Gato",
+      "BlazeOfGlory": "Destello de Gloria",
+      "ScuffleMotivoLabel": "Rival o situación del Gaterío",
+      "ScuffleMotivoPlaceholder": "Perro guardián, gato callejero, cultista...",
+      "ScuffleGatetCat": "GATET / Gatillo (1 éxito automático en Gateríos)",
+      "ScuffleFierceCreature": "Criatura belicosa o con dientes afilados (1 éxito automático)",
+      "SuddenDeathToggle": "Muerte Súbita (frenar a un enemigo enorme o monstruoso)",
+      "SuddenDeathHelp": "Ganes o pierdas, cada Gatito Triste permite al enemigo imponerte un efecto distinto simultáneo.",
+      "PreyToggle": "Es Presa (tira solo 1dG)",
+      "RollScuffle": "Tirar Gaterío",
+      "Cancel": "Cancelar"
+    },
+    "DeathsDoor": {
+      "Title": "Encuentro con la muerte",
+      "Desc": "Sacrifica 1 de las siete vidas irremplazables y tira 3dG (sin Chuches). 3 éxitos: ileso · 2 éxitos: escapa con 1 herida · 0–1 éxitos: muere.",
+      "Placeholder": "Caída desde el campanario, fauces de un chuchgoth...",
+      "SpendLife": "Tachar 1 Vida automáticamente ({vidas} restantes)",
+      "RollButton": "Tentar a la muerte (3dG)"
+    },
+    "Blaze": {
+      "Title": "¡DESTELLO DE GLORIA!",
+      "ConfirmTitle": "Confirmar Destello de Gloria",
+      "ConfirmBody": "<strong>{name}</strong> sacrificará <strong>todas sus vidas restantes</strong> y morirá automáticamente tras lograr un éxito espectacular (Medianoche) en este desafío, sin posibilidad de Encuentro con la muerte. ¿Confirmar el sacrificio heroico?",
+      "DefaultMotivo": "un último desafío desesperado",
+      "Body": "<p><strong>{name}</strong> se lanza sin dudarlo hacia <em>{motivo}</em> consumiendo todas sus vidas en un resplandor inmortal.</p><p>Consigue un <strong>éxito espectacular automático (Medianoche)</strong>. El jugador describe su glorioso triunfo final.</p>",
+      "Footer": "Que no está muerto lo que no para de dormitar — Fftar-Axlan recibe a un héroe."
+    },
+    "Chat": {
+      "GloriaBadge": "GLORIA 3dG",
+      "SuddenDeathBadge": "MUERTE SÚBITA",
+      "NonCatBadge": "NO-GATO",
+      "Successes": "Éxitos",
+      "EnemySuccesses": "Éxitos enemigos",
+      "Reroll": "Chuche",
+      "RerollChucheTooltip": "Gastar 1 Chuche para repetir este dado fallido",
+      "ApplyWounds": "Aplicar heridas",
+      "SuddenDeathEffects": "Muerte súbita — Efectos que inflige el enemigo por tus fallos",
+      "ChooseScuffleEffect": "Si ganas el asalto, elige un efecto de Gaterío:",
+      "ChucheUsed": "Chuche gastada para repetir dado"
+    },
+    "GM": {
+      "Title": "Asistente del Director de Gatos",
+      "LuckRollsTitle": "Tiradas del Director de Gatos",
+      "FalloTecnico": "Fallo técnico (Secreto)",
+      "FalloTecnicoHint": "2dG Fácil en secreto: con 2 fallos algo que debería funcionar se tuerce.",
+      "SuerteMenor": "Suerte menor (1dG)",
+      "SuerteMenorHint": "1dG para detalles menores: 3–6 sale bien para los gatos, 1–2 al revés.",
+      "SuerteAciaga": "Suerte aciaga (Difícil)",
+      "SuerteAciagaHint": "2dG Difícil: salvo 2 éxitos, las fuerzas oscuras aprietan más la soga.",
+      "Bipedos": "Simples Bípedos",
+      "BipedosHint": "2dG Difícil: los humanos necesitan 2 éxitos para entender qué quiere el gato.",
+      "BipedosMotivo": "¿Entiende {name} lo que le pide el gato?",
+      "PercepcionHint": "2dG: 1 éxito percibe, 2 éxitos percibe incluso distraído o lejos.",
+      "RingTheBell": "Poner el cascabel",
+      "BellTooltip": "La regla de la Siguiente cosa: avisa a todos los jugadores antes de avanzar la escena.",
+      "BellCardTitle": "¡Ponerle el cascabel al gato!",
+      "BellCardSubtitle": "La regla de la Siguiente cosa",
+      "BellCardBody": "<p><strong>«¡Vale! ¿Alguno de vosotros quiere hacer algo antes de que ocurra la Siguiente cosa?»</strong></p><p>Cada jugador tiene una oportunidad de actuar antes de que la trama avance.</p>",
+      "BellCardFooter": "Recuerda: los Gatóbatas siempre actúan primero.",
+      "ColonyTitle": "Colonia de Gatos",
+      "ResetSession": "Nueva sesión",
+      "ResetSessionTooltip": "Reinicia Chuches a 1, recarga glándulas y libera Historias Gatunas (sin curar heridas).",
+      "ResetSessionHeal": "Sesión + Curar",
+      "ResetSessionHealTooltip": "Reinicia Chuches a 1, cura todas las heridas y libera Historias Gatunas.",
+      "ActsFirstBadge": "Actúa 1.º",
+      "GiveChucheTooltip": "Premiar con +1 Chuche (icono de pez)",
+      "AwardChucheTitle": "¡Chuche recompensada!",
+      "AwardChucheBody": "El Director de Gatos premia el ingenio de <strong>{name}</strong> con una deliciosa Chuche.",
+      "NoCats": "No hay Personajes Gato creados todavía en este mundo.",
+      "ResetDone": "Sesión reiniciada para {count} gato(s): Chuches a 1 e Historias Gatunas listas.",
+      "ResetHealDone": "Nueva sesión lista para {count} gato(s): Chuches a 1 y todas las heridas curadas."
+    },
+    "Reference": {
+      "ChallengeTables": "Tablas de Desafíos",
+      "DiceKey": "d6 normal: 1–2 Gatito Triste (fallo) · 3–6 Gatito Feliz (éxito)",
+      "DifficultyCol": "Dificultad",
+      "RequiredCol": "Éxitos necesarios",
+      "ResultCol": "Interpretación",
+      "ExtremeSummary": "2 éxitos = éxito. Cada fallo causa 1 herida (1: Herido, 2: Incapacitado, 3 con Gloria: Moribundo).",
+      "ScuffleEffects": "Efectos de Gaterío (Peleas)",
+      "PawRulesTitle": "Reglas de Pata"
+    },
+    "PawRules": {
+      "DosDadosTitle": "La regla de los dos dados",
+      "DosDadosDesc": "Cuando haya dudas, el DG pide tirar 2dG, improvisa el resultado y la partida sigue.",
+      "SinChuchesTitle": "La regla de sin Chuches",
+      "SinChuchesDesc": "Sin Chuches, el gato puede recuperar una logrando exactamente tres caricias de un humano.",
+      "DoblesTitle": "La regla de los dobles",
+      "DoblesDesc": "1-1 = Gatillazo (vergüenza). 6-6 = Medianoche (triunfo). El jugador que tiró describe primero.",
+      "SilencioTitle": "La regla del silencio (MFDMTYCLC)",
+      "SilencioDesc": "En triples unos o triples seises (3dG), todos callan y solo el jugador describe el desenlace.",
+      "TresApestosasTitle": "La regla de las tres cosas apestosas",
+      "TresApestosasDesc": "Un gato puede marcar hasta 3 personas, lugares u objetos con su olor para hacerlos familiares.",
+      "ColoniaTitle": "La regla de la colonia",
+      "ColoniaDesc": "No acapares toda la atención de la mesa. ¡Comparte la presa!",
+      "MiauPurrTitle": "La regla de miau y purr",
+      "MiauPurrDesc": "Cuando dos gatos no se ven ni se tocan, los jugadores solo pueden comunicarse con ruidos felinos.",
+      "UmaCoshaTitle": "La gegla de uma cosha",
+      "UmaCoshaDesc": "Un gato solo lleva 1 objeto en la boca; el jugador habla con un lápiz entre los dientes.",
+      "SiguienteCosaTitle": "La regla de la Siguiente cosa",
+      "SiguienteCosaDesc": "Ponerle el cascabel al gato: el DG da a cada jugador (Gatóbatas primero) una acción antes de avanzar."
+    },
+    "Settings": {
+      "RuleDoubles": {
+        "Name": "Regla de los Dobles (Gatillazo y Medianoche)",
+        "Hint": "Detecta dobles unos (Gatillazo / Éxito bochornoso) y dobles seises (Medianoche) en tiradas de 2dG."
+      },
+      "RuleSilence": {
+        "Name": "Regla del Silencio (MFDMTYCLC)",
+        "Hint": "Muestra el aviso dramático cuando salen triples unos o triples seises en tiradas de 3dG (Gloria / Muerte)."
+      },
+      "RulePettingCure": {
+        "Name": "La cura por caricias (Sin Chuches)",
+        "Hint": "Muestra el botón rápido de 'Caricias (×3)' en la hoja cuando un gato se queda con 0 Chuches."
+      },
+      "RuleScentMarking": {
+        "Name": "Marcado (Tres cosas apestosas)",
+        "Hint": "Muestra el bloque de 3 marcas de olor en la pestaña de Experiencias y Pata."
+      },
+      "RuleOneThing": {
+        "Name": "Transporte (La gegla de uma cosha)",
+        "Hint": "Muestra el hueco del objeto llevado en la boca y el recordatorio del lápiz."
+      },
+      "ShowDiceNumbers": {
+        "Name": "Mostrar números sobre los Dados de Gato",
+        "Hint": "Muestra el valor 1–6 junto al icono de Gatito Feliz/Triste en el chat (útil para Dobles; desactívalo para modo purista sin números)."
+      }
+    },
+    "Defaults": {
+      "NewArchetype": "Nuevo Arquetipo",
+      "NewBackground": "Nueva Historia Gatuna",
+      "NewExperience": "Nueva Experiencia"
+    },
+    "Info": {
+      "ItemAssigned": "{item} asignado a {actor}.",
+      "WoundsApplied": "{name} recibe {count} herida(s)."
+    },
+    "Warnings": {
+      "NoChuches": "No te quedan Chuches para gastar.",
+      "MaxChuches": "Un gato no puede tener más de tres Chuches a la vez.",
+      "NoLives": "Este gato ya ha agotado todas sus vidas.",
+      "NoChucheExtreme": "¡Recuerda! Las Chuches no funcionan en Desafíos Extremos ni Encuentros con la muerte.",
+      "NotOwner": "No tienes permisos para modificar este gato.",
+      "GMOnly": "Solo el Director de Gatos puede abrir este asistente.",
+      "MoribundDeath": "¡{name} estaba Moribundo y ha sufrido daño adicional! El gato muere instantáneamente."
+    }
+  }
+}

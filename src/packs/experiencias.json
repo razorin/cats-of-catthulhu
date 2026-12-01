@@ -1,0 +1,79 @@
+[
+  {
+    "_id": "catExp0000000001",
+    "name": "Ese Bicho no es Normal",
+    "type": "experiencia",
+    "img": "systems/cats-of-catthulhu/assets/icons/experiencia.svg",
+    "system": {
+      "origen": "El Nekonomicón (Ejemplo oficial)",
+      "contextoGatet": "El gato se ha topado con uno de los sirvientes antinaturales del dios Insecto.",
+      "descripcion": "<p>Sabes distinguir al instante cuándo un escarabajo, una polilla o una cucaracha obedece a la voluntad impía del dios Insecto en lugar de ser una simple presa.</p>"
+    }
+  },
+  {
+    "_id": "catExp0000000002",
+    "name": "Las Puertas Transparentes se Abren a los Gatos Gordos",
+    "type": "experiencia",
+    "img": "systems/cats-of-catthulhu/assets/icons/experiencia.svg",
+    "system": {
+      "origen": "El Nekonomicón (Ejemplo oficial)",
+      "contextoGatet": "Conoce y entiende cómo activar las puertas automáticas humanas.",
+      "descripcion": "<p>Has descubierto el secreto de las alfombrillas mágicas y los sensores sobre los cristales deslizantes que se apartan ante el peso o movimiento adecuado.</p>"
+    }
+  },
+  {
+    "_id": "catExp0000000003",
+    "name": "Debajo del Capó Viven Monstruos Malos",
+    "type": "experiencia",
+    "img": "systems/cats-of-catthulhu/assets/icons/experiencia.svg",
+    "system": {
+      "origen": "El Nekonomicón (Ejemplo oficial)",
+      "contextoGatet": "Pisó una vez un acelerador sin querer; recuerda el peligro y funcionamiento de los vehículos.",
+      "descripcion": "<p>Un recuerdo casi traumático sobre el rugido metálico de los coches humanos que te ayuda a evitar sus trampas o a saber qué palanca provoca el caos.</p>"
+    }
+  },
+  {
+    "_id": "catExp0000000004",
+    "name": "El Incienso Impío Hace Estornudar a los Cultistas",
+    "type": "experiencia",
+    "img": "systems/cats-of-catthulhu/assets/icons/experiencia.svg",
+    "system": {
+      "origen": "Ejemplo temático del Nekonomicón",
+      "contextoGatet": "Sabotear altares, braseros y patrones rituales humanos.",
+      "descripcion": "<p>Has visto de cerca cómo un solo zarpazo bien dirigido a un incensario o a una línea de tiza arruina semanas de cánticos siniestros.</p>"
+    }
+  },
+  {
+    "_id": "catExp0000000005",
+    "name": "Los Perros Siempre Muerden el Anzuelo del Callejón Estrecho",
+    "type": "experiencia",
+    "img": "systems/cats-of-catthulhu/assets/icons/experiencia.svg",
+    "system": {
+      "origen": "Ejemplo temático del Nekonomicón",
+      "contextoGatet": "Escapar de perros grandes aprovechando huecos, vallas y obstáculos.",
+      "descripcion": "<p>Conoces de sobra la torpeza de los siervos del dios Perro cuando intentan seguirte por una rendija o un buzón donde tú cabes sobrado.</p>"
+    }
+  },
+  {
+    "_id": "catExp0000000006",
+    "name": "El Ojo Rojo del Dios Máquina Nunca Se Atrapa",
+    "type": "experiencia",
+    "img": "systems/cats-of-catthulhu/assets/icons/experiencia.svg",
+    "system": {
+      "origen": "Ejemplo temático del Nekonomicón",
+      "contextoGatet": "Resistir distracciones tecnológicas, láseres y luces engañosas.",
+      "descripcion": "<p>Tras demasiadas persecuciones contra la pared, has aprendido a ignorar el punto rojo burlón y mirar directamente a la mano humana que lo controla.</p>"
+    }
+  },
+  {
+    "_id": "catExp0000000007",
+    "name": "Las Aguas Oscuras Huelen a Ranitas",
+    "type": "experiencia",
+    "img": "systems/cats-of-catthulhu/assets/icons/experiencia.svg",
+    "system": {
+      "origen": "Ejemplo temático del Nekonomicón",
+      "contextoGatet": "Detectar la presencia de sirvientes anfibios o humedad antinatural en sótanos y alcantarillas.",
+      "descripcion": "<p>Tu nariz felina reconoce de inmediato el hedor húmedo y viscoso que precede al esponjoso avanzar de criaturas que no deberían andar por la ciudad.</p>"
+    }
+  }
+]

@@ -1,0 +1,86 @@
+<div class="cat-gm-assistant">
+  <section class="cat-panel-card">
+    <div class="cat-panel-head">
+      <h3><img src="{{icons.dieHappy}}" alt="" class="cat-inline-icon" /> {{localize "CATTHULHU.GM.LuckRollsTitle"}}</h3>
+    </div>
+    <div class="cat-gm-btn-grid">
+      <button type="button" class="cat-btn cat-btn-plum" data-action="rollFalloTecnico" data-tooltip="{{localize 'CATTHULHU.GM.FalloTecnicoHint'}}">
+        <i class="fas fa-user-secret"></i>
+        <span>{{localize "CATTHULHU.GM.FalloTecnico"}}</span>
+      </button>
+      <button type="button" class="cat-btn cat-btn-primary" data-action="rollSuerteMenor" data-tooltip="{{localize 'CATTHULHU.GM.SuerteMenorHint'}}">
+        <i class="fas fa-dice-one"></i>
+        <span>{{localize "CATTHULHU.GM.SuerteMenor"}}</span>
+      </button>
+      <button type="button" class="cat-btn cat-btn-plum" data-action="rollSuerteAciaga" data-tooltip="{{localize 'CATTHULHU.GM.SuerteAciagaHint'}}">
+        <i class="fas fa-cloud-showers-heavy"></i>
+        <span>{{localize "CATTHULHU.GM.SuerteAciaga"}}</span>
+      </button>
+      <button type="button" class="cat-btn cat-btn-subtle" data-action="rollBipedos" data-tooltip="{{localize 'CATTHULHU.GM.BipedosHint'}}">
+        <i class="fas fa-user"></i>
+        <span>{{localize "CATTHULHU.GM.Bipedos"}}</span>
+      </button>
+      <button type="button" class="cat-btn cat-btn-subtle" data-action="rollPercepcion" data-tooltip="{{localize 'CATTHULHU.GM.PercepcionHint'}}">
+        <i class="fas fa-eye"></i>
+        <span>{{localize "CATTHULHU.Actions.Perception"}}</span>
+      </button>
+      <button type="button" class="cat-btn cat-btn-gold" data-action="ringTheBell" data-tooltip="{{localize 'CATTHULHU.GM.BellTooltip'}}">
+        <img src="{{icons.bell}}" alt="" class="cat-btn-die" />
+        <span>{{localize "CATTHULHU.GM.RingTheBell"}}</span>
+      </button>
+    </div>
+  </section>
+
+  <section class="cat-panel-card">
+    <div class="cat-panel-head">
+      <h3><img src="{{icons.paw}}" alt="" class="cat-inline-icon" /> {{localize "CATTHULHU.GM.ColonyTitle"}}</h3>
+      <div class="cat-panel-tools">
+        <button type="button" class="cat-btn-mini" data-action="resetSession" data-tooltip="{{localize 'CATTHULHU.GM.ResetSessionTooltip'}}">
+          <i class="fas fa-fish"></i> {{localize "CATTHULHU.GM.ResetSession"}}
+        </button>
+        <button type="button" class="cat-btn-mini" data-action="resetSessionHeal" data-tooltip="{{localize 'CATTHULHU.GM.ResetSessionHealTooltip'}}">
+          <i class="fas fa-heart"></i> {{localize "CATTHULHU.GM.ResetSessionHeal"}}
+        </button>
+      </div>
+    </div>
+
+    {{#if cats.length}}
+    <ul class="cat-gm-colony-list">
+      {{#each cats as |cat|}}
+      <li class="cat-gm-cat-row {{#if cat.muerto}}is-deceased{{/if}}">
+        <img src="{{cat.img}}" alt="{{cat.name}}" class="cat-gm-thumb" data-action="openCat" data-actor-id="{{cat.id}}" />
+        <div class="cat-gm-cat-meta">
+          <strong data-action="openCat" data-actor-id="{{cat.id}}">{{cat.name}}</strong>
+          <span>
+            {{cat.arquetipo}}
+            {{#if cat.actuaPrimero}}<em>· {{localize "CATTHULHU.GM.ActsFirstBadge"}}</em>{{/if}}
+          </span>
+        </div>
+        <div class="cat-gm-cat-stats">
+          <span class="cat-mini-pill pill-gold" title="{{localize 'CATTHULHU.Resources.Chuches'}}">
+            <img src="{{../icons.fish}}" alt="" /> {{cat.chuches}}/{{cat.chuchesMax}}
+          </span>
+          <span class="cat-mini-pill pill-plum" title="{{cat.estadoHerida}}">
+            <img src="{{../icons.wound}}" alt="" /> {{cat.heridas}}
+          </span>
+          <span class="cat-mini-pill pill-teal" title="{{localize 'CATTHULHU.Resources.Lives'}}">
+            <img src="{{../icons.lifeActive}}" alt="" /> {{cat.vidas}}
+          </span>
+          <button
+            type="button"
+            class="cat-btn-mini"
+            data-action="giveChuche"
+            data-actor-id="{{cat.id}}"
+            data-tooltip="{{localize 'CATTHULHU.GM.GiveChucheTooltip'}}"
+          >
+            +1 <i class="fas fa-fish"></i>
+          </button>
+        </div>
+      </li>
+      {{/each}}
+    </ul>
+    {{else}}
+    <p class="cat-section-note">{{localize "CATTHULHU.GM.NoCats"}}</p>
+    {{/if}}
+  </section>
+</div>

@@ -1,0 +1,1860 @@
+@import url("https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&family=EB+Garamond:ital,wght@0,400;0,600;0,700;1,400&family=Special+Elite&display=swap");
+
+/* ============================================================
+   CATS OF CATTHULHU — DIRECCIÓN DE ARTE ABISAL + TARJETA FELINA
+   Paleta inspirada en las portadas oficiales + El Nekonomicón
+   ============================================================ */
+
+:root {
+  --cat-obsidian: #0e1416;
+  --cat-obsidian-2: #151f22;
+  --cat-obsidian-3: #1b282c;
+  --cat-abyssal: #123c42;
+  --cat-abyssal-mid: #1d5c64;
+  --cat-teal: #4eb8ae;
+  --cat-teal-soft: rgba(78, 184, 174, 0.16);
+  --cat-gold: #d8ce3c;
+  --cat-gold-bright: #eee564;
+  --cat-gold-soft: rgba(216, 206, 60, 0.14);
+  --cat-plum: #59233d;
+  --cat-plum-deep: #341323;
+  --cat-plum-rose: #df819f;
+  --cat-plum-soft: rgba(122, 43, 78, 0.28);
+
+  --cat-text: #e6efed;
+  --cat-text-muted: #93adaf;
+  --cat-border: rgba(78, 184, 174, 0.28);
+  --cat-border-gold: rgba(216, 206, 60, 0.45);
+
+  /* Tarjeta de índice clásica (guiño editorial a pág. 32) */
+  --cat-paper: #f3ead5;
+  --cat-paper-alt: #ebe0c6;
+  --cat-paper-ink: #1b2224;
+  --cat-paper-muted: #576366;
+  --cat-rule-red: #b53a2f;
+  --cat-rule-blue: rgba(46, 156, 216, 0.34);
+
+  --cat-font-display: "Cinzel", Georgia, serif;
+  --cat-font-body: "EB Garamond", Georgia, serif;
+  --cat-font-type: "Special Elite", "Courier New", monospace;
+}
+
+/* ============================================================
+   CONTENEDORES APPLICATION V2
+   ============================================================ */
+
+.catthulhu.application {
+  color: var(--cat-text);
+  font-family: var(--cat-font-body);
+  font-size: 15px;
+  background:
+    radial-gradient(ellipse at 18% 0%, rgba(30, 96, 104, 0.45), transparent 55%),
+    radial-gradient(ellipse at 92% 100%, rgba(92, 35, 62, 0.35), transparent 50%),
+    linear-gradient(180deg, #10181b 0%, #0c1214 100%);
+  border: 1px solid var(--cat-border-gold);
+  box-shadow: 0 12px 36px rgba(0, 0, 0, 0.72), inset 0 0 0 1px rgba(78, 184, 174, 0.14);
+}
+
+.catthulhu.application .window-header {
+  background: linear-gradient(90deg, #0b1214 0%, #13393f 50%, #241320 100%);
+  border-bottom: 1px solid var(--cat-border-gold);
+  color: var(--cat-gold-bright);
+  font-family: var(--cat-font-display);
+  letter-spacing: 0.04em;
+}
+
+.catthulhu.application .window-content {
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  background: transparent;
+}
+
+.catthulhu.sheet form {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  overflow: hidden;
+}
+
+/* Inputs oscuros por defecto */
+.catthulhu input[type="text"],
+.catthulhu input[type="number"],
+.catthulhu select,
+.catthulhu textarea {
+  background: rgba(11, 18, 20, 0.78);
+  border: 1px solid rgba(78, 184, 174, 0.32);
+  border-radius: 5px;
+  color: var(--cat-text);
+  font-family: var(--cat-font-body);
+  font-size: 14.5px;
+  padding: 5px 8px;
+  transition: border-color 0.16s ease, box-shadow 0.16s ease;
+}
+
+.catthulhu select option {
+  background: #10191c;
+  color: var(--cat-text);
+}
+
+.catthulhu input:focus,
+.catthulhu select:focus,
+.catthulhu textarea:focus {
+  outline: none;
+  border-color: var(--cat-gold);
+  box-shadow: 0 0 0 2px rgba(216, 206, 60, 0.22);
+}
+
+/* ============================================================
+   CABECERA DE PERSONAJE GATO
+   ============================================================ */
+
+.cat-sheet-header {
+  padding: 12px 14px 10px;
+  background:
+    radial-gradient(circle at 8% 20%, rgba(45, 134, 136, 0.26), transparent 45%),
+    linear-gradient(180deg, rgba(16, 36, 40, 0.92) 0%, rgba(12, 20, 23, 0.96) 100%);
+  border-bottom: 1px solid var(--cat-border-gold);
+  flex: 0 0 auto;
+}
+
+.cat-sheet-header.is-deceased {
+  background: linear-gradient(180deg, rgba(48, 18, 32, 0.95) 0%, rgba(16, 12, 16, 0.98) 100%);
+}
+
+.cat-header-top {
+  display: grid;
+  grid-template-columns: 112px 1fr;
+  gap: 14px;
+  align-items: start;
+}
+
+.cat-portrait-frame {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  background: var(--cat-paper);
+  padding: 5px 5px 3px;
+  border-radius: 6px;
+  border: 2px solid var(--cat-gold);
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.5);
+  cursor: pointer;
+  transition: transform 0.16s ease, box-shadow 0.16s ease;
+}
+
+.cat-portrait-frame:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 6px 18px rgba(216, 206, 60, 0.26);
+}
+
+.cat-portrait-img {
+  width: 98px;
+  height: 98px;
+  object-fit: cover;
+  border-radius: 4px;
+  border: 1px solid #2b3436;
+  background: #10181a;
+}
+
+.cat-portrait-caption {
+  font-family: var(--cat-font-type);
+  font-size: 9.5px;
+  color: #3c4648;
+  margin-top: 3px;
+  text-align: center;
+  line-height: 1.1;
+}
+
+.cat-header-identity {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+  min-width: 0;
+}
+
+.cat-name-row {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.cat-name-input {
+  flex: 1;
+  font-family: var(--cat-font-display) !important;
+  font-size: 22px !important;
+  font-weight: 700;
+  color: var(--cat-gold-bright) !important;
+  background: rgba(9, 15, 17, 0.55) !important;
+  border: 1px solid rgba(216, 206, 60, 0.28) !important;
+  padding: 4px 10px !important;
+  letter-spacing: 0.03em;
+}
+
+.cat-arch-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 4px 10px 4px 5px;
+  background: linear-gradient(135deg, rgba(24, 82, 89, 0.85), rgba(14, 34, 38, 0.95));
+  border: 1px solid var(--cat-border-gold);
+  border-radius: 999px;
+  font-family: var(--cat-font-display);
+  font-size: 12px;
+  color: var(--cat-gold-bright);
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+.cat-arch-pill img {
+  width: 22px;
+  height: 22px;
+  border-radius: 50%;
+  border: none;
+}
+
+.cat-submeta-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.cat-inline-field {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 13px;
+  color: var(--cat-text-muted);
+}
+
+.cat-inline-field input {
+  width: 150px;
+  padding: 2px 7px !important;
+  font-size: 13.5px !important;
+}
+
+.cat-motto {
+  font-family: var(--cat-font-type);
+  font-size: 11px;
+  color: var(--cat-teal);
+  opacity: 0.92;
+}
+
+.cat-deceased-banner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 6px 10px;
+  border-radius: 6px;
+  background: rgba(114, 35, 68, 0.45);
+  border: 1px solid var(--cat-plum-rose);
+  color: #f9d9e4;
+  font-size: 13px;
+}
+
+/* Barra de botones principales */
+.cat-action-bar {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.cat-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  padding: 6px 12px;
+  border-radius: 6px;
+  border: 1px solid transparent;
+  font-family: var(--cat-font-display);
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.03em;
+  cursor: pointer;
+  color: var(--cat-text);
+  transition: transform 0.14s ease, filter 0.14s ease, box-shadow 0.14s ease;
+}
+
+.cat-btn:hover {
+  transform: translateY(-1px);
+  filter: brightness(1.1);
+}
+
+.cat-btn-die {
+  width: 18px;
+  height: 18px;
+  border: none !important;
+  object-fit: contain;
+}
+
+.cat-btn-primary {
+  background: linear-gradient(135deg, #1d646d 0%, #123c42 100%);
+  border-color: var(--cat-gold);
+  color: var(--cat-gold-bright);
+  box-shadow: 0 2px 10px rgba(29, 100, 109, 0.45);
+}
+
+.cat-btn-scuffle {
+  background: linear-gradient(135deg, #274c54 0%, #172f36 100%);
+  border-color: var(--cat-teal);
+  color: #dff7f4;
+}
+
+.cat-btn-plum {
+  background: linear-gradient(135deg, #6c2848 0%, #42172c 100%);
+  border-color: var(--cat-plum-rose);
+  color: #fce2eb;
+}
+
+.cat-btn-gold {
+  background: linear-gradient(135deg, #c2b62d 0%, #8a7f1c 100%);
+  border-color: var(--cat-gold-bright);
+  color: #101618;
+}
+
+.cat-btn-subtle {
+  background: rgba(21, 34, 38, 0.85);
+  border-color: rgba(78, 184, 174, 0.35);
+  color: var(--cat-text);
+}
+
+.cat-btn-mini {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 3px 8px;
+  border-radius: 4px;
+  font-family: var(--cat-font-body);
+  font-size: 12.5px;
+  font-weight: 600;
+  background: rgba(24, 72, 79, 0.72);
+  border: 1px solid rgba(78, 184, 174, 0.45);
+  color: var(--cat-text);
+  cursor: pointer;
+}
+
+.cat-btn-mini:hover {
+  border-color: var(--cat-gold);
+  color: var(--cat-gold-bright);
+}
+
+.cat-icon-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 26px;
+  height: 26px;
+  border-radius: 5px;
+  background: rgba(15, 27, 30, 0.75);
+  border: 1px solid rgba(78, 184, 174, 0.25);
+  color: var(--cat-text-muted);
+  cursor: pointer;
+  padding: 0;
+}
+
+.cat-icon-btn:hover {
+  color: var(--cat-gold-bright);
+  border-color: var(--cat-gold);
+}
+
+.cat-icon-btn.danger:hover {
+  color: #ff99b4;
+  border-color: var(--cat-plum-rose);
+}
+
+/* ============================================================
+   FRANJA DE RECURSOS ICÓNICOS (CHUCHES, HERIDAS, 7 VIDAS)
+   ============================================================ */
+
+.cat-resources-strip {
+  margin-top: 10px;
+  display: grid;
+  grid-template-columns: 1fr 1.15fr 1.35fr;
+  gap: 10px;
+}
+
+.cat-resource-box {
+  background: rgba(10, 18, 20, 0.72);
+  border: 1px solid var(--cat-border);
+  border-radius: 7px;
+  padding: 6px 9px;
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.cat-resource-box.box-heridas.state-herido {
+  border-color: #c88b4b;
+  background: rgba(66, 40, 18, 0.35);
+}
+
+.cat-resource-box.box-heridas.state-incapacitado,
+.cat-resource-box.box-heridas.state-moribundo {
+  border-color: var(--cat-plum-rose);
+  background: rgba(89, 35, 61, 0.42);
+}
+
+.cat-resource-box.box-vidas.is-last-life {
+  border-color: var(--cat-gold);
+  box-shadow: inset 0 0 12px rgba(216, 206, 60, 0.18);
+}
+
+.cat-resource-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 6px;
+}
+
+.cat-resource-title {
+  font-family: var(--cat-font-display);
+  font-size: 11px;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--cat-gold);
+}
+
+.cat-resource-hint,
+.cat-life-label {
+  font-size: 11.5px;
+  color: var(--cat-text-muted);
+}
+
+.cat-wound-status {
+  font-size: 11.5px;
+  font-weight: 700;
+  color: var(--cat-teal);
+}
+
+.state-herido .cat-wound-status {
+  color: #f0be6f;
+}
+
+.state-incapacitado .cat-wound-status,
+.state-moribundo .cat-wound-status {
+  color: #f8a2bc;
+}
+
+.cat-token-row {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  flex-wrap: wrap;
+}
+
+.cat-token-btn {
+  background: transparent;
+  border: none;
+  padding: 0;
+  width: 30px;
+  height: 30px;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  transition: transform 0.14s ease, opacity 0.14s ease, filter 0.14s ease;
+}
+
+.cat-token-btn img {
+  width: 100%;
+  height: 100%;
+  border: none !important;
+  object-fit: contain;
+}
+
+.cat-token-btn:hover {
+  transform: scale(1.12);
+}
+
+.cat-token-btn.is-empty {
+  opacity: 0.3;
+  filter: grayscale(0.7);
+}
+
+.cat-token-btn.cat-wound-btn.is-empty,
+.cat-token-btn.cat-life-btn.is-empty {
+  opacity: 0.72;
+  filter: none;
+}
+
+.cat-lives-row {
+  gap: 4px;
+}
+
+.cat-life-btn {
+  width: 26px;
+  height: 26px;
+}
+
+.cat-heal-actions {
+  margin-left: auto;
+  display: flex;
+  gap: 4px;
+}
+
+.cat-pill-action {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 1px 7px;
+  border-radius: 999px;
+  background: rgba(216, 206, 60, 0.2);
+  border: 1px solid var(--cat-gold);
+  color: var(--cat-gold-bright);
+  font-size: 11px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.cat-pill-action:hover {
+  background: rgba(216, 206, 60, 0.35);
+}
+
+/* ============================================================
+   PESTAÑAS
+   ============================================================ */
+
+.cat-sheet-tabs {
+  display: flex;
+  gap: 4px;
+  padding: 6px 14px 0;
+  background: #0c1416;
+  border-bottom: 1px solid var(--cat-border);
+  flex: 0 0 auto;
+}
+
+.cat-tab-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 7px 14px;
+  border-radius: 6px 6px 0 0;
+  border: 1px solid transparent;
+  border-bottom: none;
+  font-family: var(--cat-font-display);
+  font-size: 12px;
+  color: var(--cat-text-muted);
+  cursor: pointer;
+  transition: color 0.14s ease, background 0.14s ease;
+}
+
+.cat-tab-btn:hover {
+  color: var(--cat-text);
+  background: rgba(28, 87, 96, 0.25);
+}
+
+.cat-tab-btn.active {
+  color: var(--cat-gold-bright);
+  background: linear-gradient(180deg, rgba(25, 76, 84, 0.65) 0%, rgba(16, 26, 29, 0.96) 100%);
+  border-color: var(--cat-border-gold);
+  margin-bottom: -1px;
+}
+
+.cat-tab-panel {
+  flex: 1 1 auto;
+  overflow-y: auto;
+  padding: 12px 14px 16px;
+}
+
+.cat-tab-panel:not(.active) {
+  display: none;
+}
+
+/* ============================================================
+   CUERPO DE LA FICHA — HÍBRIDO TARJETA DE ÍNDICE + PANELES ABISALES
+   ============================================================ */
+
+.cat-ficha-grid {
+  display: grid;
+  grid-template-columns: 1.05fr 1fr;
+  gap: 12px;
+  align-items: start;
+}
+
+/* Tarjeta de índice clásica contrastada (pág. 32 del Nekonomicón) */
+.cat-index-card {
+  background:
+    repeating-linear-gradient(
+      to bottom,
+      transparent 0px,
+      transparent 29px,
+      var(--cat-rule-blue) 29px,
+      var(--cat-rule-blue) 30px
+    ),
+    linear-gradient(180deg, var(--cat-paper) 0%, var(--cat-paper-alt) 100%);
+  color: var(--cat-paper-ink);
+  border-radius: 7px;
+  border: 2px solid var(--cat-gold);
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.45);
+  overflow: hidden;
+}
+
+.cat-index-card-header {
+  padding: 8px 12px 6px;
+  border-bottom: 2px solid var(--cat-rule-red);
+  text-align: center;
+  background: rgba(243, 234, 213, 0.85);
+}
+
+.cat-index-title {
+  font-family: var(--cat-font-type);
+  font-size: 12px;
+  color: var(--cat-rule-red);
+  letter-spacing: 0.04em;
+}
+
+.cat-index-body {
+  padding: 10px 12px 8px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.cat-ruled-row-2 {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px;
+}
+
+.cat-ruled-field {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.cat-ruled-field label {
+  font-family: var(--cat-font-type);
+  font-size: 11px;
+  color: #364548;
+  letter-spacing: 0.02em;
+}
+
+.cat-index-card input[type="text"],
+.cat-index-card select {
+  background: rgba(255, 252, 244, 0.72);
+  border: 1px solid rgba(27, 34, 36, 0.25);
+  color: var(--cat-paper-ink);
+  font-family: var(--cat-font-body);
+  font-size: 14px;
+  padding: 4px 7px;
+}
+
+.cat-index-card select option {
+  background: var(--cat-paper);
+  color: var(--cat-paper-ink);
+}
+
+.cat-index-card input[type="text"]:focus,
+.cat-index-card select:focus {
+  border-color: var(--cat-abyssal-mid);
+  box-shadow: 0 0 0 2px rgba(29, 92, 100, 0.22);
+}
+
+.cat-ruled-checkbox {
+  justify-content: flex-end;
+  padding-bottom: 5px;
+}
+
+.cat-ruled-checkbox label {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-family: var(--cat-font-body);
+  font-size: 13.5px;
+  color: var(--cat-paper-ink);
+  cursor: pointer;
+}
+
+.cat-field-tip {
+  font-size: 11.5px;
+  line-height: 1.25;
+  color: var(--cat-paper-muted);
+  font-style: italic;
+}
+
+.cat-field-tip.dark {
+  color: var(--cat-text-muted);
+}
+
+.cat-index-divider {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-top: 2px;
+  font-family: var(--cat-font-type);
+  font-size: 11px;
+  color: var(--cat-rule-red);
+  text-transform: uppercase;
+}
+
+.cat-index-divider::before,
+.cat-index-divider::after {
+  content: "";
+  flex: 1;
+  height: 1px;
+  background: rgba(181, 58, 47, 0.4);
+}
+
+.cat-index-card-footer {
+  padding: 5px 10px;
+  border-top: 1px solid rgba(27, 34, 36, 0.2);
+  background: rgba(235, 224, 198, 0.88);
+  text-align: center;
+  font-family: var(--cat-font-type);
+  font-size: 10px;
+  color: #4b5557;
+}
+
+/* Paneles abisales (Arquetipo, Trasfondo, Experiencias, Reglas de Pata) */
+.cat-cards-column {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.cat-panel-card {
+  background: rgba(16, 28, 31, 0.84);
+  border: 1px solid var(--cat-border);
+  border-radius: 7px;
+  padding: 10px 12px;
+  margin-bottom: 10px;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.35);
+}
+
+.cat-cards-column .cat-panel-card,
+.cat-two-col .cat-panel-card {
+  margin-bottom: 0;
+}
+
+.cat-panel-card.is-carrying {
+  border-color: var(--cat-gold);
+  box-shadow: 0 0 0 1px rgba(216, 206, 60, 0.28), 0 4px 16px rgba(0, 0, 0, 0.4);
+}
+
+.cat-panel-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  padding-bottom: 6px;
+  margin-bottom: 8px;
+  border-bottom: 1px solid rgba(78, 184, 174, 0.22);
+}
+
+.cat-panel-head h3 {
+  margin: 0;
+  font-family: var(--cat-font-display);
+  font-size: 13.5px;
+  color: var(--cat-gold);
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  border: none;
+}
+
+.cat-inline-icon {
+  width: 17px;
+  height: 17px;
+  border: none !important;
+  object-fit: contain;
+}
+
+.cat-panel-tools {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.cat-arch-title-row {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  margin-bottom: 7px;
+}
+
+.cat-item-thumb {
+  width: 38px;
+  height: 38px;
+  border-radius: 6px;
+  border: 1px solid var(--cat-border-gold);
+  object-fit: cover;
+  flex-shrink: 0;
+}
+
+.cat-item-title {
+  margin: 0;
+  font-family: var(--cat-font-display);
+  font-size: 15.5px;
+  color: var(--cat-gold-bright);
+  border: none;
+}
+
+.cat-item-sub {
+  font-size: 12.5px;
+  color: var(--cat-teal);
+  font-style: italic;
+}
+
+.cat-arch-always {
+  display: flex;
+  align-items: flex-start;
+  gap: 7px;
+  padding: 6px 9px;
+  border-radius: 5px;
+  background: var(--cat-gold-soft);
+  border-left: 3px solid var(--cat-gold);
+  color: #f6f1c5;
+  font-size: 13.5px;
+  font-weight: 600;
+  margin-bottom: 7px;
+}
+
+.cat-arch-list {
+  margin-top: 6px;
+  font-size: 13.5px;
+}
+
+.cat-arch-list strong {
+  color: var(--cat-teal);
+  font-size: 12px;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+
+.cat-arch-list ul {
+  margin: 3px 0 0 16px;
+  padding: 0;
+  line-height: 1.35;
+}
+
+.cat-rich-preview {
+  font-size: 14px;
+  line-height: 1.45;
+  color: var(--cat-text);
+  max-height: 210px;
+  overflow-y: auto;
+}
+
+.cat-rich-preview p:first-child {
+  margin-top: 0;
+}
+
+.cat-pill-toggle {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 3px 8px;
+  border-radius: 999px;
+  font-size: 11.5px;
+  font-weight: 600;
+  background: rgba(31, 94, 102, 0.55);
+  border: 1px solid var(--cat-teal);
+  color: #dff7f4;
+  cursor: pointer;
+}
+
+.cat-pill-toggle.is-used {
+  background: rgba(90, 35, 61, 0.6);
+  border-color: var(--cat-plum-rose);
+  color: #f8d2e0;
+}
+
+.cat-drop-empty {
+  border: 1px dashed rgba(216, 206, 60, 0.38);
+  border-radius: 6px;
+  padding: 16px 12px;
+  text-align: center;
+  color: var(--cat-text-muted);
+  background: rgba(10, 17, 19, 0.45);
+}
+
+.cat-drop-empty.compact {
+  padding: 10px 12px;
+}
+
+.cat-drop-empty i {
+  font-size: 20px;
+  color: var(--cat-gold);
+  margin-bottom: 4px;
+  display: block;
+}
+
+.cat-drop-empty p {
+  margin: 0;
+  font-size: 13.5px;
+}
+
+/* ============================================================
+   PESTAÑA AVENTURAS, EXPERIENCIAS Y REGLAS DE PATA
+   ============================================================ */
+
+.cat-section-note {
+  margin: 0 0 8px;
+  font-size: 13px;
+  color: var(--cat-text-muted);
+  font-style: italic;
+}
+
+.cat-two-col {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+  margin-bottom: 10px;
+}
+
+.cat-exp-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.cat-exp-row {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  padding: 6px 9px;
+  border-radius: 6px;
+  background: rgba(11, 19, 22, 0.72);
+  border: 1px solid rgba(78, 184, 174, 0.22);
+}
+
+.cat-exp-icon {
+  width: 28px;
+  height: 28px;
+  border-radius: 5px;
+  border: none !important;
+}
+
+.cat-exp-info {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+}
+
+.cat-exp-name {
+  color: var(--cat-gold-bright);
+  cursor: pointer;
+  font-size: 14.5px;
+}
+
+.cat-exp-context {
+  font-size: 12.5px;
+  color: var(--cat-text-muted);
+}
+
+.cat-scent-slots {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  margin-bottom: 8px;
+}
+
+.cat-mouth-input {
+  width: 100%;
+  margin-top: 6px;
+}
+
+.cat-pencil-reminder {
+  margin-top: 8px;
+  padding: 6px 9px;
+  border-radius: 5px;
+  background: var(--cat-gold-soft);
+  border: 1px solid var(--cat-border-gold);
+  color: var(--cat-gold-bright);
+  font-size: 12.5px;
+}
+
+.cat-check-row {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  font-size: 13.5px;
+  cursor: pointer;
+}
+
+.cat-check-row.strong {
+  font-weight: 700;
+  color: var(--cat-gold-bright);
+}
+
+.cat-check-row.sub {
+  font-size: 12.5px;
+  color: var(--cat-text-muted);
+  margin-left: 20px;
+}
+
+.cat-panel-card prose-mirror {
+  min-height: 120px;
+}
+
+/* ============================================================
+   PESTAÑA CHULETA RÁPIDA (TABLAS Y REGLAS DE PATA)
+   ============================================================ */
+
+.cat-ref-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 13.5px;
+}
+
+.cat-ref-table th,
+.cat-ref-table td {
+  padding: 6px 8px;
+  border-bottom: 1px solid rgba(78, 184, 174, 0.2);
+  text-align: left;
+  vertical-align: middle;
+}
+
+.cat-ref-table th {
+  font-family: var(--cat-font-display);
+  font-size: 11.5px;
+  color: var(--cat-gold);
+  text-transform: uppercase;
+  background: rgba(14, 42, 47, 0.65);
+}
+
+.cat-ref-table tr.row-extreme {
+  background: rgba(89, 35, 61, 0.35);
+}
+
+.cat-ref-dice {
+  white-space: nowrap;
+}
+
+.cat-ref-dice img {
+  width: 22px;
+  height: 22px;
+  vertical-align: middle;
+  margin-right: 2px;
+  border: none !important;
+}
+
+.cat-ref-effects {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  gap: 7px;
+}
+
+.cat-ref-effect-item {
+  padding: 6px 8px;
+  border-radius: 5px;
+  background: rgba(11, 20, 22, 0.72);
+  border: 1px solid rgba(78, 184, 174, 0.22);
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  font-size: 13px;
+}
+
+.cat-ref-effect-item strong {
+  color: var(--cat-gold-bright);
+  font-family: var(--cat-font-display);
+  font-size: 12px;
+}
+
+.cat-paw-rules-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 8px;
+}
+
+.cat-paw-rule {
+  padding: 7px 9px;
+  border-radius: 5px;
+  background: rgba(12, 22, 25, 0.78);
+  border-left: 3px solid var(--cat-gold);
+}
+
+.cat-paw-rule strong {
+  display: block;
+  color: var(--cat-gold-bright);
+  font-size: 13px;
+  margin-bottom: 2px;
+}
+
+.cat-paw-rule p {
+  margin: 0;
+  font-size: 12.5px;
+  color: var(--cat-text-muted);
+  line-height: 1.3;
+}
+
+/* ============================================================
+   HOJA DE CRIATURA / NO-GATO & HOJA DE ÍTEM
+   ============================================================ */
+
+.cat-creature-sheet,
+.cat-item-sheet,
+.cat-gm-assistant {
+  padding: 12px 14px 16px;
+  overflow-y: auto;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.cat-creature-header,
+.cat-item-header {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+  padding: 10px 12px;
+  border-radius: 7px;
+  background: linear-gradient(135deg, rgba(64, 24, 44, 0.65), rgba(14, 24, 28, 0.92));
+  border: 1px solid var(--cat-plum-rose);
+}
+
+.cat-item-header {
+  background: linear-gradient(135deg, rgba(20, 68, 75, 0.65), rgba(14, 24, 28, 0.92));
+  border-color: var(--cat-border-gold);
+}
+
+.cat-creature-img,
+.cat-item-img {
+  width: 72px;
+  height: 72px;
+  border-radius: 7px;
+  border: 2px solid var(--cat-gold);
+  object-fit: cover;
+  cursor: pointer;
+  flex-shrink: 0;
+}
+
+.cat-creature-title-col,
+.cat-item-head-meta {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  min-width: 0;
+}
+
+.cat-summary-input {
+  width: 100%;
+  font-style: italic;
+}
+
+.cat-item-type-badge {
+  align-self: flex-start;
+  padding: 1px 8px;
+  border-radius: 999px;
+  background: var(--cat-gold-soft);
+  border: 1px solid var(--cat-border-gold);
+  color: var(--cat-gold-bright);
+  font-family: var(--cat-font-display);
+  font-size: 10.5px;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+}
+
+.cat-inverted-banner {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  padding: 7px 10px;
+  border-radius: 6px;
+  background: var(--cat-plum-soft);
+  border: 1px solid var(--cat-plum-rose);
+  color: #fce2eb;
+  font-size: 13px;
+}
+
+.cat-inverted-banner img {
+  width: 26px;
+  height: 26px;
+  border: none !important;
+}
+
+.cat-form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  margin-bottom: 8px;
+}
+
+.cat-form-group label {
+  font-family: var(--cat-font-display);
+  font-size: 11.5px;
+  color: var(--cat-gold);
+  letter-spacing: 0.04em;
+}
+
+.cat-creature-traits {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  margin: 8px 0;
+}
+
+.cat-creature-wounds {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding-top: 8px;
+  border-top: 1px solid rgba(78, 184, 174, 0.2);
+}
+
+/* ============================================================
+   DIÁLOGOS DE TIRADA Y ASISTENTE DEL DG
+   ============================================================ */
+
+.catthulhu-dialog .window-content {
+  padding: 12px 14px;
+  overflow-y: auto;
+}
+
+.catthulhu-dialog-form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.cat-dialog-banner {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  padding: 8px 10px;
+  border-radius: 6px;
+  font-size: 13px;
+}
+
+.cat-dialog-banner.banner-plum {
+  background: rgba(89, 35, 61, 0.45);
+  border: 1px solid var(--cat-plum-rose);
+  color: #fbe2ea;
+}
+
+.cat-dialog-banner p {
+  margin: 2px 0 0;
+  line-height: 1.3;
+}
+
+.cat-dialog-icon {
+  width: 28px;
+  height: 28px;
+  border: none !important;
+  flex-shrink: 0;
+}
+
+.cat-diff-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 7px;
+}
+
+.cat-diff-option {
+  cursor: pointer;
+}
+
+.cat-diff-option input {
+  display: none;
+}
+
+.cat-diff-card {
+  padding: 7px 9px;
+  border-radius: 6px;
+  background: rgba(12, 22, 25, 0.85);
+  border: 1px solid rgba(78, 184, 174, 0.28);
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  transition: border-color 0.14s ease, background 0.14s ease;
+}
+
+.cat-diff-card strong {
+  font-family: var(--cat-font-display);
+  font-size: 12.5px;
+  color: var(--cat-text);
+}
+
+.cat-diff-card span {
+  font-size: 11.5px;
+  color: var(--cat-text-muted);
+  line-height: 1.25;
+}
+
+.cat-diff-option input:checked + .cat-diff-card {
+  border-color: var(--cat-gold);
+  background: linear-gradient(135deg, rgba(25, 84, 90, 0.72), rgba(14, 30, 34, 0.92));
+  box-shadow: 0 0 0 1px rgba(216, 206, 60, 0.35);
+}
+
+.cat-diff-option input:checked + .cat-diff-card strong {
+  color: var(--cat-gold-bright);
+}
+
+.cat-diff-option.is-extreme input:checked + .cat-diff-card {
+  border-color: var(--cat-plum-rose);
+  background: linear-gradient(135deg, rgba(102, 34, 66, 0.8), rgba(28, 12, 22, 0.94));
+}
+
+.cat-dialog-gatet-box,
+.cat-gloria-box {
+  padding: 9px 10px;
+  border-radius: 6px;
+  background: rgba(14, 28, 32, 0.82);
+  border: 1px solid var(--cat-border);
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.cat-gloria-box {
+  border-color: var(--cat-gold);
+  background: rgba(66, 26, 46, 0.45);
+}
+
+.cat-dialog-help {
+  margin: 0;
+  font-size: 12px;
+  color: var(--cat-text-muted);
+}
+
+.cat-gatet-summary {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 5px;
+  margin-top: 2px;
+}
+
+.cat-tag {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 2px 7px;
+  border-radius: 999px;
+  font-size: 11.5px;
+}
+
+.cat-tag.tag-gold {
+  background: var(--cat-gold-soft);
+  border: 1px solid var(--cat-border-gold);
+  color: var(--cat-gold-bright);
+}
+
+.cat-tag.tag-teal {
+  background: var(--cat-teal-soft);
+  border: 1px solid var(--cat-border);
+  color: #bceee8;
+}
+
+.cat-tag.tag-subtle {
+  background: rgba(255, 255, 255, 0.06);
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  color: var(--cat-text);
+}
+
+/* Asistente del Director de Gatos */
+.cat-gm-btn-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 7px;
+}
+
+.cat-gm-colony-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.cat-gm-cat-row {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  padding: 6px 8px;
+  border-radius: 6px;
+  background: rgba(10, 18, 20, 0.78);
+  border: 1px solid rgba(78, 184, 174, 0.22);
+}
+
+.cat-gm-cat-row.is-deceased {
+  opacity: 0.58;
+  border-color: var(--cat-plum-rose);
+}
+
+.cat-gm-thumb {
+  width: 34px;
+  height: 34px;
+  border-radius: 5px;
+  border: 1px solid var(--cat-border-gold);
+  object-fit: cover;
+  cursor: pointer;
+}
+
+.cat-gm-cat-meta {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+}
+
+.cat-gm-cat-meta strong {
+  color: var(--cat-gold-bright);
+  cursor: pointer;
+}
+
+.cat-gm-cat-meta span {
+  font-size: 12px;
+  color: var(--cat-text-muted);
+}
+
+.cat-gm-cat-meta em {
+  color: var(--cat-teal);
+}
+
+.cat-gm-cat-stats {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+
+.cat-mini-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 3px;
+  padding: 2px 6px;
+  border-radius: 4px;
+  font-size: 12px;
+  font-weight: 700;
+  background: rgba(15, 25, 28, 0.9);
+  border: 1px solid rgba(255, 255, 255, 0.14);
+}
+
+.cat-mini-pill img {
+  width: 14px;
+  height: 14px;
+  border: none !important;
+}
+
+.cat-mini-pill.pill-gold {
+  border-color: var(--cat-border-gold);
+  color: var(--cat-gold-bright);
+}
+
+.cat-mini-pill.pill-plum {
+  border-color: rgba(223, 129, 159, 0.45);
+  color: #f6b6ca;
+}
+
+.cat-mini-pill.pill-teal {
+  border-color: var(--cat-border);
+  color: var(--cat-teal);
+}
+
+/* ============================================================
+   TARJETAS DE CHAT (DADOS DE GATO, DOBLES, SILENCIO, GATERÍOS)
+   ============================================================ */
+
+.cat-chat-card {
+  background:
+    radial-gradient(ellipse at 10% 0%, rgba(28, 92, 98, 0.35), transparent 55%),
+    linear-gradient(180deg, #121c1f 0%, #0d1416 100%);
+  border: 1px solid var(--cat-border-gold);
+  border-radius: 8px;
+  padding: 9px 10px;
+  color: var(--cat-text);
+  font-family: var(--cat-font-body);
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.cat-chat-card.is-noncat,
+.cat-chat-card.mode-muerte {
+  border-color: var(--cat-plum-rose);
+  background:
+    radial-gradient(ellipse at 15% 0%, rgba(95, 34, 64, 0.4), transparent 55%),
+    linear-gradient(180deg, #18131a 0%, #0f0d12 100%);
+}
+
+.cat-chat-header {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  border-bottom: 1px solid rgba(78, 184, 174, 0.22);
+  padding-bottom: 6px;
+}
+
+.cat-chat-avatar {
+  width: 36px;
+  height: 36px;
+  border-radius: 6px;
+  border: 1px solid var(--cat-gold);
+  object-fit: cover;
+  flex-shrink: 0;
+}
+
+.cat-chat-title-block {
+  flex: 1;
+  min-width: 0;
+}
+
+.cat-chat-title-block h4 {
+  margin: 0 0 3px;
+  font-family: var(--cat-font-display);
+  font-size: 14px;
+  color: var(--cat-gold-bright);
+  border: none;
+}
+
+.cat-chat-badges {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px;
+}
+
+.cat-badge {
+  padding: 1px 6px;
+  border-radius: 4px;
+  font-size: 10.5px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  background: rgba(25, 76, 84, 0.65);
+  border: 1px solid rgba(78, 184, 174, 0.4);
+  color: #d6f4f0;
+}
+
+.cat-badge.badge-gold {
+  background: var(--cat-gold-soft);
+  border-color: var(--cat-gold);
+  color: var(--cat-gold-bright);
+}
+
+.cat-badge.badge-plum,
+.cat-badge.badge-diff.is-extreme {
+  background: rgba(105, 34, 67, 0.65);
+  border-color: var(--cat-plum-rose);
+  color: #fce0ea;
+}
+
+.cat-chat-motivo {
+  margin: 0;
+  font-size: 13.5px;
+  font-style: italic;
+  color: #c8dcd9;
+}
+
+/* Bandeja de Dados de Gato */
+.cat-chat-dice-tray {
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  gap: 12px;
+  padding: 6px 4px;
+}
+
+.cat-die-slot {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+}
+
+.cat-die-face-wrap {
+  position: relative;
+  width: 48px;
+  height: 48px;
+}
+
+.cat-die-face {
+  width: 48px;
+  height: 48px;
+  border: none !important;
+  filter: drop-shadow(0 3px 6px rgba(0, 0, 0, 0.55));
+}
+
+.cat-die-slot.is-rerolled .cat-die-face {
+  filter: drop-shadow(0 0 6px rgba(216, 206, 60, 0.75));
+}
+
+.cat-die-num {
+  position: absolute;
+  bottom: -4px;
+  right: -4px;
+  min-width: 18px;
+  height: 18px;
+  padding: 0 3px;
+  border-radius: 999px;
+  background: #0d1517;
+  border: 1px solid var(--cat-gold);
+  color: var(--cat-gold-bright);
+  font-family: var(--cat-font-type);
+  font-size: 10.5px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.cat-die-tag {
+  position: absolute;
+  top: -5px;
+  left: -5px;
+  width: 18px;
+  height: 18px;
+  border-radius: 50%;
+  background: var(--cat-gold);
+  color: #101618;
+  font-size: 11px;
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.cat-reroll-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 3px;
+  padding: 2px 6px;
+  border-radius: 999px;
+  background: rgba(216, 206, 60, 0.18);
+  border: 1px solid var(--cat-gold);
+  color: var(--cat-gold-bright);
+  font-size: 10.5px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.cat-reroll-chip:hover {
+  background: rgba(216, 206, 60, 0.35);
+}
+
+.cat-reroll-chip img {
+  width: 12px;
+  height: 12px;
+  border: none !important;
+}
+
+/* Veredicto */
+.cat-chat-verdict {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 6px 10px;
+  border-radius: 6px;
+  font-weight: 700;
+}
+
+.cat-chat-verdict.outcome-exito {
+  background: rgba(27, 102, 97, 0.45);
+  border: 1px solid var(--cat-teal);
+  color: #d8faf5;
+}
+
+.cat-chat-verdict.outcome-parcial {
+  background: rgba(182, 162, 42, 0.24);
+  border: 1px solid var(--cat-gold);
+  color: var(--cat-gold-bright);
+}
+
+.cat-chat-verdict.outcome-fracaso,
+.cat-chat-verdict.outcome-muerte {
+  background: rgba(112, 34, 68, 0.48);
+  border: 1px solid var(--cat-plum-rose);
+  color: #ffd9e6;
+}
+
+.cat-verdict-text {
+  font-family: var(--cat-font-display);
+  font-size: 13px;
+}
+
+.cat-verdict-count {
+  font-size: 12px;
+  opacity: 0.92;
+}
+
+/* Banners especiales (Gatillazo, Medianoche, Silencio MFDMTYCLC) */
+.cat-chat-special {
+  padding: 7px 9px;
+  border-radius: 6px;
+  font-size: 12.5px;
+  line-height: 1.3;
+}
+
+.cat-chat-special strong {
+  display: block;
+  font-family: var(--cat-font-display);
+  font-size: 12px;
+  margin-bottom: 2px;
+}
+
+.cat-chat-special p {
+  margin: 0;
+}
+
+.cat-chat-special.special-medianoche,
+.cat-chat-special.special-silencio-seises {
+  background: linear-gradient(135deg, rgba(216, 206, 60, 0.28), rgba(29, 98, 100, 0.45));
+  border: 1px solid var(--cat-gold-bright);
+  color: #fffbd4;
+}
+
+.cat-chat-special.special-gatillazo,
+.cat-chat-special.special-silencio-unos {
+  background: linear-gradient(135deg, rgba(128, 34, 72, 0.55), rgba(34, 12, 24, 0.85));
+  border: 1px solid var(--cat-plum-rose);
+  color: #ffe2ec;
+}
+
+.cat-chat-special.special-bochornoso {
+  background: rgba(162, 114, 38, 0.35);
+  border: 1px solid #e6b85c;
+  color: #fff2d1;
+}
+
+/* Heridas sugeridas en el chat */
+.cat-chat-wounds {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  padding: 6px 8px;
+  border-radius: 6px;
+  background: rgba(82, 28, 53, 0.45);
+  border: 1px solid rgba(223, 129, 159, 0.45);
+}
+
+.cat-chat-wound-icons {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  font-weight: 700;
+  color: #ffdbe7;
+}
+
+.cat-chat-wound-icons img {
+  width: 24px;
+  height: 24px;
+  border: none !important;
+}
+
+/* Chips de efectos de Gaterío */
+.cat-chat-scuffle-effects {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.cat-scuffle-prompt {
+  font-size: 11.5px;
+  color: var(--cat-text-muted);
+}
+
+.cat-scuffle-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 5px;
+}
+
+.cat-scuffle-chip {
+  padding: 3px 8px;
+  border-radius: 5px;
+  background: rgba(24, 70, 77, 0.72);
+  border: 1px solid var(--cat-border);
+  color: var(--cat-text);
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.cat-scuffle-chip:hover {
+  border-color: var(--cat-gold);
+  color: var(--cat-gold-bright);
+}
+
+.cat-chat-notice {
+  display: flex;
+  align-items: flex-start;
+  gap: 7px;
+  padding: 5px 8px;
+  border-radius: 5px;
+  font-size: 12px;
+  line-height: 1.28;
+}
+
+.cat-chat-notice img {
+  width: 18px;
+  height: 18px;
+  border: none !important;
+  flex-shrink: 0;
+}
+
+.cat-chat-notice.notice-plum {
+  background: rgba(112, 34, 68, 0.42);
+  border: 1px solid var(--cat-plum-rose);
+  color: #ffe0ea;
+}
+
+.cat-chat-notice.notice-subtle {
+  background: rgba(15, 25, 28, 0.75);
+  border: 1px solid rgba(78, 184, 174, 0.22);
+  color: var(--cat-text-muted);
+}
+
+.cat-chat-reroll-log {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  font-size: 11.5px;
+  color: var(--cat-gold);
+  justify-content: flex-end;
+}
+
+.cat-chat-reroll-log img {
+  width: 14px;
+  height: 14px;
+  border: none !important;
+}
+
+/* Tarjetas de evento (Cascabel, Caricias, Destello de Gloria, Recuperación) */
+.cat-event-subtitle {
+  font-size: 12px;
+  color: var(--cat-teal);
+}
+
+.cat-event-body {
+  font-size: 13.5px;
+  line-height: 1.4;
+}
+
+.cat-event-body p {
+  margin: 0 0 5px;
+}
+
+.cat-event-body p:last-child {
+  margin-bottom: 0;
+}
+
+.cat-event-footer {
+  padding-top: 6px;
+  border-top: 1px solid rgba(216, 206, 60, 0.25);
+  font-style: italic;
+  font-size: 12px;
+  color: var(--cat-gold);
+}
+
+.cat-event-card.event-blaze {
+  border-color: var(--cat-gold-bright);
+  background:
+    radial-gradient(circle at 50% 0%, rgba(216, 206, 60, 0.3), transparent 60%),
+    linear-gradient(180deg, #3a1527 0%, #120d14 100%);
+}
+
+.cat-event-card.event-bell {
+  border-color: var(--cat-gold);
+  background: linear-gradient(180deg, #1a3b40 0%, #0f1b1e 100%);
+}

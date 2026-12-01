@@ -1,0 +1,42 @@
+<form class="catthulhu-dialog-form">
+  {{#if usaLogicaInvertida}}
+  <div class="cat-dialog-banner banner-plum">
+    <img src="{{icons.dieSad}}" alt="" class="cat-dialog-icon" />
+    <div>
+      <strong>{{localize "CATTHULHU.Creature.InvertedTitle"}}</strong>
+      <p>{{localize "CATTHULHU.Creature.InvertedLogicBanner"}}</p>
+    </div>
+  </div>
+  {{/if}}
+
+  <div class="cat-form-group">
+    <label>{{localize "CATTHULHU.Dialog.ScuffleMotivoLabel"}}</label>
+    <input type="text" name="motivo" placeholder="{{localize 'CATTHULHU.Dialog.ScuffleMotivoPlaceholder'}}" />
+  </div>
+
+  <div class="cat-dialog-gatet-box">
+    <label class="cat-check-row strong">
+      <input type="checkbox" name="exitoAuto" {{#if defaultGatet}}checked{{/if}} />
+      {{#if isCat}}
+      <span>{{localize "CATTHULHU.Dialog.ScuffleGatetCat"}}</span>
+      {{else}}
+      <span>{{localize "CATTHULHU.Dialog.ScuffleFierceCreature"}}</span>
+      {{/if}}
+    </label>
+
+    {{#if isCat}}
+    <label class="cat-check-row">
+      <input type="checkbox" name="esMuerteSubita" />
+      <span>{{localize "CATTHULHU.Dialog.SuddenDeathToggle"}}</span>
+    </label>
+    <p class="cat-dialog-help">{{localize "CATTHULHU.Dialog.SuddenDeathHelp"}}</p>
+    {{/if}}
+
+    {{#if isCreature}}
+    <label class="cat-check-row">
+      <input type="checkbox" name="esPresa" {{#if defaultPresa}}checked{{/if}} />
+      <span>{{localize "CATTHULHU.Dialog.PreyToggle"}}</span>
+    </label>
+    {{/if}}
+  </div>
+</form>

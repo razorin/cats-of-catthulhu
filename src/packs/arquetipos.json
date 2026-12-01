@@ -1,0 +1,92 @@
+[
+  {
+    "_id": "catArch000000001",
+    "name": "Bipedólogo",
+    "type": "arquetipo",
+    "img": "systems/cats-of-catthulhu/assets/icons/arquetipo-bipedologo.svg",
+    "system": {
+      "clave": "bipedologo",
+      "apodo": "Toqueteador",
+      "siempre": "Siempre se da cuenta de lo que trama un humano.",
+      "conFacilidad": "Distinguir entre llaves de un coche o una vivienda.\nApretar un interruptor o tirar de la cadena.\nAbrir el armario de una cocina.\nDesenchufar un cable.",
+      "conSuerte": "Memorizar los botones que pulsó una persona.\nAbrir la cadena de una puerta desde dentro.\nPosicionar una silla con ruedas.",
+      "actuaPrimero": false,
+      "exitoGaterio": false,
+      "cariciasAuto": false,
+      "sensibleSueno": false,
+      "descripcion": "<p>Muchos gatos conviven con humanos. Algunos mininos particularmente inteligentes han realizado un extenso y riguroso estudio sobre los bípedos y sus costumbres. A los Bipedólogos no les gusta el mote «Toqueteador», pero así es como los llaman muchos. Un Toqueteador normalmente sabe, o puede averiguar, cómo funcionan los artilugios humanos: desde pomos hasta váteres, pasando por pequeñas máquinas.</p>"
+    }
+  },
+  {
+    "_id": "catArch000000002",
+    "name": "Gatillo",
+    "type": "arquetipo",
+    "img": "systems/cats-of-catthulhu/assets/icons/arquetipo-gatillo.svg",
+    "system": {
+      "clave": "gatillo",
+      "apodo": "Luchador de callejón",
+      "siempre": "Puede evaluar siempre una amenaza física. Obtiene un éxito automático en Gateríos cuando es GATET.",
+      "conFacilidad": "Romper una cuerda con los dientes.\nAtrapar un ratón o un polluelo.\nAsustar a las crías de los gatos.\nAcertar un golpe por sorpresa.",
+      "conSuerte": "Atrapar una rata de ciudad adulta.\nEnfrentarse a un perro.\nRomper una bolsa o abrir una caja a zarpazos.",
+      "actuaPrimero": false,
+      "exitoGaterio": true,
+      "cariciasAuto": false,
+      "sensibleSueno": false,
+      "descripcion": "<p>Grande, fuerte y arisco, el Gatillo ha llevado una vida de peleas brutales y tiene cicatrices para demostrarlo. Un bufido de un Gatillo puede paralizar incluso a un perro. Cuando se trata de Gateríos, riñas y desafíos de fuerza bruta e intimidación, puedes contar con el Gatillo para encargarse de ello.</p>"
+    }
+  },
+  {
+    "_id": "catArch000000003",
+    "name": "Gatóbata",
+    "type": "arquetipo",
+    "img": "systems/cats-of-catthulhu/assets/icons/arquetipo-gatobata.svg",
+    "system": {
+      "clave": "gatobata",
+      "apodo": "Acróbata felino",
+      "siempre": "Siempre actúa el primero (en Gateríos, huidas, emboscadas y la regla de la Siguiente cosa). No sufre emboscadas normales.",
+      "conFacilidad": "Escalar una pared rugosa o saltar una valla.\nDesaparecer de la vista de un humano.\nEscurrirse por una puerta justo antes de que se cierre.\nAndar por una cuerda estrecha.",
+      "conSuerte": "Saltar de tejado en tejado.\nCorrer sobre un cable.\nDesaparecer de la vista de otro animal.",
+      "actuaPrimero": true,
+      "exitoGaterio": false,
+      "cariciasAuto": false,
+      "sensibleSueno": false,
+      "descripcion": "<p>Todos los gatos saben trepar, brincar, mantener el equilibrio y moverse con sigilo, pero los dones naturales y el estilo del Gatóbata lo hacen superior al resto. Proezas de destreza consideradas claramente sobrenaturales para la mayoría de las criaturas son el atún nuestro de cada día para este gato. Cuando se presentan desafíos de atletismo, el Gatóbata los afronta con más rapidez y éxito que el resto. En cualquier situación, los Gatóbatas son los primeros en actuar: meterse en Gateríos, huir, etc.</p>"
+    }
+  },
+  {
+    "_id": "catArch000000004",
+    "name": "Mimiado",
+    "type": "arquetipo",
+    "img": "systems/cats-of-catthulhu/assets/icons/arquetipo-mimiado.svg",
+    "system": {
+      "clave": "mimiado",
+      "apodo": "Pelusa encantadora",
+      "siempre": "Siempre llama la atención. Consigue caricias humanas automáticamente para la Cura por caricias.",
+      "conFacilidad": "Pedir ayuda o comida a un humano.\nDistraer a un humano.\nReconocer comida exótica.",
+      "conSuerte": "Pedir ayuda a un perro.\nDistraer a otro gato.\nEntender cómo montar en un vehículo humano.",
+      "actuaPrimero": false,
+      "exitoGaterio": false,
+      "cariciasAuto": true,
+      "sensibleSueno": false,
+      "descripcion": "<p>Adorable, juguetón, dulce y una pizca malcriado, el Mimiado se ha pasado la vida usando sus encantos para conseguir golosinas, juguetes y un trato especial de los bípedos. Tanto otros gatos como incluso otros animales pueden a veces caer presa de la profunda adorabilidad del Mimiado, plegándose a sus deseos. La mayoría de los Mimiados vive con sus sirvientes humanos; unos pocos cuentan con una gran cantidad de amigos, pero no tienen hogar fijo.</p>"
+    }
+  },
+  {
+    "_id": "catArch000000005",
+    "name": "Profeta Tigre",
+    "type": "arquetipo",
+    "img": "systems/cats-of-catthulhu/assets/icons/arquetipo-profeta.svg",
+    "system": {
+      "clave": "profetaTigre",
+      "apodo": "Caminante del Sueño",
+      "siempre": "Siempre se huele cuando algo no anda bien. Sensible a vibraciones cósmicas, visiones en el Sueño e Influenciar humanos.",
+      "conFacilidad": "Consolar a un humano.\nInterrumpir un ritual mágico.\nDetectar comportamientos antinaturales.\nReconocer la magia en un patrón.",
+      "conSuerte": "Consolar a un perro.\nComunicarse con un ser alienígena.\nIdentificar lo que significa un patrón místico.",
+      "actuaPrimero": false,
+      "exitoGaterio": false,
+      "cariciasAuto": false,
+      "sensibleSueno": true,
+      "descripcion": "<p>Todos los gatos saben que son tigres disfrazados. Si perros y humanos han elegido dejarse engañar por el tamaño, más fácil para los gatos salirse con la suya. Un Profeta Tigre posee una conexión especial con el poderoso linaje salvaje de los gatos. Este felino duerme un montón, incluso más que el resto de los gatos. Y, en sueños, encuentra respuestas. Una vez despierto, su extenso conocimiento sobre el Verdadero Camino del Tigre sirve de ayuda a otros gatos.</p>"
+    }
+  }
+]

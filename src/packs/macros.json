@@ -1,0 +1,50 @@
+[
+  {
+    "_id": "catMacr000000001",
+    "name": "Asistente del Director de Gatos",
+    "type": "script",
+    "img": "systems/cats-of-catthulhu/assets/icons/paw-gold.svg",
+    "scope": "global",
+    "command": "game.catthulhu.openGMAssistant();"
+  },
+  {
+    "_id": "catMacr000000002",
+    "name": "Desafío Rápido (Gato seleccionado)",
+    "type": "script",
+    "img": "systems/cats-of-catthulhu/assets/dice/cat-happy.svg",
+    "scope": "global",
+    "command": "const actor = canvas.tokens.controlled[0]?.actor ?? game.user.character ?? null;\ngame.catthulhu.CatthulhuDialogs.openChallengeDialog(actor);"
+  },
+  {
+    "_id": "catMacr000000003",
+    "name": "Gaterío Rápido (Token seleccionado)",
+    "type": "script",
+    "img": "systems/cats-of-catthulhu/assets/icons/arquetipo-gatillo.svg",
+    "scope": "global",
+    "command": "const actor = canvas.tokens.controlled[0]?.actor ?? game.user.character ?? null;\ngame.catthulhu.CatthulhuDialogs.openScuffleDialog(actor);"
+  },
+  {
+    "_id": "catMacr000000004",
+    "name": "Ponerle el Cascabel al Gato",
+    "type": "script",
+    "img": "systems/cats-of-catthulhu/assets/icons/bell.svg",
+    "scope": "global",
+    "command": "game.catthulhu.CatthulhuChat.postEventCard({\n  cssClass: 'event-bell',\n  icon: game.catthulhu.CATTHULHU.ICONS.bell,\n  title: game.i18n.localize('CATTHULHU.GM.BellCardTitle'),\n  subtitle: game.i18n.localize('CATTHULHU.GM.BellCardSubtitle'),\n  body: game.i18n.localize('CATTHULHU.GM.BellCardBody'),\n  footer: game.i18n.localize('CATTHULHU.GM.BellCardFooter')\n});"
+  },
+  {
+    "_id": "catMacr000000005",
+    "name": "Fallo Técnico Secreto (DG)",
+    "type": "script",
+    "img": "systems/cats-of-catthulhu/assets/dice/cat-sad.svg",
+    "scope": "global",
+    "command": "game.catthulhu.CatthulhuRoller.roll({\n  mode: 'suerteFallo',\n  secret: true,\n  motivo: game.i18n.localize('CATTHULHU.GM.FalloTecnicoHint')\n});"
+  },
+  {
+    "_id": "catMacr000000006",
+    "name": "Nueva Sesión (Chuches a 1)",
+    "type": "script",
+    "img": "systems/cats-of-catthulhu/assets/icons/chuche-gold.svg",
+    "scope": "global",
+    "command": "if (!game.user.isGM) return ui.notifications.warn(game.i18n.localize('CATTHULHU.Warnings.GMOnly'));\nconst cats = game.actors.filter(a => a.type === 'gato' && !a.system.sinVidas);\nfor (const cat of cats) await cat.reiniciarSesion({ curarHeridas: false });\nui.notifications.info(game.i18n.format('CATTHULHU.GM.ResetDone', { count: cats.length }));"
+  }
+]

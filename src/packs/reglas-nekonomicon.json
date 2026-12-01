@@ -1,0 +1,69 @@
+[
+  {
+    "_id": "catJour000000001",
+    "name": "El Nekonomicón — Libro I: Reglas Completas",
+    "img": "systems/cats-of-catthulhu/assets/icons/gato.svg",
+    "pages": [
+      {
+        "_id": "catPage000000001",
+        "name": "1. Ser un Gato: Creación, Razas y Pelaje",
+        "type": "text",
+        "title": { "show": true, "level": 1 },
+        "text": {
+          "format": 1,
+          "content": "<p><em>«No está permitido escribir ningún número en la hoja. ¡Los gatos no usan las matemáticas! Eso es de bípedos.»</em></p><p>Los gatos no saben hablar lenguas humanas, leer, escribir, conducir coches ni usar Internet. No tienen pulgares oponibles ni actitud de primate para manejar herramientas. Para combatir los esfuerzos de malignas cábalas y Cultos Animales, los jugadores han de improvisar usando astucia, garras afiladas y pies ligeros.</p><h2>Los tres pilares del Personaje Gato</h2><ul><li><strong>Arquetipo:</strong> Responde a «¿qué se le da bien a este gato?». Hay cinco: <em>Bipedólogo (Toqueteador), Gatillo, Gatóbata, Mimiado y Profeta Tigre</em>.</li><li><strong>Trasfondo:</strong> Su linaje (<em>Mestizo</em> o <em>Pura raza</em>), su estilo de vida (<em>Gato salvaje, Gato casero o Gato de concurso</em>), su hábito de caza y su <em>Historia Gatuna</em> (usable 1 vez por sesión para pedir información o una ventaja al DG).</li><li><strong>Descripción física:</strong> Color del pelaje, longitud del pelo, ojos, voz, cicatrices y marcas. El DG puede enlazar sucesos o ventajas con estos detalles.</li></ul><h2>Rasgos con relevancia en partida</h2><ul><li><strong>Pura raza:</strong> Destaca y recibe mejor trato humano, pero tiene una constitución más delicada ante frío, heridas y molestias.</li><li><strong>Mestizo:</strong> Se pierde fácilmente entre otros gatos (los no-gatos no lo distinguen) y resiste mejor los problemas de salud.</li><li><strong>Pelaje negro:</strong> Se esconde mejor en la oscuridad, aunque algunos humanos supersticiosos lo temen.</li><li><strong>Pelaje blanco:</strong> Suelta pelo difícil de ver en muebles claros (típico de Mimiados).</li><li><strong>Pelo corto:</strong> Difícil de rastrear y menos vulnerable a agarrones (ideal para Gatillos).</li><li><strong>Pelo largo:</strong> Bien adaptado al frío y majestuoso, pero deja pelusas delatoras.</li><li><strong>Sin pelo:</strong> Se escurre fácilmente de manos y zarpas, pero es sensible al frío y la humedad.</li><li><strong>Ojos dispares (heterocromía):</strong> A menudo señal de un Profeta Tigre tocado por extrañas visiones.</li></ul>"
+        }
+      },
+      {
+        "_id": "catPage000000002",
+        "name": "2. Dados de Gato, Desafíos, GATET y Chuches",
+        "type": "text",
+        "title": { "show": true, "level": 1 },
+        "text": {
+          "format": 1,
+          "content": "<h2>Cómo usar los Dados de Gato (dG)</h2><p>Un dado de Gato (<code>1dg</code>) es un dado de seis caras:</p><ul><li><strong>1 y 2 — Gatito Triste (o muerto):</strong> Fallo o resultado malo para los gatos.</li><li><strong>3, 4, 5 y 6 — Gatito Feliz:</strong> Éxito o resultado bueno para los gatos.</li></ul><p>Los dados <strong>nunca se suman</strong>; se interpretan por separado. Además, los dados <strong>siempre se interpretan desde el punto de vista de los gatos</strong>: cuando tira un enemigo, un humano o el DG, un 1–2 sigue siendo malo para los gatos (éxito enemigo) y un 3–6 es bueno para los gatos (fallo enemigo).</p><h2>Dificultades de Desafío (2dG)</h2><ul><li><strong>Fácil:</strong> Requiere al menos <strong>1 éxito</strong>.</li><li><strong>Normal:</strong> <strong>1 éxito</strong> supone progreso parcial o información; <strong>2 éxitos</strong> superan el desafío a la primera.</li><li><strong>Difícil:</strong> Requiere <strong>2 éxitos</strong> (ambos dados felices).</li></ul><h2>El Gato Adecuado Tiene el Trabajo (GATET)</h2><p>Si el jugador convence al DG de que su gato es el más adecuado por su Arquetipo, Historia Gatuna, descripción o Experiencias, tira 2dG normalmente, pero <strong>uno de los dados cuenta como éxito automático</strong>. Así, un desafío Fácil es automático, uno Normal garantiza al menos progreso parcial y uno Difícil solo requiere un dado feliz. <em>(En Desafíos Extremos no hay éxito automático, pero solo el GATET puede intentarlos.)</em></p><h2>Chuches y la Cura por Caricias</h2><p>Cada gato empieza la sesión con <strong>1 Chuche</strong> (máximo 3 a la vez; las sobrantes se consumen entre sesiones). Puedes gastar 1 Chuche tras un desafío para <strong>repetir uno de los dados</strong> (excepto en Desafíos Extremos o Encuentros con la muerte).</p><p><strong>La regla de sin Chuches (La cura por caricias):</strong> Cuando un gato se queda sin Chuches, puede recuperar 1 logrando que un humano amable lo acaricie <strong>exactamente tres veces</strong>. Un Mimiado siempre consigue caricias.</p>"
+        }
+      },
+      {
+        "_id": "catPage000000003",
+        "name": "3. Desafíos Extremos, Gloria, Vidas y Dobles",
+        "type": "text",
+        "title": { "show": true, "level": 1 },
+        "text": {
+          "format": 1,
+          "content": "<h2>Siete Vidas</h2><p>Todo gato empieza en su <strong>1.ª vida</strong> y la <strong>7.ª es la última</strong>. Solo hay dos formas de gastar una vida irremplazable:</p><ol><li>Recuperarse instantáneamente de 1 herida (siesta rápida invocando a Fftar-Axlan).</li><li>Añadir <strong>Gloria</strong> a un Desafío Extremo o intentar un <strong>Encuentro con la muerte</strong>.</li></ol><h2>Desafíos Extremos (Solo GATET)</h2><p>No cuentan con éxito automático ni permiten usar Chuches. Se necesitan <strong>2 éxitos</strong> y <strong>cada fallo causa 1 herida</strong> (o daño equivalente sobre un rehén, objeto o barrera a criterio del DG):</p><ul><li>2 éxitos (2dG): Éxito, sin heridas.</li><li>1 éxito, 1 fallo (2dG): Fracaso, 1 herida (Herido).</li><li>0 éxitos, 2 fallos (2dG): Fracaso, 2 heridas (Incapacitado).</li></ul><h2>Gloria (Intento Glorioso — 3dG)</h2><p>El GATET puede gastar 1 Vida para tirar <strong>3dG</strong> en un Desafío Extremo (sin Chuches):</p><ul><li>3 éxitos: Éxito, ¡sin un rasguño!</li><li>2 éxitos, 1 fallo: Éxito, 1 herida (Herido).</li><li>1 éxito, 2 fallos: Fracaso, 2 heridas (Incapacitado).</li><li>0 éxitos, 3 fallos: Fracaso, 3 heridas (Moribundo).</li></ul><h2>Encuentro con la Muerte y Destello de Gloria</h2><ul><li><strong>Encuentro con la muerte:</strong> Gasta 1 Vida y tira 3dG (sin Chuches). Con 3 éxitos escapa ileso; con 2 escapa con 1 herida; con 0–1 el gato muere.</li><li><strong>Destello de gloria:</strong> Cualquier gato (incluso no-GATET) puede sacrificar todas sus vidas restantes para conseguir un <strong>éxito espectacular automático (Medianoche)</strong> en un único desafío, muriendo heroicamente sin posibilidad de salvación.</li></ul><h2>Regla de los Dobles y Regla del Silencio</h2><ul><li><strong>Gatillazo (1, 1):</strong> Fracaso estrepitoso y embarazoso; el jugador describe primero lo ocurrido. Si el GATET saca 1-1 en un desafío Fácil, logra un <strong>Éxito bochornoso</strong>.</li><li><strong>Medianoche (6, 6):</strong> Éxito espectacular y triunfal; el jugador describe primero la hazaña.</li><li><strong>Regla del Silencio — MFDMTYCLC (1-1-1 o 6-6-6 en 3dG):</strong> Probabilidad 1 entre 216. Toda la mesa guarda silencio absoluto mientras solo el jugador que tiró describe el increíble desenlace.</li></ul>"
+        }
+      },
+      {
+        "_id": "catPage000000004",
+        "name": "4. Heridas, Recuperación y Gateríos",
+        "type": "text",
+        "title": { "show": true, "level": 1 },
+        "text": {
+          "format": 1,
+          "content": "<h2>Heridas (Gatito vendado)</h2><ul><li><strong>1 Herida (Herido):</strong> Ya no cuenta como GATET en desafíos físicos y todos los desafíos físicos suben un paso de dificultad (Fácil → Normal → Difícil → Extremo).</li><li><strong>2 Heridas (Incapacitado):</strong> No puede intentar desafíos físicos, defenderse ni comunicarse a más de unos metros. Los desafíos no físicos suben un paso de dificultad.</li><li><strong>3 Heridas (Moribundo):</strong> Inconsciente; solo se comunica en el Sueño. Morirá al final de la sesión salvo ayuda extraordinaria (ej. hospital veterinario). Cualquier daño físico adicional lo mata al instante.</li></ul><p><strong>Recuperación:</strong> Entre sesiones a criterio del DG, gastando 1 Chuche sobrante al final de la partida, o sacrificando 1 Vida durante el juego para curar 1 herida al instante (puede usarse incluso para curar a otro animal o reparar un objeto).</p><h2>Gateríos (Peleas)</h2><p>Cada luchador tira <strong>2dG</strong> (recuerda la lógica invertida de no-gatos: 1–2 éxito enemigo, 3–6 éxito para gatos). Un Gatillo GATET o un no-gato belicoso/con dientes afilados obtiene 1 éxito automático. Quien saque más éxitos elige un efecto:</p><ul><li><strong>Esquivar:</strong> Elude por completo el ataque y puede huir.</li><li><strong>Aturdir:</strong> Sorprende o confunde al rival (gana peleas contra otros gatos; frena a un perro).</li><li><strong>Empujar:</strong> Hace retroceder al rival en la dirección elegida.</li><li><strong>Agarrar:</strong> Se aferra con uñas y dientes (inmoviliza presas o cuelga de un humano; una criatura grande que agarra a un gato puede lanzarlo en el siguiente asalto).</li><li><strong>Herir:</strong> Mata presas pequeñas; causa 1 herida seria a otro gato; apenas daña a criaturas mucho mayores.</li></ul><h2>Gaterío Avanzado</h2><ul><li><strong>Presa:</strong> Pequeñas alimañas tiran solo <strong>1dG</strong>.</li><li><strong>Ataques por sorpresa:</strong> Un Gatillo o no-gato belicoso impone efecto automático; un Gatóbata nunca sufre emboscadas normales.</li><li><strong>Gateríos múltiples:</strong> Una sola tirada por asalto; los éxitos defienden contra todos pero solo aplican un efecto ofensivo.</li><li><strong>Muerte súbita:</strong> El equivalente al Desafío Extremo en pelea. Ganes o pierdas, cada fallo en tu tirada permite al enemigo monstruoso imponerte un efecto diferente simultáneo (hasta 3 si además pierdes el asalto).</li></ul>"
+        }
+      },
+      {
+        "_id": "catPage000000005",
+        "name": "5. Las Nueve Reglas de Pata",
+        "type": "text",
+        "title": { "show": true, "level": 1 },
+        "text": {
+          "format": 1,
+          "content": "<ol><li><strong>La regla de los dos dados:</strong> Cuando haya dudas, el DG pide 2dG, improvisa el resultado y la partida continúa.</li><li><strong>La regla de sin Chuches (La cura por caricias):</strong> Sin Chuches, consigue exactamente tres caricias de un humano amable para recuperar 1 Chuche.</li><li><strong>La regla de los dobles:</strong> 1-1 = Gatillazo; 6-6 = Medianoche. El jugador que tiró describe primero.</li><li><strong>La regla del silencio (MFDMTYCLC):</strong> En 1-1-1 o 6-6-6 (3dG), nadie interrumpe ni sugiere nada; solo el jugador describe qué ocurre.</li><li><strong>La regla de las tres cosas apestosas (Marcado):</strong> Un gato puede marcar hasta 3 personas, animales, lugares u objetos con su olor para hacerlos familiares (duran hasta 24 h o hasta que llueva/limpien).</li><li><strong>La regla de la colonia:</strong> ¡Comparte la presa! No acapares todo el tiempo de conversación en la mesa.</li><li><strong>La regla de miau y purr:</strong> Cuando dos gatos no pueden verse ni tocarse, los jugadores solo pueden comunicarse con maullidos y ruidos gatunos, sin palabras.</li><li><strong>La gegla de uma cosha:</strong> Un gato solo puede llevar 1 cosa a la vez en la boca; el jugador debe hablar con un lápiz entre los dientes mientras la transporta.</li><li><strong>La regla de la Siguiente cosa (Ponerle el cascabel al gato):</strong> El DG pregunta si alguien quiere actuar (Gatóbatas primero) antes de avanzar la escena.</li></ol>"
+        }
+      },
+      {
+        "_id": "catPage000000006",
+        "name": "6. Notas para el Director de Gatos",
+        "type": "text",
+        "title": { "show": true, "level": 1 },
+        "text": {
+          "format": 1,
+          "content": "<h2>Tiradas rápidas del Director de Gatos</h2><ul><li><strong>Tiradas de Percepción (2dG):</strong> 0 éxitos = no se ve ni los bigotes; 1 éxito = se percata; 2 éxitos = se percata incluso lejos o distraído.</li><li><strong>Fallo técnico (2dG Fácil en secreto):</strong> Si ambos dados fallan, algo que debería funcionar perfectamente se tuerce.</li><li><strong>Suerte menor (1dG):</strong> Para detalles sin importancia: 3–6 favorece a los gatos; 1–2 ocurre lo opuesto.</li><li><strong>Suerte aciaga (2dG Difícil):</strong> Salvo 2 éxitos, las fuerzas de la oscuridad aprietan un poco más la soga.</li><li><strong>Simples Bípedos (2dG Difícil):</strong> Entender qué necesita un gato es un desafío Difícil para cualquier humano.</li></ul><h2>Ganar Experiencias</h2><p>Al terminar una aventura, los gatos supervivientes anotan una frase descriptiva (sin números) que refleja lo aprendido y puede usarse para reclamar GATET en el futuro.</p><h2>El Sueño, Influenciar Humanos y Otras Dimensiones</h2><ul><li><strong>El Sueño:</strong> Mundo espiritual donde las mentes brillan como luces, olores y latidos. Los Profetas Tigre vagan por él al dormir y pueden recibir pistas o advertencias del DG.</li><li><strong>Influenciar a los humanos:</strong> Tras unos minutos de sereno contacto físico, un gato puede plantar una idea simple y sutil mediante un <strong>Desafío Difícil</strong> (el Profeta Tigre es GATET).</li><li><strong>Otras dimensiones:</strong> Los Cultos Animales recrean patrones físicos y geométricos (e incluso las señales de Internet) para abrir puertas a los sirvientes de sus dioses ancestrales.</li></ul>"
+        }
+      }
+    ]
+  }
+]

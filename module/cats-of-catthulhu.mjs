@@ -1,0 +1,136 @@
+import { CATTHULHU } from "./config.mjs";
+import { registerSystemSettings } from "./settings.mjs";
+import * as dataModels from "./data/_module.mjs";
+import { CatthulhuActor } from "./documents/actor.mjs";
+import { CatthulhuItem } from "./documents/item.mjs";
+import { createCatDieClass } from "./dice/cat-die.mjs";
+import { CatthulhuRoller } from "./dice/roller.mjs";
+import { CatthulhuDialogs } from "./dice/dialogs.mjs";
+import { CatthulhuChat } from "./dice/chat.mjs";
+import { CatthulhuGatoSheet } from "./sheets/actor-gato-sheet.mjs";
+import { CatthulhuCriaturaSheet } from "./sheets/actor-criatura-sheet.mjs";
+import { CatthulhuItemSheet } from "./sheets/item-sheet.mjs";
+import { CatthulhuGMAssistant } from "./sheets/gm-assistant.mjs";
+import { registerHandlebarsHelpers } from "./helpers/handlebars.mjs";
+
+Hooks.once("init", async () => {
+  console.log("Cats of Catthulhu | Inicializando sistema nativo para Foundry VTT v14");
+
+  CONFIG.CATTHULHU = CATTHULHU;
+
+  // API pública para macros y automatizaciones
+  game.catthulhu = {
+    CATTHULHU,
+    CatthulhuActor,
+    CatthulhuItem,
+    CatthulhuRoller,
+    CatthulhuDialogs,
+    CatthulhuChat,
+    CatthulhuGMAssistant,
+    openGMAssistant: () => CatthulhuGMAssistant.open(),
+  };
+
+  // Ajustes de reglas opcionales
+  registerSystemSettings();
+
+  // Dado personalizado de Gato (dG -> 2dg, 3dg, 1dg)
+  const CatDie = createCatDieClass();
+  CONFIG.Dice.terms.g = CatDie;
+
+  // Document classes
+  CONFIG.Actor.documentClass = CatthulhuActor;
+  CONFIG.Item.documentClass = CatthulhuItem;
+
+  // TypeDataModels nativos de Foundry v14
+  CONFIG.Actor.dataModels = {
+    gato: dataModels.GatoData,
+    criatura: dataModels.CriaturaData,
+  };
+
+  CONFIG.Item.dataModels = {
+    arquetipo: dataModels.ArquetipoData,
+    trasfondo: dataModels.TrasfondoData,
+    experiencia: dataModels.ExperienciaData,
+  };
+
+  // Registro de hojas ApplicationV2
+  const { DocumentSheetConfig } = foundry.applications.apps;
+
+  if (foundry.appv1?.sheets?.ActorSheet) {
+    DocumentSheetConfig.unregisterSheet(Actor, "core", foundry.appv1.sheets.ActorSheet);
+  }
+  if (foundry.appv1?.sheets?.ItemSheet) {
+    DocumentSheetConfig.unregisterSheet(Item, "core", foundry.appv1.sheets.ItemSheet);
+  }
+
+  DocumentSheetConfig.registerSheet(Actor, CATTHULHU.SYSTEM_ID, CatthulhuGatoSheet, {
+    types: ["gato"],
+    makeDefault: true,
+    label: "CATTHULHU.Sheet.Gato",
+  });
+
+  DocumentSheetConfig.registerSheet(Actor, CATTHULHU.SYSTEM_ID, CatthulhuCriaturaSheet, {
+    types: ["criatura"],
+    makeDefault: true,
+    label: "CATTHULHU.Sheet.Criatura",
+  });
+
+  DocumentSheetConfig.registerSheet(Item, CATTHULHU.SYSTEM_ID, CatthulhuItemSheet, {
+    types: ["arquetipo", "trasfondo", "experiencia"],
+    makeDefault: true,
+    label: "CATTHULHU.Sheet.Item",
+  });
+
+  registerHandlebarsHelpers();
+
+  await foundry.applications.handlebars.loadTemplates([
+    "systems/cats-of-catthulhu/templates/actor/gato-header.hbs",
+    "systems/cats-of-catthulhu/templates/actor/gato-tabs.hbs",
+    "systems/cats-of-catthulhu/templates/actor/gato-ficha.hbs",
+    "systems/cats-of-catthulhu/templates/actor/gato-aventuras.hbs",
+    "systems/cats-of-catthulhu/templates/actor/gato-chuleta.hbs",
+    "systems/cats-of-catthulhu/templates/actor/criatura-sheet.hbs",
+    "systems/cats-of-catthulhu/templates/item/item-sheet.hbs",
+    "systems/cats-of-catthulhu/templates/dialogs/challenge-roll.hbs",
+    "systems/cats-of-catthulhu/templates/dialogs/scuffle-roll.hbs",
+    "systems/cats-of-catthulhu/templates/dialogs/gm-assistant.hbs",
+    "systems/cats-of-catthulhu/templates/chat/roll-card.hbs",
+    "systems/cats-of-catthulhu/templates/chat/event-card.hbs",
+  ]);
+});
+
+// Listeners interactivos en tarjetas de chat (Foundry v14)
+Hooks.on("renderChatMessageHTML", (message, html) => {
+  CatthulhuChat.bindChatListeners(message, html);
+});
+
+// Botón del Asistente del Director de Gatos en los Controles de Escena (Foundry v14 + compat v13)
+Hooks.on("getSceneControlButtons", (controls) => {
+  if (!game.user?.isGM) return;
+
+  const toolDef = {
+    name: "catthulhu-gm-assistant",
+    title: "CATTHULHU.GM.Title",
+    icon: "fas fa-cat",
+    button: true,
+    visible: true,
+    onChange: () => CatthulhuGMAssistant.open(),
+    onClick: () => CatthulhuGMAssistant.open(),
+  };
+
+  if (Array.isArray(controls)) {
+    const tokenControl = controls.find((c) => c.name === "token");
+    if (tokenControl?.tools && !tokenControl.tools.some((t) => t.name === toolDef.name)) {
+      tokenControl.tools.push(toolDef);
+    }
+  } else if (controls?.tokens?.tools) {
+    controls.tokens.tools[toolDef.name] = toolDef;
+  }
+});
+
+// Refrescar el Asistente del DG si está abierto y se actualiza un Actor Gato
+Hooks.on("updateActor", (actor) => {
+  if (actor.type === "gato" && CatthulhuGMAssistant._instance?.rendered) {
+    CatthulhuGMAssistant._instance.render();
+  }
+});

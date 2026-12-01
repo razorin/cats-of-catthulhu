@@ -1,0 +1,455 @@
+{
+  "TYPES": {
+    "Actor": {
+      "gato": "Cat Character",
+      "criatura": "Creature / Non-Cat"
+    },
+    "Item": {
+      "arquetipo": "Role / Archetype",
+      "trasfondo": "Cat Background",
+      "experiencia": "Experience"
+    }
+  },
+  "CATTHULHU": {
+    "Any": "Any",
+    "Sheet": {
+      "Gato": "Cat Character Sheet",
+      "Criatura": "Creature / Non-Cat Sheet",
+      "Item": "Feline Item Sheet",
+      "Tabs": {
+        "Ficha": "Cat Sheet",
+        "Aventuras": "Experiences & Paws",
+        "Chuleta": "Rules & Tables"
+      },
+      "ChangePortrait": "Click to change the cat's portrait",
+      "DrawKitty": "Draw your kitty here!",
+      "CatNamePlaceholder": "Cat's name...",
+      "Player": "Player",
+      "NoNumbersMotto": "No numbers allowed · Don't forget to be awesome!",
+      "BeAwesomeMotto": "No numbers allowed · Permission granted to copy for purrsonal use · Don't forget to be awesome!",
+      "IndexCardTitle": "Cats of Catthulhu — CHARACTER SHEET",
+      "OtherNames": "Other names / nicknames",
+      "OtherNamesPlaceholder": "Lord Rexington, Throatbiter, 'cat'...",
+      "Lifestyle": "Lifestyle",
+      "BreedType": "Pedigree",
+      "BreedName": "Breed",
+      "BreedPlaceholder": "Siamese, Norwegian Forest, Alley Cat...",
+      "Hunting": "Hunting",
+      "PhysicalDescription": "Physical description",
+      "FurColor": "Coat color",
+      "FurColorPlaceholder": "Black, tortoiseshell, calico, white, tabby...",
+      "FurLength": "Coat length",
+      "EyeColor": "Eye color",
+      "EyeColorPlaceholder": "Amber, green, odd-eyed...",
+      "Voice": "Voice / meow",
+      "VoicePlaceholder": "High-pitched, raspy, silent...",
+      "Sex": "Sex",
+      "SexPlaceholder": "Male, female...",
+      "Neutered": "Fixed / neutered",
+      "Marks": "Scars, markings, or extra toes",
+      "MarksPlaceholder": "Notched ear, alley scent, polydactyl...",
+      "Archetype": "Role / Archetype",
+      "Background": "Cat History (Background)",
+      "Experiences": "Experiences",
+      "ExperiencesHint": "Phrases earned after surviving adventures. No numbers—use them to argue you're the RCFJ.",
+      "AddExperience": "New Experience",
+      "NoExperiences": "No Experiences yet. Drag from the compendium or create one after your first adventure.",
+      "DropArchetype": "Drag an Archetype here from the compendium (Catcrobat, Puss, Scrapper, Tigerdreamer, Twofootologist) or create a custom one.",
+      "DropBackground": "Drag a Cat History here from the compendium (30 official stories) or craft your own.",
+      "CreateCustom": "Create custom",
+      "EditItem": "Edit",
+      "RemoveItem": "Remove",
+      "SendToChat": "Post to chat",
+      "History": "Cat's Story",
+      "Notes": "Campaign Notes",
+      "Description": "Description",
+      "NoDescription": "No additional description."
+    },
+    "Actions": {
+      "Challenge": "Challenge",
+      "Scuffle": "Scuffle",
+      "Perception": "Perception",
+      "PerceptionHint": "Quick 2dC roll to see, smell, or hear something",
+      "DeathsDoor": "Death's Door"
+    },
+    "Resources": {
+      "Chuches": "Treats",
+      "ChuchesHint": "Max 3 · Reroll 1 die",
+      "ChucheSlot": "Click to adjust Treats (max 3)",
+      "Wounds": "Injuries",
+      "WoundSlot": "Click to adjust Injuries (bandaged kitty)",
+      "Lives": "Seven Lives",
+      "LifeSlot": "Click to adjust remaining lives"
+    },
+    "Lives": {
+      "Ordinal": "On life #{ordinal}",
+      "LastLife": "7th and final life!",
+      "Deceased": "Hunting with Fftar-Axlan",
+      "DeceasedBanner": "This brave cat has spent all lives and now hunts eternally alongside Fftar-Axlan.",
+      "Revive": "Restore life"
+    },
+    "Difficulty": {
+      "Facil": "Easy",
+      "FacilHint": "Requires 1 success (Happy Cat)",
+      "Normal": "Normal",
+      "NormalHint": "1 success: partial progress · 2 successes: complete",
+      "Dificil": "Hard",
+      "DificilHint": "Requires 2 successes (both dice)",
+      "Extremo": "Extreme",
+      "ExtremoHint": "RCFJ only · No auto-success or Treats · Each fail = 1 injury"
+    },
+    "Lifestyle": {
+      "Salvaje": "Feral Cat",
+      "SalvajeHint": "Lives in streets, attics, or the wild without regular humans.",
+      "Casero": "Housecat",
+      "CaseroHint": "Has adopted at least one human and shares a home.",
+      "Concurso": "Showcat",
+      "ConcursoHint": "Pampered luxury; knows caviar, little about mice."
+    },
+    "BreedType": {
+      "Mestizo": "Moggie",
+      "MestizoHint": "Hardy, agile, and easily blends into any crowd of cats.",
+      "PuraRaza": "Purebred",
+      "PuraRazaHint": "Stands out and earns better human treatment, but is more delicate."
+    },
+    "FurLength": {
+      "Corto": "Short-haired",
+      "CortoHint": "Harder to track and less prone to grabs; great for Scrappers.",
+      "Largo": "Long-haired",
+      "LargoHint": "Cold-resistant and majestic, but leaves telltale fur behind.",
+      "SinPelo": "Hairless",
+      "SinPeloHint": "Slips free easily, but sensitive to cold and stands out."
+    },
+    "Hunting": {
+      "Supervivencia": "Hunts to survive",
+      "Diversion": "Hunts for fun between tins",
+      "Ratonero": "Professional mouser / barn cat",
+      "Juguetes": "Only hunts yarn and lasers",
+      "Flojera": "Too lazy to hunt"
+    },
+    "WoundState": {
+      "Sano": "Healthy",
+      "SanoDesc": "In purrfect feline shape.",
+      "Herido": "Injured",
+      "HeridoDesc": "Loses RCFJ on physical challenges; physical difficulties step up by one.",
+      "Incapacitado": "Incapacitated",
+      "IncapacitadoDesc": "Cannot attempt physical challenges or defend; non-physical challenges step up by one.",
+      "Moribundo": "Dying",
+      "MoribundoDesc": "Unconscious. Can only communicate in the Dream. Dies at session end without extraordinary aid; any further harm kills instantly."
+    },
+    "Recovery": {
+      "LifeTooltip": "Spend 1 Life to instantly recover 1 injury (quick nap & invoke Fftar-Axlan)",
+      "ChucheTooltip": "Spend 1 Treat (at end of session) to heal 1 injury",
+      "LifeTitle": "Instant Recovery (Life Spent)",
+      "LifeBody": "{name} takes a quick catnap, invokes Fftar-Axlan in the Dream, grooms up, and returns refreshed—sacrificing one irreplaceable life.",
+      "ChucheTitle": "Treat Recovery",
+      "ChucheBody": "{name} spends a leftover Treat at session's end to recover from an injury."
+    },
+    "PettingCure": {
+      "Button": "Pets (×3)",
+      "Tooltip": "The No Treats Rule: get exactly 3 pets from a friendly human to regain 1 Treat.",
+      "Title": "The Petting Cure (No Treats Rule)",
+      "Body": "{name} convinces a friendly human to give exactly three scratches behind the ears and regains 1 Treat.",
+      "BodyMimiado": "As a Puss, {name} effortlessly melts a human's heart for exactly three pets and regains 1 Treat!"
+    },
+    "ArchetypeKey": {
+      "Bipedologo": "Twofootologist (Pokedabbler)",
+      "Gatillo": "Scrapper",
+      "Gatobata": "Catcrobat",
+      "Mimiado": "Puss",
+      "ProfetaTigre": "Tigerdreamer",
+      "Personalizado": "Custom"
+    },
+    "Archetype": {
+      "Key": "Base Role",
+      "Nickname": "Nickname / subtitle",
+      "NicknamePlaceholder": "e.g., Pokedabbler",
+      "Always": "Always...",
+      "AlwaysPlaceholder": "e.g., Always acts first.",
+      "EasyTasks": "With ease...",
+      "LuckyTasks": "With luck...",
+      "LinesPlaceholder": "One capability or example per line...",
+      "FlagActsFirst": "Always acts first (Catcrobat)",
+      "FlagScuffleAuto": "Auto-success in Scuffles (Scrapper)",
+      "FlagAutoPets": "Always gets human pets (Puss)",
+      "FlagDreamSense": "Sensitive to the Dream & cosmic vibes (Tigerdreamer)"
+    },
+    "Background": {
+      "SuggestedLifestyle": "Suggested lifestyle",
+      "SuggestedBreed": "Suggested pedigree",
+      "SuggestedArchetype": "Suggested role",
+      "Hook": "Once-per-session hook",
+      "HookPlaceholder": "Useful info or advantage recalled from the past...",
+      "Available": "Available (1/session)",
+      "Used": "Used this session",
+      "OncePerSessionHint": "Once per session, invoke your cat's past to ask the Cat Herder for useful info or an advantage.",
+      "UsedTitle": "Cat History Invoked",
+      "UsedBody": "{name} recalls a lesson from the past and asks the Cat Herder for useful insight or an edge in this scene."
+    },
+    "Experience": {
+      "Origin": "Adventure / origin",
+      "OriginPlaceholder": "Session or incident where it was learned...",
+      "GatetContext": "When it helps claim RCFJ",
+      "GatetPlaceholder": "e.g., Knows automatic doors or Insect God minions..."
+    },
+    "Scent": {
+      "Title": "Scent Marking (Three Smelly Things)",
+      "Hint": "Rub cheeks or paws to mark up to 3 people, animals, places, or objects as familiar (lasts up to 24h).",
+      "Slot1": "1st scent-marked thing...",
+      "Slot2": "2nd scent-marked thing...",
+      "Slot3": "3rd scent-marked thing...",
+      "EmptyGlands": "Scent glands depleted (need time to recharge)",
+      "Clear": "Clear",
+      "ClearTooltip": "Clear scent marks (rain, cleaning, or 24h elapsed)"
+    },
+    "OneThing": {
+      "Title": "The Rule of One Thing",
+      "Hint": "A cat can only carry one item at a time in its mouth or dragged by its teeth.",
+      "CarryingToggle": "Carrying an item in mouth",
+      "Placeholder": "Item held in mouth (key, mouse, talisman...)",
+      "PencilReminder": "Remember to speak with a pencil between your teeth! Drop the pencil and your cat drops the item."
+    },
+    "Creature": {
+      "NamePlaceholder": "Creature or twofoot name...",
+      "SummaryPlaceholder": "e.g., Guard dog, human cultist, frightened mouse...",
+      "Nature": "Nature",
+      "Size": "Relative size",
+      "IsPrey": "Prey (rolls only 1dC in Scuffles)",
+      "IsFierce": "Fierce / sharp-toothed (1 automatic success in Scuffles)",
+      "StunImmune": "Immune to Stun (huge or supernaturally dim)",
+      "InvertedTitle": "Cat Dice Logic for Non-Cats",
+      "InvertedLogicBanner": "Cat Dice always judge for cats: 1–2 (Sad Cat) is a SUCCESS for this foe; 3–6 (Happy Cat) is a FAILURE for it (good for cats)."
+    },
+    "CreatureNature": {
+      "NoGato": "Non-Cat (1–2 foe success · 3–6 good for cats)",
+      "GatoRival": "Rival Cat (3–6 success · 1–2 failure)"
+    },
+    "CreatureSize": {
+      "Presa": "Prey (mouse, bug, chick)",
+      "PresaHint": "Hurt kills it; Grab leaves it utterly at the cat's mercy.",
+      "Gato": "Cat-sized (rival cat, city rat)",
+      "GatoHint": "Stunning another cat wins the fight; Hurt inflicts a serious wound.",
+      "Grande": "Large (dog, human)",
+      "GrandeHint": "Push moves them a single step; cat Hurt barely scratches them.",
+      "Monstruoso": "Monstrous / supernatural",
+      "MonstruosoHint": "Ignores normal Stun; use Sudden Death to slow it down."
+    },
+    "ScuffleEffect": {
+      "Declared": "Scuffle Effect",
+      "Esquivar": "Dodge",
+      "EsquivarShort": "Completely avoids all attacks and may flee the scuffle.",
+      "Aturdir": "Stun",
+      "AturdirShort": "Startles or confuses the loser (prevents acting; wins cat-vs-cat fights).",
+      "Empujar": "Push",
+      "EmpujarShort": "Forces the loser back a few steps in the winner's chosen direction.",
+      "Agarrar": "Grab",
+      "AgarrarShort": "Latches on with claws and teeth; pins prey or clings to a human.",
+      "Herir": "Hurt",
+      "HerirShort": "Goes for blood (kills small prey; deals 1 serious injury to another cat)."
+    },
+    "RollMode": {
+      "Desafio": "Challenge",
+      "Gaterio": "Scuffle",
+      "Muerte": "Death's Door",
+      "Percepcion": "Perception",
+      "SuerteFallo": "Technical Failure (GM)",
+      "SuerteMenor": "Minor Luck (GM)",
+      "SuerteAciaga": "Dire Luck (GM)",
+      "Bipedos": "Simple Twofoots"
+    },
+    "Outcome": {
+      "DesafioExito": "Challenge Succeeded!",
+      "DesafioParcial": "Partial Progress",
+      "DesafioFracaso": "Failure",
+      "MuerteIleso": "Escapes Unscathed!",
+      "MuerteEscapa": "Escapes with One Injury",
+      "MuerteFin": "Out of Luck... The Cat Dies",
+      "GaterioFuerte": "Dominant Round (2+ successes)",
+      "GaterioUno": "1 Success in Scuffle",
+      "GaterioCero": "No Successes This Round",
+      "PercepcionClara": "Notices Everything Clearly",
+      "PercepcionParcial": "Notices What's Happening",
+      "PercepcionNada": "Oblivious (Can't See Own Whiskers)",
+      "SuerteFalloBien": "Everything Works as Planned",
+      "SuerteFalloMal": "Technical Failure! Something Goes Awry",
+      "SuerteMenorBien": "Breaks in the Cats' Favor",
+      "SuerteMenorMal": "The Opposite Happens",
+      "SuerteAciagaBien": "Cats Hold Back the Darkness",
+      "SuerteAciagaMal": "The Darkness Tightens Its Grip",
+      "BipedosEntienden": "The Human Understands the Cat",
+      "BipedosDensos": "Dense Twofoot (Completely Clueless)"
+    },
+    "Special": {
+      "GatillazoTitle": "CAT-ASTROPHE! (Double Ones)",
+      "GatillazoDesc": "Embarrassing blunder! The rolling player describes what goes hilariously wrong first (GM may award a Treat for great ideas).",
+      "BochornosoTitle": "EMBARRASSING SUCCESS! (RCFJ + Double Ones)",
+      "BochornosoDesc": "Your RCFJ auto-success still wins this Easy challenge, but in the most awkward way imaginable! Describe it first.",
+      "MedianocheTitle": "MIDNIGHT! (Double Sixes)",
+      "MedianocheDesc": "Spectacular triumph! The rolling player describes this unforgettable feline feat first.",
+      "SilencioUnosTitle": "RULE OF SILENCE — TEOTWAWKI! (Triple Ones)",
+      "SilencioSeisesTitle": "RULE OF SILENCE — TEOTWAWKI! (Triple Sixes)",
+      "SilencioDesc": "1 in 216: Everyone at the table falls completely silent! No suggestions allowed—only the rolling player narrates their cat's epic fate."
+    },
+    "Dialog": {
+      "ChallengeTitle": "Challenge Roll (2dC)",
+      "ChallengeTitleActor": "Challenge — {name}",
+      "ScuffleTitle": "Scuffle Roll",
+      "ScuffleTitleActor": "Scuffle — {name}",
+      "ReasonLabel": "What is the cat attempting?",
+      "ReasonPlaceholder": "Open the doorknob, leap the wall, spot a cult...",
+      "DifficultyLabel": "Challenge Difficulty",
+      "GatetToggle": "Right Cat For The Job (RCFJ)",
+      "GatetHelp": "On Easy/Normal/Hard turns 1 failed die into an automatic success. On Extreme it is required to attempt (no auto-success).",
+      "ExtremeWarningTitle": "Extreme Challenge (RCFJ Only)",
+      "ExtremeWarningBody": "No automatic success and Treats cannot be spent. Each Sad Cat inflicts 1 injury (or equivalent harm at GM's discretion).",
+      "GloriaToggle": "GLORY! (Glorious Try: roll 3dC by spending 1 Life)",
+      "GloriaSpendLife": "Automatically spend 1 Life from the sheet",
+      "WoundReminder": "Injury reminder",
+      "RollCatDice": "Roll Cat Dice",
+      "BlazeOfGlory": "Blaze of Glory",
+      "ScuffleMotivoLabel": "Opponent or scuffle situation",
+      "ScuffleMotivoPlaceholder": "Guard dog, alley cat, cultist...",
+      "ScuffleGatetCat": "RCFJ / Scrapper (1 automatic success in Scuffles)",
+      "ScuffleFierceCreature": "Fierce or sharp-toothed creature (1 automatic success)",
+      "SuddenDeathToggle": "Sudden Death (delaying a monstrous foe)",
+      "SuddenDeathHelp": "Win or lose, each Sad Cat grants the foe a simultaneous distinct effect against you.",
+      "PreyToggle": "Prey (rolls only 1dC)",
+      "RollScuffle": "Roll Scuffle",
+      "Cancel": "Cancel"
+    },
+    "DeathsDoor": {
+      "Title": "Death's Door",
+      "Desc": "Sacrifice 1 irreplaceable life and roll 3dC (no Treats). 3 successes: unscathed · 2 successes: escapes with 1 injury · 0–1 successes: dies.",
+      "Placeholder": "Fall from the bell tower, jaws of a shoggoth...",
+      "SpendLife": "Spend 1 Life automatically ({vidas} remaining)",
+      "RollButton": "Cheat Death (3dC)"
+    },
+    "Blaze": {
+      "Title": "BLAZE OF GLORY!",
+      "ConfirmTitle": "Confirm Blaze of Glory",
+      "ConfirmBody": "<strong>{name}</strong> will sacrifice <strong>all remaining lives</strong> and die automatically after achieving a spectacular success (Midnight) on this challenge, with no Death's Door possible. Confirm this heroic sacrifice?",
+      "DefaultMotivo": "one last desperate challenge",
+      "Body": "<p><strong>{name}</strong> leaps fearlessly into <em>{motivo}</em>, burning every remaining life in immortal splendor.</p><p>Achieves an <strong>automatic spectacular success (Midnight)</strong>. The player narrates this glorious final triumph.</p>",
+      "Footer": "That is not dead which can eternal nap — Fftar-Axlan welcomes a hero."
+    },
+    "Chat": {
+      "GloriaBadge": "GLORY 3dC",
+      "SuddenDeathBadge": "SUDDEN DEATH",
+      "NonCatBadge": "NON-CAT",
+      "Successes": "Successes",
+      "EnemySuccesses": "Enemy successes",
+      "Reroll": "Treat",
+      "RerollChucheTooltip": "Spend 1 Treat to reroll this failed die",
+      "ApplyWounds": "Apply injuries",
+      "SuddenDeathEffects": "Sudden Death — Effects inflicted by the foe from your failures",
+      "ChooseScuffleEffect": "If you win the round, choose a Scuffle effect:",
+      "ChucheUsed": "Treat spent to reroll a die"
+    },
+    "GM": {
+      "Title": "Cat Herder Assistant",
+      "LuckRollsTitle": "Cat Herder Rolls",
+      "FalloTecnico": "Technical Failure (Secret)",
+      "FalloTecnicoHint": "Secret 2dC Easy: on 2 fails, something reliable goes unexpectedly wrong.",
+      "SuerteMenor": "Minor Luck (1dC)",
+      "SuerteMenorHint": "1dC for small details: 3–6 favors cats, 1–2 goes the opposite way.",
+      "SuerteAciaga": "Dire Luck (Hard)",
+      "SuerteAciagaHint": "2dC Hard: unless 2 successes, dark forces tighten the noose.",
+      "Bipedos": "Simple Twofoots",
+      "BipedosHint": "2dC Hard: humans need 2 successes to understand what a cat wants.",
+      "BipedosMotivo": "Does {name} understand what the cat wants?",
+      "PercepcionHint": "2dC: 1 success notices, 2 successes notices even if distant or distracted.",
+      "RingTheBell": "Bell the Cat",
+      "BellTooltip": "The Next Thing Rule: give each player one last chance to act before advancing.",
+      "BellCardTitle": "Belling the Cat!",
+      "BellCardSubtitle": "The Rule of the Next Thing",
+      "BellCardBody": "<p><strong>\"Okay! Does anyone want to do anything before the Next Thing happens?\"</strong></p><p>Every player gets one opportunity to act before the story moves forward.</p>",
+      "BellCardFooter": "Remember: Catcrobats always act first.",
+      "ColonyTitle": "Cat Colony",
+      "ResetSession": "New Session",
+      "ResetSessionTooltip": "Resets Treats to 1, recharges scent glands, and refreshes Cat Histories (keeps injuries).",
+      "ResetSessionHeal": "Session + Heal",
+      "ResetSessionHealTooltip": "Resets Treats to 1, heals all injuries, and refreshes Cat Histories.",
+      "ActsFirstBadge": "Acts 1st",
+      "GiveChucheTooltip": "Award +1 Treat (fish icon)",
+      "AwardChucheTitle": "Treat Awarded!",
+      "AwardChucheBody": "The Cat Herder rewards <strong>{name}</strong>'s cleverness with a tasty Treat.",
+      "NoCats": "No Cat Characters exist in this world yet.",
+      "ResetDone": "Session reset for {count} cat(s): Treats set to 1 and Cat Histories refreshed.",
+      "ResetHealDone": "New session ready for {count} cat(s): Treats set to 1 and all injuries healed."
+    },
+    "Reference": {
+      "ChallengeTables": "Challenge Tables",
+      "DiceKey": "Standard d6: 1–2 Sad Cat (fail) · 3–6 Happy Cat (success)",
+      "DifficultyCol": "Difficulty",
+      "RequiredCol": "Required",
+      "ResultCol": "Result",
+      "ExtremeSummary": "2 successes = pass. Each fail deals 1 injury (1: Injured, 2: Incapacitated, 3 w/ Glory: Dying).",
+      "ScuffleEffects": "Scuffle Effects",
+      "PawRulesTitle": "Rules of Paw"
+    },
+    "PawRules": {
+      "DosDadosTitle": "The Two-Dice Rule",
+      "DosDadosDesc": "When in doubt, the GM asks for 2dC, improvises the result, and keeps moving.",
+      "SinChuchesTitle": "The No Treats Rule",
+      "SinChuchesDesc": "Out of Treats? Earn 1 back by getting exactly three pets from a friendly human.",
+      "DoblesTitle": "The Doubles Rule",
+      "DoblesDesc": "1-1 = Cat-astrophe. 6-6 = Midnight. The rolling player narrates first.",
+      "SilencioTitle": "The Rule of Silence (TEOTWAWKI)",
+      "SilencioDesc": "On triple 1s or triple 6s (3dC), everyone goes silent; only the rolling player narrates.",
+      "TresApestosasTitle": "Three Smelly Things",
+      "TresApestosasDesc": "A cat may scent-mark up to 3 people, places, or objects to make them familiar.",
+      "ColoniaTitle": "The Colony Rule",
+      "ColoniaDesc": "Don't hog the spotlight—share the prey!",
+      "MiauPurrTitle": "Meow & Purr Rule",
+      "MiauPurrDesc": "When cats can't see or touch each other, players may only make cat noises—no words.",
+      "UmaCoshaTitle": "The Rule of One Thing",
+      "UmaCoshaDesc": "Cats carry only 1 thing at a time; speak with a pencil between your teeth while carrying.",
+      "SiguienteCosaTitle": "The Next Thing Rule",
+      "SiguienteCosaDesc": "Bell the cat: the GM gives each player (Catcrobats first) a chance to act before advancing."
+    },
+    "Settings": {
+      "RuleDoubles": {
+        "Name": "Doubles Rule (Cat-astrophe & Midnight)",
+        "Hint": "Detect double 1s (Cat-astrophe / Embarrassing Success) and double 6s (Midnight) on 2dC."
+      },
+      "RuleSilence": {
+        "Name": "Rule of Silence (TEOTWAWKI)",
+        "Hint": "Show the dramatic silence banner on triple 1s or triple 6s in 3dC rolls (Glory / Death's Door)."
+      },
+      "RulePettingCure": {
+        "Name": "The Petting Cure (No Treats Rule)",
+        "Hint": "Show the quick 'Pets (×3)' button on the sheet when a cat has 0 Treats."
+      },
+      "RuleScentMarking": {
+        "Name": "Scent Marking (Three Smelly Things)",
+        "Hint": "Show the 3 scent-mark slots on the Experiences & Paws tab."
+      },
+      "RuleOneThing": {
+        "Name": "Carrying (Rule of One Thing)",
+        "Hint": "Show the single mouth-carried item slot and pencil reminder."
+      },
+      "ShowDiceNumbers": {
+        "Name": "Show numbers on Cat Dice",
+        "Hint": "Display 1–6 numerals next to Happy/Sad Cat faces in chat (disable for purist number-free mode)."
+      }
+    },
+    "Defaults": {
+      "NewArchetype": "New Role",
+      "NewBackground": "New Cat History",
+      "NewExperience": "New Experience"
+    },
+    "Info": {
+      "ItemAssigned": "{item} assigned to {actor}.",
+      "WoundsApplied": "{name} takes {count} injury(ies)."
+    },
+    "Warnings": {
+      "NoChuches": "You have no Treats left to spend.",
+      "MaxChuches": "A cat cannot hold more than three Treats at once.",
+      "NoLives": "This cat has spent all of its lives.",
+      "NoChucheExtreme": "Remember! Treats cannot be used on Extreme Challenges or Death's Door.",
+      "NotOwner": "You do not have permission to edit this cat.",
+      "GMOnly": "Only the Cat Herder (GM) can open this assistant.",
+      "MoribundDeath": "{name} was Dying and suffered additional harm! The cat dies instantly."
+    }
+  }
+}

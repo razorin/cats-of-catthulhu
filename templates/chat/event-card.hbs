@@ -1,0 +1,17 @@
+<div class="cat-chat-card cat-event-card {{cssClass}}">
+  <header class="cat-chat-header">
+    {{#if icon}}
+    <img src="{{icon}}" alt="" class="cat-chat-avatar" />
+    {{/if}}
+    <div class="cat-chat-title-block">
+      <h4>{{title}}</h4>
+      {{#if subtitle}}
+      <span class="cat-event-subtitle">{{subtitle}}</span>
+      {{/if}}
+    </div>
+  </header>
+  <div class="cat-event-body">{{{body}}}</div>
+  {{#if footer}}
+  <footer class="cat-event-footer">{{footer}}</footer>
+  {{/if}}
+</div>

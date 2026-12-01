@@ -1,0 +1,144 @@
+<div class="cat-chat-card outcome-{{evaluation.outcome}} mode-{{evaluation.mode}} {{#if evaluation.esNoGato}}is-noncat{{/if}}">
+  <header class="cat-chat-header">
+    <img src="{{actorImg}}" alt="{{actorName}}" class="cat-chat-avatar" />
+    <div class="cat-chat-title-block">
+      <h4>{{actorName}}</h4>
+      <div class="cat-chat-badges">
+        <span class="cat-badge badge-mode">{{modeTitle}}</span>
+        {{#if dificultadLabel}}
+        <span class="cat-badge badge-diff {{#if (eq evaluation.dificultad 'extremo')}}is-extreme{{/if}}">{{dificultadLabel}}</span>
+        {{/if}}
+        {{#if evaluation.esGatet}}
+        <span class="cat-badge badge-gold">GATET</span>
+        {{/if}}
+        {{#if evaluation.esGloria}}
+        <span class="cat-badge badge-plum">{{localize "CATTHULHU.Chat.GloriaBadge"}}</span>
+        {{/if}}
+        {{#if evaluation.esMuerteSubita}}
+        <span class="cat-badge badge-plum">{{localize "CATTHULHU.Chat.SuddenDeathBadge"}}</span>
+        {{/if}}
+        {{#if evaluation.esNoGato}}
+        <span class="cat-badge badge-plum">{{localize "CATTHULHU.Chat.NonCatBadge"}}</span>
+        {{/if}}
+      </div>
+    </div>
+  </header>
+
+  {{#if motivo}}
+  <p class="cat-chat-motivo">{{motivo}}</p>
+  {{/if}}
+
+  {{!-- Dados de Gato con caras vectoriales del Nekonomicón --}}
+  <div class="cat-chat-dice-tray">
+    {{#each diceDisplay as |die|}}
+    <div class="cat-die-slot {{#if die.isSuccess}}is-success{{else}}is-fail{{/if}} {{#if die.autoUpgraded}}is-auto{{/if}} {{#if die.rerolled}}is-rerolled{{/if}}">
+      <div class="cat-die-face-wrap">
+        <img src="{{die.img}}" alt="{{die.value}}" class="cat-die-face" />
+        {{#if ../showNumbers}}
+        <span class="cat-die-num">{{die.value}}</span>
+        {{/if}}
+        {{#if die.autoUpgraded}}
+        <span class="cat-die-tag" title="GATET">★</span>
+        {{/if}}
+      </div>
+      {{#if (and die.canReroll ../isCatActor)}}
+      <button
+        type="button"
+        class="cat-reroll-chip"
+        data-action="reroll-chuche"
+        data-die-index="{{die.index}}"
+        data-tooltip="{{localize 'CATTHULHU.Chat.RerollChucheTooltip'}}"
+      >
+        <img src="{{../icons.fish}}" alt="" />
+        <span>{{localize "CATTHULHU.Chat.Reroll"}}</span>
+      </button>
+      {{/if}}
+    </div>
+    {{/each}}
+  </div>
+
+  {{!-- Veredicto principal --}}
+  <div class="cat-chat-verdict outcome-{{evaluation.outcome}}">
+    <span class="cat-verdict-text">{{outcomeLabel}}</span>
+    <span class="cat-verdict-count">
+      {{#if evaluation.esNoGato}}
+        {{localize "CATTHULHU.Chat.EnemySuccesses"}}: {{evaluation.effectiveSuccesses}}
+      {{else}}
+        {{localize "CATTHULHU.Chat.Successes"}}: {{evaluation.effectiveSuccesses}}
+      {{/if}}
+    </span>
+  </div>
+
+  {{!-- Banner especial: Gatillazo, Éxito bochornoso, Medianoche, Regla del Silencio MFDMTYCLC --}}
+  {{#if special}}
+  <div class="cat-chat-special {{special.css}}">
+    <strong>{{localize special.title}}</strong>
+    <p>{{localize special.desc}}</p>
+  </div>
+  {{/if}}
+
+  {{!-- Heridas sugeridas en Desafío Extremo / Gloria / Encuentro con la muerte --}}
+  {{#if woundBadges.length}}
+  <div class="cat-chat-wounds">
+    <div class="cat-chat-wound-icons">
+      {{#each woundBadges}}
+      <img src="{{this}}" alt="Herida" />
+      {{/each}}
+      <span>
+        {{#if (eq evaluation.heridasSugeridas 1)}}{{localize "CATTHULHU.WoundState.Herido"}}{{/if}}
+        {{#if (eq evaluation.heridasSugeridas 2)}}{{localize "CATTHULHU.WoundState.Incapacitado"}}{{/if}}
+        {{#if (gte evaluation.heridasSugeridas 3)}}{{localize "CATTHULHU.WoundState.Moribundo"}}{{/if}}
+      </span>
+    </div>
+    {{#if isCatActor}}
+    <button type="button" class="cat-btn-mini cat-btn-plum" data-action="apply-wounds" data-wounds="{{evaluation.heridasSugeridas}}">
+      <i class="fas fa-band-aid"></i> {{localize "CATTHULHU.Chat.ApplyWounds"}} (+{{evaluation.heridasSugeridas}})
+    </button>
+    {{/if}}
+  </div>
+  {{/if}}
+
+  {{!-- Muerte súbita en Gateríos --}}
+  {{#if (gt evaluation.efectosRivalMuerteSubita 0)}}
+  <div class="cat-chat-notice notice-plum">
+    <i class="fas fa-exclamation-triangle"></i>
+    <span>{{localize "CATTHULHU.Chat.SuddenDeathEffects"}}: <strong>{{evaluation.efectosRivalMuerteSubita}}</strong></span>
+  </div>
+  {{/if}}
+
+  {{!-- Chips de efectos de Gaterío --}}
+  {{#if scuffleEffects.length}}
+  <div class="cat-chat-scuffle-effects">
+    <span class="cat-scuffle-prompt">{{localize "CATTHULHU.Chat.ChooseScuffleEffect"}}</span>
+    <div class="cat-scuffle-chips">
+      {{#each scuffleEffects}}
+      <button
+        type="button"
+        class="cat-scuffle-chip"
+        data-action="declare-scuffle-effect"
+        data-effect="{{id}}"
+        data-tooltip="{{shortText}}"
+      >
+        {{labelText}}
+      </button>
+      {{/each}}
+    </div>
+  </div>
+  {{/if}}
+
+  {{!-- Recordatorio narrativo si el gato está herido --}}
+  {{#if hasWoundNotice}}
+  <div class="cat-chat-notice notice-subtle">
+    <img src="{{icons.wound}}" alt="" />
+    <span><strong>{{hasWoundNotice.label}}:</strong> {{hasWoundNotice.desc}}</span>
+  </div>
+  {{/if}}
+
+  {{!-- Historial de Chuches gastadas en esta tirada --}}
+  {{#if rerollHistory.length}}
+  <div class="cat-chat-reroll-log">
+    <img src="{{icons.fish}}" alt="" />
+    <span>{{localize "CATTHULHU.Chat.ChucheUsed"}} ({{rerollHistory.length}})</span>
+  </div>
+  {{/if}}
+</div>

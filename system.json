@@ -1,0 +1,183 @@
+{
+  "id": "cats-of-catthulhu",
+  "title": "Cats of Catthulhu",
+  "description": "Sistema nativo para Foundry VTT v14 del juego de rol Cats of Catthulhu (El Nekonomicón), creado por Joel Sparks. Incluye fichas de Personaje Gato y Criaturas/No-Gatos, ítems arrastrables de Arquetipos, Historias Gatunas y Experiencias, motor de Dados de Gato (dG), Desafíos, GATET, Gloria, Desafíos Extremos, Gateríos, Reglas de Pata, Asistente del Director de Gatos y compendios completos.",
+  "version": "1.0.0",
+  "compatibility": {
+    "minimum": "13",
+    "verified": "14"
+  },
+  "authors": [
+    {
+      "name": "razorin",
+      "flags": {}
+    }
+  ],
+  "esmodules": [
+    "module/cats-of-catthulhu.mjs"
+  ],
+  "styles": [
+    "styles/cats-of-catthulhu.css"
+  ],
+  "languages": [
+    {
+      "lang": "es",
+      "name": "Español",
+      "path": "lang/es.json"
+    },
+    {
+      "lang": "en",
+      "name": "English",
+      "path": "lang/en.json"
+    }
+  ],
+  "documentTypes": {
+    "Actor": {
+      "gato": {
+        "htmlFields": [
+          "historia",
+          "notas"
+        ]
+      },
+      "criatura": {
+        "htmlFields": [
+          "descripcion",
+          "notas"
+        ]
+      }
+    },
+    "Item": {
+      "arquetipo": {
+        "htmlFields": [
+          "descripcion"
+        ]
+      },
+      "trasfondo": {
+        "htmlFields": [
+          "descripcion"
+        ]
+      },
+      "experiencia": {
+        "htmlFields": [
+          "descripcion"
+        ]
+      }
+    }
+  },
+  "packs": [
+    {
+      "name": "arquetipos",
+      "label": "Arquetipos Felinos",
+      "path": "packs/arquetipos",
+      "type": "Item",
+      "system": "cats-of-catthulhu",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "historias-gatunas",
+      "label": "Historias Gatunas (Trasfondos)",
+      "path": "packs/historias-gatunas",
+      "type": "Item",
+      "system": "cats-of-catthulhu",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "experiencias",
+      "label": "Experiencias de Ejemplo",
+      "path": "packs/experiencias",
+      "type": "Item",
+      "system": "cats-of-catthulhu",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "reglas-nekonomicon",
+      "label": "El Nekonomicón (Reglas y Referencias)",
+      "path": "packs/reglas-nekonomicon",
+      "type": "JournalEntry",
+      "system": "cats-of-catthulhu",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "criaturas",
+      "label": "Criaturas y No-Gatos (Libro I)",
+      "path": "packs/criaturas",
+      "type": "Actor",
+      "system": "cats-of-catthulhu",
+      "ownership": {
+        "PLAYER": "LIMITED",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "macros",
+      "label": "Macros de Mesa y Director de Gatos",
+      "path": "packs/macros",
+      "type": "Macro",
+      "system": "cats-of-catthulhu",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    }
+  ],
+  "packFolders": [
+    {
+      "name": "Cats of Catthulhu — Personajes Gato",
+      "sorting": "m",
+      "color": "#1f5e66",
+      "packs": [
+        "arquetipos",
+        "historias-gatunas",
+        "experiencias"
+      ]
+    },
+    {
+      "name": "Cats of Catthulhu — El Nekonomicón y Mesa",
+      "sorting": "m",
+      "color": "#4e273c",
+      "packs": [
+        "reglas-nekonomicon",
+        "criaturas",
+        "macros"
+      ]
+    }
+  ],
+  "flags": {
+    "hotReload": {
+      "extensions": [
+        "css",
+        "hbs",
+        "json"
+      ],
+      "paths": [
+        "styles",
+        "lang",
+        "templates"
+      ]
+    }
+  },
+  "grid": {
+    "distance": 1,
+    "units": "m"
+  },
+  "primaryTokenAttribute": "heridas",
+  "secondaryTokenAttribute": "chuches",
+  "url": "https://github.com/razorin/cats-of-catthulhu",
+  "manifest": "https://github.com/razorin/cats-of-catthulhu/releases/latest/download/system.json",
+  "download": "https://github.com/razorin/cats-of-catthulhu/releases/download/v1.0.0/cats-of-catthulhu.zip",
+  "readme": "https://github.com/razorin/cats-of-catthulhu/blob/main/README.md",
+  "bugs": "https://github.com/razorin/cats-of-catthulhu/issues",
+  "license": "MIT"
+}
