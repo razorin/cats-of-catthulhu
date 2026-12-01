@@ -177,6 +177,20 @@ export function evaluateCatDice(values, options = {}) {
     effectiveSuccesses = rawSuccesses;
     outcome = effectiveSuccesses >= 2 ? "exito" : "fracaso";
     puedeChuche = false;
+  } else if (mode === "libre") {
+    const hasAuto = Boolean(esGatet || exitoAuto);
+    if (hasAuto) {
+      const failedDie = findUpgradeableFail();
+      if (failedDie) {
+        failedDie.autoUpgraded = true;
+        effectiveSuccesses = rawSuccesses + 1;
+      } else {
+        effectiveSuccesses = rawSuccesses;
+      }
+      autoSuccessApplied = true;
+    }
+    outcome = effectiveSuccesses >= 2 ? "exito" : effectiveSuccesses === 1 ? "parcial" : "fracaso";
+    puedeChuche = !esNoGato;
   }
 
   return {

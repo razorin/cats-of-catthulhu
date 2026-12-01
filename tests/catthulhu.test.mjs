@@ -229,6 +229,17 @@ test("Tiradas del Director de Gatos: Suerte y Simples Bípedos", () => {
   assert.equal(evaluateCatDice([5, 2], { mode: "suerteAciaga" }).outcome, "fracaso");
   assert.equal(evaluateCatDice([5, 6], { mode: "bipedos" }).outcome, "exito");
   assert.equal(evaluateCatDice([5, 2], { mode: "bipedos" }).outcome, "fracaso");
+
+  // Tirada libre XdG (gato y no-gato)
+  const libre3 = evaluateCatDice([1, 4, 6], { mode: "libre" });
+  assert.equal(libre3.effectiveSuccesses, 2);
+  assert.equal(libre3.outcome, "exito");
+  assert.equal(libre3.puedeChuche, true);
+
+  const libreNoGato = evaluateCatDice([1, 4, 6], { mode: "libre", esNoGato: true });
+  assert.equal(libreNoGato.effectiveSuccesses, 1);
+  assert.equal(libreNoGato.outcome, "parcial");
+  assert.equal(libreNoGato.puedeChuche, false);
 });
 
 test("Compendios fuente completos (Libros I-III) y con IDs válidos de 16 caracteres", async () => {
@@ -241,7 +252,7 @@ test("Compendios fuente completos (Libros I-III) y con IDs válidos de 16 caract
     "criaturas.json": 38,
     "gatoaventuras.json": 11,
     "tablas-mundos.json": 2,
-    "macros.json": 8,
+    "macros.json": 9,
   };
 
   for (const [file, count] of Object.entries(expected)) {

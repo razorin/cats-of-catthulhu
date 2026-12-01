@@ -284,7 +284,8 @@
       "SuerteFallo": "Technical Failure (GM)",
       "SuerteMenor": "Minor Luck (GM)",
       "SuerteAciaga": "Dire Luck (GM)",
-      "Bipedos": "Simple Twofoots"
+      "Bipedos": "Simple Twofoots",
+      "Libre": "Free Roll"
     },
     "Outcome": {
       "DesafioExito": "Challenge Succeeded!",
@@ -306,7 +307,23 @@
       "SuerteAciagaBien": "Cats Hold Back the Darkness",
       "SuerteAciagaMal": "The Darkness Tightens Its Grip",
       "BipedosEntienden": "The Human Understands the Cat",
-      "BipedosDensos": "Dense Twofoot (Completely Clueless)"
+      "BipedosDensos": "Dense Twofoot (Completely Clueless)",
+      "LibreMulti": "Successes Rolled",
+      "LibreUno": "1 Success Rolled",
+      "LibreCero": "No Successes"
+    },
+    "FreeRoll": {
+      "Title": "Free Cat Dice Roll (XdC)",
+      "TitleActor": "Free Roll (XdC) — {name}",
+      "Button": "Free Roll (XdC)",
+      "ButtonTooltip": "Roll 1 to 6 Cat Dice with optional difficulty (follows Foundry's chat roll mode).",
+      "ActorLinkedHint": "Automatically linked to the selected token/character (allows spending Treats when applicable).",
+      "DiceCountLabel": "Number of Cat Dice",
+      "ModeFree": "Count Successes Only",
+      "ModeFreeHint": "No fixed target; counts total successes.",
+      "AutoSuccessToggle": "Automatic Success (TRCFM / Fierce)",
+      "NonCatToggle": "Non-Cat Logic (1–2 foe success · 3–6 fail)",
+      "ChatModeNote": "Visibility (Public, Private GM, Blind, or Self) uses Foundry's chat roll-mode selector."
     },
     "Special": {
       "GatillazoTitle": "CAT-ASTROPHE! (Double Ones)",

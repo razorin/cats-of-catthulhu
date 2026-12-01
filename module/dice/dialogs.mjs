@@ -271,4 +271,94 @@ export class CatthulhuDialogs {
       ],
     });
   }
+
+  /**
+   * Diálogo de Tirada Libre (XdG + Dificultad opcional + Éxito auto + Lógica No-Gato).
+   * Respeta el modo de tirada activo en el chat de Foundry (Público / Privado DG / A ciegas / Propio).
+   */
+  static async openFreeRollDialog(actor = null, { defaultCount = 2 } = {}) {
+    const resolvedActor =
+      actor ?? canvas?.tokens?.controlled?.[0]?.actor ?? game.user?.character ?? null;
+
+    if (resolvedActor && !this._checkAlive(resolvedActor)) return null;
+
+    const defaultNoGato =
+      resolvedActor?.type === "criatura" && Boolean(resolvedActor.system.usaLogicaInvertida);
+
+    const diceChoices = [1, 2, 3, 4, 5, 6].map((n) => ({
+      count: n,
+      checked: n === defaultCount,
+    }));
+
+    const modeChoices = [
+      {
+        id: "libre",
+        labelText: game.i18n.localize("CATTHULHU.FreeRoll.ModeFree"),
+        hintText: game.i18n.localize("CATTHULHU.FreeRoll.ModeFreeHint"),
+        checked: true,
+        extreme: false,
+      },
+      ...Object.values(CATTHULHU.DIFICULTADES).map((d) => ({
+        id: d.id,
+        labelText: game.i18n.localize(d.label),
+        hintText: game.i18n.localize(d.hint),
+        checked: false,
+        extreme: Boolean(d.extreme),
+      })),
+    ];
+
+    const content = await renderTemplate(
+      "systems/cats-of-catthulhu/templates/dialogs/free-roll.hbs",
+      {
+        actor: resolvedActor,
+        diceChoices,
+        modeChoices,
+        defaultNoGato,
+        icons: CATTHULHU.ICONS,
+      }
+    );
+
+    return DialogV2.wait({
+      window: {
+        title: resolvedActor
+          ? game.i18n.format("CATTHULHU.FreeRoll.TitleActor", { name: resolvedActor.name })
+          : game.i18n.localize("CATTHULHU.FreeRoll.Title"),
+        icon: "fas fa-dice",
+      },
+      classes: ["catthulhu", "catthulhu-dialog"],
+      content,
+      buttons: [
+        {
+          action: "roll",
+          label: game.i18n.localize("CATTHULHU.Dialog.RollCatDice"),
+          icon: "fas fa-dice",
+          default: true,
+          callback: async (_event, _button, dialog) => {
+            const form = dialog.element.querySelector("form");
+            const fd = new FormData(form);
+            const diceCount = Number(fd.get("diceCount") || 2);
+            const diffChoice = String(fd.get("dificultad") || "libre");
+            const exitoAuto = fd.get("exitoAuto") === "on";
+            const esNoGato = fd.get("esNoGato") === "on";
+
+            const isLibre = diffChoice === "libre";
+            return CatthulhuRoller.roll({
+              actor: resolvedActor,
+              mode: isLibre ? "libre" : "desafio",
+              dificultad: isLibre ? "normal" : diffChoice,
+              diceCount,
+              esGatet: exitoAuto,
+              exitoAuto,
+              esNoGato,
+            });
+          },
+        },
+        {
+          action: "cancel",
+          label: game.i18n.localize("CATTHULHU.Dialog.Cancel"),
+          icon: "fas fa-times",
+        },
+      ],
+    });
+  }
 }

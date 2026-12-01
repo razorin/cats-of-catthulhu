@@ -30,6 +30,7 @@ Hooks.once("init", async () => {
     CatthulhuChat,
     CatthulhuGMAssistant,
     openGMAssistant: () => CatthulhuGMAssistant.open(),
+    openFreeRoll: (actor = null) => CatthulhuDialogs.openFreeRollDialog(actor),
   };
 
   // Ajustes de reglas opcionales
@@ -118,6 +119,7 @@ Hooks.once("init", async () => {
     "systems/cats-of-catthulhu/templates/item/item-sheet.hbs",
     "systems/cats-of-catthulhu/templates/dialogs/challenge-roll.hbs",
     "systems/cats-of-catthulhu/templates/dialogs/scuffle-roll.hbs",
+    "systems/cats-of-catthulhu/templates/dialogs/free-roll.hbs",
     "systems/cats-of-catthulhu/templates/dialogs/gm-assistant.hbs",
     "systems/cats-of-catthulhu/templates/chat/roll-card.hbs",
     "systems/cats-of-catthulhu/templates/chat/event-card.hbs",

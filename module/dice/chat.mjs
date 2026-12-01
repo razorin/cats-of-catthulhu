@@ -60,6 +60,11 @@ export class CatthulhuChat {
         exito: "CATTHULHU.Outcome.BipedosEntienden",
         fracaso: "CATTHULHU.Outcome.BipedosDensos",
       },
+      libre: {
+        exito: "CATTHULHU.Outcome.LibreMulti",
+        parcial: "CATTHULHU.Outcome.LibreUno",
+        fracaso: "CATTHULHU.Outcome.LibreCero",
+      },
     };
 
     const modeTitleMap = {
@@ -71,6 +76,7 @@ export class CatthulhuChat {
       suerteMenor: "CATTHULHU.RollMode.SuerteMenor",
       suerteAciaga: "CATTHULHU.RollMode.SuerteAciaga",
       bipedos: "CATTHULHU.RollMode.Bipedos",
+      libre: "CATTHULHU.RollMode.Libre",
     };
 
     const specialMap = {
@@ -190,6 +196,9 @@ export class CatthulhuChat {
     if (secret) {
       msgData.whisper = ChatMessage.getWhisperRecipients("GM").map((u) => u.id);
       msgData.blind = false;
+    } else if (typeof ChatMessage.applyRollMode === "function") {
+      const rollMode = game.settings?.get("core", "rollMode");
+      if (rollMode) ChatMessage.applyRollMode(msgData, rollMode);
     }
 
     return ChatMessage.create(msgData);

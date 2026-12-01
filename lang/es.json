@@ -284,7 +284,8 @@
       "SuerteFallo": "Fallo técnico (DG)",
       "SuerteMenor": "Suerte menor (DG)",
       "SuerteAciaga": "Suerte aciaga (DG)",
-      "Bipedos": "Simples Bípedos"
+      "Bipedos": "Simples Bípedos",
+      "Libre": "Tirada libre"
     },
     "Outcome": {
       "DesafioExito": "¡Desafío superado!",
@@ -306,7 +307,23 @@
       "SuerteAciagaBien": "Resisten la presión oscura",
       "SuerteAciagaMal": "La oscuridad aprieta un poco más la soga",
       "BipedosEntienden": "El bípedo comprende al gato",
-      "BipedosDensos": "Bípedo demasiado denso (no lo entiende)"
+      "BipedosDensos": "Bípedo demasiado denso (no lo entiende)",
+      "LibreMulti": "Éxitos obtenidos",
+      "LibreUno": "1 éxito obtenido",
+      "LibreCero": "Sin éxitos"
+    },
+    "FreeRoll": {
+      "Title": "Tirada Libre de Dados de Gato (XdG)",
+      "TitleActor": "Tirada Libre (XdG) — {name}",
+      "Button": "Tirada libre (XdG)",
+      "ButtonTooltip": "Lanza de 1 a 6 Dados de Gato con dificultad opcional (respeta el modo de tirada del chat).",
+      "ActorLinkedHint": "Vinculado automáticamente al personaje/token seleccionado (permite usar Chuches si aplica).",
+      "DiceCountLabel": "Número de Dados de Gato",
+      "ModeFree": "Solo contar éxitos",
+      "ModeFreeHint": "Sin umbral fijo; cuenta éxitos totales.",
+      "AutoSuccessToggle": "Éxito automático (GATET / Belicoso)",
+      "NonCatToggle": "Lógica No-Gato (1–2 éxito enemigo · 3–6 fallo)",
+      "ChatModeNote": "La visibilidad (Pública, Privada DG, A ciegas o Propia) se toma del selector del chat de Foundry."
     },
     "Special": {
       "GatillazoTitle": "¡GATILLAZO! (Dobles unos)",

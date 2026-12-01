@@ -2,7 +2,7 @@
   "id": "cats-of-catthulhu",
   "title": "Cats of Catthulhu",
   "description": "Sistema nativo para Foundry VTT v14 de la trilogía Cats of Catthulhu (El Nekonomicón, Unaussprechlichen Katzen y Mundos de Catthulhu), creada por Joel Sparks. Incluye fichas para Personajes Gato, Personajes Perro, Gatos de Furia y Criaturas/No-Gatos; ítems arrastrables de Arquetipos, Historias Gatunas, Experiencias y Glamour; motor de Dados de Gato (dG) con integración 3D en Dice So Nice!, Asistente del Director de Gatos, RollTables y compendios completos de los 3 libros.",
-  "version": "1.1.0",
+  "version": "1.1.1",
   "compatibility": {
     "minimum": "13",
     "verified": "14"
@@ -236,7 +236,7 @@
   "secondaryTokenAttribute": "chuches",
   "url": "https://github.com/razorin/cats-of-catthulhu",
   "manifest": "https://github.com/razorin/cats-of-catthulhu/releases/latest/download/system.json",
-  "download": "https://github.com/razorin/cats-of-catthulhu/releases/download/v1.1.0/cats-of-catthulhu.zip",
+  "download": "https://github.com/razorin/cats-of-catthulhu/releases/download/v1.1.1/cats-of-catthulhu.zip",
   "readme": "https://github.com/razorin/cats-of-catthulhu/blob/main/README.md",
   "bugs": "https://github.com/razorin/cats-of-catthulhu/issues",
   "license": "MIT"

@@ -1,0 +1,52 @@
+<form class="catthulhu-dialog-form">
+  {{#if actor}}
+  <div class="cat-dialog-banner">
+    <img src="{{actor.img}}" alt="{{actor.name}}" class="cat-dialog-icon" />
+    <div>
+      <strong>{{actor.name}}</strong>
+      <p>{{localize "CATTHULHU.FreeRoll.ActorLinkedHint"}}</p>
+    </div>
+  </div>
+  {{/if}}
+
+  <div class="cat-form-group">
+    <label>{{localize "CATTHULHU.FreeRoll.DiceCountLabel"}}</label>
+    <div class="cat-dice-count-grid">
+      {{#each diceChoices}}
+      <label class="cat-diff-option">
+        <input type="radio" name="diceCount" value="{{count}}" {{#if checked}}checked{{/if}} />
+        <div class="cat-diff-card cat-dice-count-pill">
+          <strong>{{count}}dG</strong>
+        </div>
+      </label>
+      {{/each}}
+    </div>
+  </div>
+
+  <div class="cat-form-group">
+    <label>{{localize "CATTHULHU.Dialog.DifficultyLabel"}}</label>
+    <div class="cat-diff-grid">
+      {{#each modeChoices}}
+      <label class="cat-diff-option {{#if extreme}}is-extreme{{/if}}">
+        <input type="radio" name="dificultad" value="{{id}}" {{#if checked}}checked{{/if}} />
+        <div class="cat-diff-card">
+          <strong>{{labelText}}</strong>
+          <span>{{hintText}}</span>
+        </div>
+      </label>
+      {{/each}}
+    </div>
+  </div>
+
+  <div class="cat-dialog-gatet-box">
+    <label class="cat-check-row strong">
+      <input type="checkbox" name="exitoAuto" />
+      <span>{{localize "CATTHULHU.FreeRoll.AutoSuccessToggle"}}</span>
+    </label>
+    <label class="cat-check-row">
+      <input type="checkbox" name="esNoGato" {{#if defaultNoGato}}checked{{/if}} />
+      <span>{{localize "CATTHULHU.FreeRoll.NonCatToggle"}}</span>
+    </label>
+    <p class="cat-dialog-help">{{localize "CATTHULHU.FreeRoll.ChatModeNote"}}</p>
+  </div>
+</form>

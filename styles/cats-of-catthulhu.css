@@ -2306,3 +2306,15 @@
   padding: 5px 6px;
   font-size: 13px;
 }
+
+.cat-dice-count-grid {
+  display: grid;
+  grid-template-columns: repeat(6, 1fr);
+  gap: 6px;
+}
+
+.cat-dice-count-pill {
+  text-align: center;
+  padding: 6px 4px !important;
+  justify-content: center;
+}

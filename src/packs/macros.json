@@ -62,5 +62,13 @@
     "img": "systems/cats-of-catthulhu/assets/icons/furia.svg",
     "scope": "global",
     "command": "const pack = game.packs.get('cats-of-catthulhu.tablas-mundos');\nconst tbl = (await pack?.getDocuments())?.find(t => t.id === 'catTblFuriaMec02');\nif (tbl) await tbl.draw();"
+  },
+  {
+    "_id": "catMacr000000009",
+    "name": "Tirada Libre de Dados de Gato (XdG)",
+    "type": "script",
+    "img": "systems/cats-of-catthulhu/assets/dice/cat-six.svg",
+    "scope": "global",
+    "command": "game.catthulhu.openFreeRoll();"
   }
 ]

@@ -1,5 +1,6 @@
 import { CATTHULHU } from "../config.mjs";
 import { CatthulhuRoller } from "../dice/roller.mjs";
+import { CatthulhuDialogs } from "../dice/dialogs.mjs";
 import { CatthulhuChat } from "../dice/chat.mjs";
 
 const { ApplicationV2, HandlebarsApplicationMixin } = foundry.applications.api;
@@ -31,6 +32,7 @@ export class CatthulhuGMAssistant extends HandlebarsApplicationMixin(Application
       rollSuerteAciaga: this._onRollSuerteAciaga,
       rollBipedos: this._onRollBipedos,
       rollPercepcion: this._onRollPercepcion,
+      rollFree: this._onRollFree,
       ringTheBell: this._onRingTheBell,
       rollFortress: this._onRollFortress,
       giveChuche: this._onGiveChuche,
@@ -134,6 +136,10 @@ export class CatthulhuGMAssistant extends HandlebarsApplicationMixin(Application
       mode: "percepcion",
       motivo: game.i18n.localize("CATTHULHU.GM.PercepcionHint"),
     });
+  }
+
+  static async _onRollFree() {
+    await CatthulhuDialogs.openFreeRollDialog();
   }
 
   static async _onRingTheBell() {

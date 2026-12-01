@@ -14,11 +14,13 @@ export class CatthulhuRoller {
     actor = null,
     mode = "desafio",
     dificultad = "normal",
+    diceCount: diceCountOverride = null,
     esGatet = false,
     esGloria = false,
     esMuerteSubita = false,
     esPresa = false,
     esMaldito = false,
+    esNoGato: esNoGatoOverride = null,
     exitoAuto = false,
     motivo = "",
     secret = false,
@@ -29,12 +31,17 @@ export class CatthulhuRoller {
       return null;
     }
 
-    const esNoGato = actor?.type === "criatura" && actor.system.usaLogicaInvertida;
+    const esNoGato =
+      typeof esNoGatoOverride === "boolean"
+        ? esNoGatoOverride
+        : actor?.type === "criatura" && actor.system.usaLogicaInvertida;
     const ruleDoubles = getSetting("ruleDoubles", true);
     const ruleSilence = getSetting("ruleSilence", true);
 
     let diceCount = 2;
-    if (mode === "suerteMenor") diceCount = 1;
+    if (diceCountOverride !== null && Number.isFinite(Number(diceCountOverride))) {
+      diceCount = Math.max(1, Math.min(6, Math.trunc(Number(diceCountOverride))));
+    } else if (mode === "suerteMenor") diceCount = 1;
     else if (mode === "muerte") diceCount = 3;
     else if (mode === "desafio" && dificultad === "extremo" && esGloria) diceCount = 3;
     else if (mode === "gaterio" && esPresa) diceCount = 1;
