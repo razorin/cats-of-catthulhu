@@ -1,0 +1,106 @@
+<section class="tab cat-tab-panel {{tab.cssClass}}" data-group="primary" data-tab="glamour">
+  {{!-- GLAMOUR: INVOCACIONES, RITUALES Y TOMOS --}}
+  <div class="cat-panel-card">
+    <div class="cat-panel-head">
+      <h3><img src="{{icons.glamour}}" alt="" class="cat-inline-icon" /> {{localize "CATTHULHU.Furia.GlamourList"}}</h3>
+      <div class="cat-panel-tools">
+        <button type="button" class="cat-btn-mini" data-action="pickGlamour" data-tooltip="{{localize 'CATTHULHU.Glamour.PickTitle'}}">
+          <i class="fas fa-book-open"></i> {{localize "CATTHULHU.Sheet.FromCompendium"}}
+        </button>
+        <button type="button" class="cat-btn-mini" data-action="createItem" data-type="glamour">
+          <i class="fas fa-plus"></i> {{localize "CATTHULHU.Glamour.AddCustom"}}
+        </button>
+      </div>
+    </div>
+
+    {{#if glamours.length}}
+    <ul class="cat-exp-list">
+      {{#each glamours as |g|}}
+      <li class="cat-exp-row {{#if g.system.consumido}}is-consumed{{/if}}">
+        <img src="{{g.img}}" alt="" class="cat-exp-icon" />
+        <div class="cat-exp-info">
+          <strong class="cat-exp-name" data-action="openItem" data-item-id="{{g.id}}">
+            {{g.name}} <span class="cat-glamour-badge">{{g.tipoLabel}}</span>
+          </strong>
+          <span class="cat-exp-context">
+            {{g.diffLabel}}{{#if g.system.coste}} · {{g.system.coste}}{{/if}}{{#if g.system.resumen}} — {{g.system.resumen}}{{/if}}
+          </span>
+        </div>
+        <div class="cat-panel-tools">
+          <button type="button" class="cat-btn-mini" data-action="castGlamour" data-item-id="{{g.id}}" data-tooltip="{{localize 'CATTHULHU.Glamour.CastTooltip'}}">
+            <i class="fas fa-wand-sparkles"></i> {{localize "CATTHULHU.Glamour.Cast"}}
+          </button>
+          {{#if (eq g.system.tipo "tomo")}}
+          <button type="button" class="cat-pill-toggle {{#if g.system.consumido}}is-used{{/if}}" data-action="toggleGlamourConsumido" data-item-id="{{g.id}}">
+            {{#if g.system.consumido}}{{localize "CATTHULHU.Glamour.Consumed"}}{{else}}{{localize "CATTHULHU.Background.Available"}}{{/if}}
+          </button>
+          {{/if}}
+          <button type="button" class="cat-icon-btn" data-action="openItem" data-item-id="{{g.id}}">
+            <i class="fas fa-edit"></i>
+          </button>
+          <button type="button" class="cat-icon-btn danger" data-action="deleteItem" data-item-id="{{g.id}}">
+            <i class="fas fa-trash"></i>
+          </button>
+        </div>
+      </li>
+      {{/each}}
+    </ul>
+    {{else}}
+    <div class="cat-drop-empty compact">
+      <p>{{localize "CATTHULHU.Glamour.EmptyHint"}}</p>
+    </div>
+    {{/if}}
+  </div>
+
+  {{!-- EXPERIENCIAS --}}
+  <div class="cat-panel-card">
+    <div class="cat-panel-head">
+      <h3><i class="fas fa-sparkles"></i> {{localize "CATTHULHU.Sheet.Experiences"}}</h3>
+      <button type="button" class="cat-btn-mini" data-action="createItem" data-type="experiencia">
+        <i class="fas fa-plus"></i> {{localize "CATTHULHU.Sheet.AddExperience"}}
+      </button>
+    </div>
+    {{#if experiencias.length}}
+    <ul class="cat-exp-list">
+      {{#each experiencias as |exp|}}
+      <li class="cat-exp-row">
+        <img src="{{exp.img}}" alt="" class="cat-exp-icon" />
+        <div class="cat-exp-info">
+          <strong class="cat-exp-name" data-action="openItem" data-item-id="{{exp.id}}">{{exp.name}}</strong>
+          {{#if exp.system.contextoGatet}}<span class="cat-exp-context">{{exp.system.contextoGatet}}</span>{{/if}}
+        </div>
+        <div class="cat-panel-tools">
+          <button type="button" class="cat-icon-btn" data-action="postItemToChat" data-item-id="{{exp.id}}"><i class="fas fa-comment-alt"></i></button>
+          <button type="button" class="cat-icon-btn" data-action="openItem" data-item-id="{{exp.id}}"><i class="fas fa-edit"></i></button>
+          <button type="button" class="cat-icon-btn danger" data-action="deleteItem" data-item-id="{{exp.id}}"><i class="fas fa-trash"></i></button>
+        </div>
+      </li>
+      {{/each}}
+    </ul>
+    {{else}}
+    <div class="cat-drop-empty compact">
+      <p>{{localize "CATTHULHU.Sheet.NoExperiences"}}</p>
+    </div>
+    {{/if}}
+  </div>
+
+  {{!-- HISTORIA Y NOTAS --}}
+  <div class="cat-two-col">
+    <div class="cat-panel-card">
+      <div class="cat-panel-head">
+        <h3><i class="fas fa-feather-alt"></i> {{localize "CATTHULHU.Sheet.History"}}</h3>
+      </div>
+      <prose-mirror name="system.historia" value="{{system.historia}}" toggled compact>
+        {{{historiaHTML}}}
+      </prose-mirror>
+    </div>
+    <div class="cat-panel-card">
+      <div class="cat-panel-head">
+        <h3><i class="fas fa-sticky-note"></i> {{localize "CATTHULHU.Sheet.Notes"}}</h3>
+      </div>
+      <prose-mirror name="system.notas" value="{{system.notas}}" toggled compact>
+        {{{notasHTML}}}
+      </prose-mirror>
+    </div>
+  </div>
+</section>

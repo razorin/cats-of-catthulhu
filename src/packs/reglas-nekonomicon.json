@@ -8,7 +8,10 @@
         "_id": "catPage000000001",
         "name": "1. Ser un Gato: Creación, Razas y Pelaje",
         "type": "text",
-        "title": { "show": true, "level": 1 },
+        "title": {
+          "show": true,
+          "level": 1
+        },
         "text": {
           "format": 1,
           "content": "<p><em>«No está permitido escribir ningún número en la hoja. ¡Los gatos no usan las matemáticas! Eso es de bípedos.»</em></p><p>Los gatos no saben hablar lenguas humanas, leer, escribir, conducir coches ni usar Internet. No tienen pulgares oponibles ni actitud de primate para manejar herramientas. Para combatir los esfuerzos de malignas cábalas y Cultos Animales, los jugadores han de improvisar usando astucia, garras afiladas y pies ligeros.</p><h2>Los tres pilares del Personaje Gato</h2><ul><li><strong>Arquetipo:</strong> Responde a «¿qué se le da bien a este gato?». Hay cinco: <em>Bipedólogo (Toqueteador), Gatillo, Gatóbata, Mimiado y Profeta Tigre</em>.</li><li><strong>Trasfondo:</strong> Su linaje (<em>Mestizo</em> o <em>Pura raza</em>), su estilo de vida (<em>Gato salvaje, Gato casero o Gato de concurso</em>), su hábito de caza y su <em>Historia Gatuna</em> (usable 1 vez por sesión para pedir información o una ventaja al DG).</li><li><strong>Descripción física:</strong> Color del pelaje, longitud del pelo, ojos, voz, cicatrices y marcas. El DG puede enlazar sucesos o ventajas con estos detalles.</li></ul><h2>Rasgos con relevancia en partida</h2><ul><li><strong>Pura raza:</strong> Destaca y recibe mejor trato humano, pero tiene una constitución más delicada ante frío, heridas y molestias.</li><li><strong>Mestizo:</strong> Se pierde fácilmente entre otros gatos (los no-gatos no lo distinguen) y resiste mejor los problemas de salud.</li><li><strong>Pelaje negro:</strong> Se esconde mejor en la oscuridad, aunque algunos humanos supersticiosos lo temen.</li><li><strong>Pelaje blanco:</strong> Suelta pelo difícil de ver en muebles claros (típico de Mimiados).</li><li><strong>Pelo corto:</strong> Difícil de rastrear y menos vulnerable a agarrones (ideal para Gatillos).</li><li><strong>Pelo largo:</strong> Bien adaptado al frío y majestuoso, pero deja pelusas delatoras.</li><li><strong>Sin pelo:</strong> Se escurre fácilmente de manos y zarpas, pero es sensible al frío y la humedad.</li><li><strong>Ojos dispares (heterocromía):</strong> A menudo señal de un Profeta Tigre tocado por extrañas visiones.</li></ul>"
@@ -18,7 +21,10 @@
         "_id": "catPage000000002",
         "name": "2. Dados de Gato, Desafíos, GATET y Chuches",
         "type": "text",
-        "title": { "show": true, "level": 1 },
+        "title": {
+          "show": true,
+          "level": 1
+        },
         "text": {
           "format": 1,
           "content": "<h2>Cómo usar los Dados de Gato (dG)</h2><p>Un dado de Gato (<code>1dg</code>) es un dado de seis caras:</p><ul><li><strong>1 y 2 — Gatito Triste (o muerto):</strong> Fallo o resultado malo para los gatos.</li><li><strong>3, 4, 5 y 6 — Gatito Feliz:</strong> Éxito o resultado bueno para los gatos.</li></ul><p>Los dados <strong>nunca se suman</strong>; se interpretan por separado. Además, los dados <strong>siempre se interpretan desde el punto de vista de los gatos</strong>: cuando tira un enemigo, un humano o el DG, un 1–2 sigue siendo malo para los gatos (éxito enemigo) y un 3–6 es bueno para los gatos (fallo enemigo).</p><h2>Dificultades de Desafío (2dG)</h2><ul><li><strong>Fácil:</strong> Requiere al menos <strong>1 éxito</strong>.</li><li><strong>Normal:</strong> <strong>1 éxito</strong> supone progreso parcial o información; <strong>2 éxitos</strong> superan el desafío a la primera.</li><li><strong>Difícil:</strong> Requiere <strong>2 éxitos</strong> (ambos dados felices).</li></ul><h2>El Gato Adecuado Tiene el Trabajo (GATET)</h2><p>Si el jugador convence al DG de que su gato es el más adecuado por su Arquetipo, Historia Gatuna, descripción o Experiencias, tira 2dG normalmente, pero <strong>uno de los dados cuenta como éxito automático</strong>. Así, un desafío Fácil es automático, uno Normal garantiza al menos progreso parcial y uno Difícil solo requiere un dado feliz. <em>(En Desafíos Extremos no hay éxito automático, pero solo el GATET puede intentarlos.)</em></p><h2>Chuches y la Cura por Caricias</h2><p>Cada gato empieza la sesión con <strong>1 Chuche</strong> (máximo 3 a la vez; las sobrantes se consumen entre sesiones). Puedes gastar 1 Chuche tras un desafío para <strong>repetir uno de los dados</strong> (excepto en Desafíos Extremos o Encuentros con la muerte).</p><p><strong>La regla de sin Chuches (La cura por caricias):</strong> Cuando un gato se queda sin Chuches, puede recuperar 1 logrando que un humano amable lo acaricie <strong>exactamente tres veces</strong>. Un Mimiado siempre consigue caricias.</p>"
@@ -28,7 +34,10 @@
         "_id": "catPage000000003",
         "name": "3. Desafíos Extremos, Gloria, Vidas y Dobles",
         "type": "text",
-        "title": { "show": true, "level": 1 },
+        "title": {
+          "show": true,
+          "level": 1
+        },
         "text": {
           "format": 1,
           "content": "<h2>Siete Vidas</h2><p>Todo gato empieza en su <strong>1.ª vida</strong> y la <strong>7.ª es la última</strong>. Solo hay dos formas de gastar una vida irremplazable:</p><ol><li>Recuperarse instantáneamente de 1 herida (siesta rápida invocando a Fftar-Axlan).</li><li>Añadir <strong>Gloria</strong> a un Desafío Extremo o intentar un <strong>Encuentro con la muerte</strong>.</li></ol><h2>Desafíos Extremos (Solo GATET)</h2><p>No cuentan con éxito automático ni permiten usar Chuches. Se necesitan <strong>2 éxitos</strong> y <strong>cada fallo causa 1 herida</strong> (o daño equivalente sobre un rehén, objeto o barrera a criterio del DG):</p><ul><li>2 éxitos (2dG): Éxito, sin heridas.</li><li>1 éxito, 1 fallo (2dG): Fracaso, 1 herida (Herido).</li><li>0 éxitos, 2 fallos (2dG): Fracaso, 2 heridas (Incapacitado).</li></ul><h2>Gloria (Intento Glorioso — 3dG)</h2><p>El GATET puede gastar 1 Vida para tirar <strong>3dG</strong> en un Desafío Extremo (sin Chuches):</p><ul><li>3 éxitos: Éxito, ¡sin un rasguño!</li><li>2 éxitos, 1 fallo: Éxito, 1 herida (Herido).</li><li>1 éxito, 2 fallos: Fracaso, 2 heridas (Incapacitado).</li><li>0 éxitos, 3 fallos: Fracaso, 3 heridas (Moribundo).</li></ul><h2>Encuentro con la Muerte y Destello de Gloria</h2><ul><li><strong>Encuentro con la muerte:</strong> Gasta 1 Vida y tira 3dG (sin Chuches). Con 3 éxitos escapa ileso; con 2 escapa con 1 herida; con 0–1 el gato muere.</li><li><strong>Destello de gloria:</strong> Cualquier gato (incluso no-GATET) puede sacrificar todas sus vidas restantes para conseguir un <strong>éxito espectacular automático (Medianoche)</strong> en un único desafío, muriendo heroicamente sin posibilidad de salvación.</li></ul><h2>Regla de los Dobles y Regla del Silencio</h2><ul><li><strong>Gatillazo (1, 1):</strong> Fracaso estrepitoso y embarazoso; el jugador describe primero lo ocurrido. Si el GATET saca 1-1 en un desafío Fácil, logra un <strong>Éxito bochornoso</strong>.</li><li><strong>Medianoche (6, 6):</strong> Éxito espectacular y triunfal; el jugador describe primero la hazaña.</li><li><strong>Regla del Silencio — MFDMTYCLC (1-1-1 o 6-6-6 en 3dG):</strong> Probabilidad 1 entre 216. Toda la mesa guarda silencio absoluto mientras solo el jugador que tiró describe el increíble desenlace.</li></ul>"
@@ -38,7 +47,10 @@
         "_id": "catPage000000004",
         "name": "4. Heridas, Recuperación y Gateríos",
         "type": "text",
-        "title": { "show": true, "level": 1 },
+        "title": {
+          "show": true,
+          "level": 1
+        },
         "text": {
           "format": 1,
           "content": "<h2>Heridas (Gatito vendado)</h2><ul><li><strong>1 Herida (Herido):</strong> Ya no cuenta como GATET en desafíos físicos y todos los desafíos físicos suben un paso de dificultad (Fácil → Normal → Difícil → Extremo).</li><li><strong>2 Heridas (Incapacitado):</strong> No puede intentar desafíos físicos, defenderse ni comunicarse a más de unos metros. Los desafíos no físicos suben un paso de dificultad.</li><li><strong>3 Heridas (Moribundo):</strong> Inconsciente; solo se comunica en el Sueño. Morirá al final de la sesión salvo ayuda extraordinaria (ej. hospital veterinario). Cualquier daño físico adicional lo mata al instante.</li></ul><p><strong>Recuperación:</strong> Entre sesiones a criterio del DG, gastando 1 Chuche sobrante al final de la partida, o sacrificando 1 Vida durante el juego para curar 1 herida al instante (puede usarse incluso para curar a otro animal o reparar un objeto).</p><h2>Gateríos (Peleas)</h2><p>Cada luchador tira <strong>2dG</strong> (recuerda la lógica invertida de no-gatos: 1–2 éxito enemigo, 3–6 éxito para gatos). Un Gatillo GATET o un no-gato belicoso/con dientes afilados obtiene 1 éxito automático. Quien saque más éxitos elige un efecto:</p><ul><li><strong>Esquivar:</strong> Elude por completo el ataque y puede huir.</li><li><strong>Aturdir:</strong> Sorprende o confunde al rival (gana peleas contra otros gatos; frena a un perro).</li><li><strong>Empujar:</strong> Hace retroceder al rival en la dirección elegida.</li><li><strong>Agarrar:</strong> Se aferra con uñas y dientes (inmoviliza presas o cuelga de un humano; una criatura grande que agarra a un gato puede lanzarlo en el siguiente asalto).</li><li><strong>Herir:</strong> Mata presas pequeñas; causa 1 herida seria a otro gato; apenas daña a criaturas mucho mayores.</li></ul><h2>Gaterío Avanzado</h2><ul><li><strong>Presa:</strong> Pequeñas alimañas tiran solo <strong>1dG</strong>.</li><li><strong>Ataques por sorpresa:</strong> Un Gatillo o no-gato belicoso impone efecto automático; un Gatóbata nunca sufre emboscadas normales.</li><li><strong>Gateríos múltiples:</strong> Una sola tirada por asalto; los éxitos defienden contra todos pero solo aplican un efecto ofensivo.</li><li><strong>Muerte súbita:</strong> El equivalente al Desafío Extremo en pelea. Ganes o pierdas, cada fallo en tu tirada permite al enemigo monstruoso imponerte un efecto diferente simultáneo (hasta 3 si además pierdes el asalto).</li></ul>"
@@ -48,7 +60,10 @@
         "_id": "catPage000000005",
         "name": "5. Las Nueve Reglas de Pata",
         "type": "text",
-        "title": { "show": true, "level": 1 },
+        "title": {
+          "show": true,
+          "level": 1
+        },
         "text": {
           "format": 1,
           "content": "<ol><li><strong>La regla de los dos dados:</strong> Cuando haya dudas, el DG pide 2dG, improvisa el resultado y la partida continúa.</li><li><strong>La regla de sin Chuches (La cura por caricias):</strong> Sin Chuches, consigue exactamente tres caricias de un humano amable para recuperar 1 Chuche.</li><li><strong>La regla de los dobles:</strong> 1-1 = Gatillazo; 6-6 = Medianoche. El jugador que tiró describe primero.</li><li><strong>La regla del silencio (MFDMTYCLC):</strong> En 1-1-1 o 6-6-6 (3dG), nadie interrumpe ni sugiere nada; solo el jugador describe qué ocurre.</li><li><strong>La regla de las tres cosas apestosas (Marcado):</strong> Un gato puede marcar hasta 3 personas, animales, lugares u objetos con su olor para hacerlos familiares (duran hasta 24 h o hasta que llueva/limpien).</li><li><strong>La regla de la colonia:</strong> ¡Comparte la presa! No acapares todo el tiempo de conversación en la mesa.</li><li><strong>La regla de miau y purr:</strong> Cuando dos gatos no pueden verse ni tocarse, los jugadores solo pueden comunicarse con maullidos y ruidos gatunos, sin palabras.</li><li><strong>La gegla de uma cosha:</strong> Un gato solo puede llevar 1 cosa a la vez en la boca; el jugador debe hablar con un lápiz entre los dientes mientras la transporta.</li><li><strong>La regla de la Siguiente cosa (Ponerle el cascabel al gato):</strong> El DG pregunta si alguien quiere actuar (Gatóbatas primero) antes de avanzar la escena.</li></ol>"
@@ -58,10 +73,296 @@
         "_id": "catPage000000006",
         "name": "6. Notas para el Director de Gatos",
         "type": "text",
-        "title": { "show": true, "level": 1 },
+        "title": {
+          "show": true,
+          "level": 1
+        },
         "text": {
           "format": 1,
           "content": "<h2>Tiradas rápidas del Director de Gatos</h2><ul><li><strong>Tiradas de Percepción (2dG):</strong> 0 éxitos = no se ve ni los bigotes; 1 éxito = se percata; 2 éxitos = se percata incluso lejos o distraído.</li><li><strong>Fallo técnico (2dG Fácil en secreto):</strong> Si ambos dados fallan, algo que debería funcionar perfectamente se tuerce.</li><li><strong>Suerte menor (1dG):</strong> Para detalles sin importancia: 3–6 favorece a los gatos; 1–2 ocurre lo opuesto.</li><li><strong>Suerte aciaga (2dG Difícil):</strong> Salvo 2 éxitos, las fuerzas de la oscuridad aprietan un poco más la soga.</li><li><strong>Simples Bípedos (2dG Difícil):</strong> Entender qué necesita un gato es un desafío Difícil para cualquier humano.</li></ul><h2>Ganar Experiencias</h2><p>Al terminar una aventura, los gatos supervivientes anotan una frase descriptiva (sin números) que refleja lo aprendido y puede usarse para reclamar GATET en el futuro.</p><h2>El Sueño, Influenciar Humanos y Otras Dimensiones</h2><ul><li><strong>El Sueño:</strong> Mundo espiritual donde las mentes brillan como luces, olores y latidos. Los Profetas Tigre vagan por él al dormir y pueden recibir pistas o advertencias del DG.</li><li><strong>Influenciar a los humanos:</strong> Tras unos minutos de sereno contacto físico, un gato puede plantar una idea simple y sutil mediante un <strong>Desafío Difícil</strong> (el Profeta Tigre es GATET).</li><li><strong>Otras dimensiones:</strong> Los Cultos Animales recrean patrones físicos y geométricos (e incluso las señales de Internet) para abrir puertas a los sirvientes de sus dioses ancestrales.</li></ul>"
+        }
+      }
+    ],
+    "folderKey": "libro1"
+  },
+  {
+    "_id": "catJrnLib2Guia01",
+    "name": "Guía del Director de Gatos (Unaussprechlichen Katzen)",
+    "folderKey": "libro2",
+    "pages": [
+      {
+        "_id": "catPgL2Gui000001",
+        "name": "El Sueño y la Presión Psíquica",
+        "type": "text",
+        "title": {
+          "show": true,
+          "level": 1
+        },
+        "text": {
+          "format": 1,
+          "content": "\n        <h2>El Sueño (Libro II, págs. 9–10)</h2>\n        <p>El Sueño es el plano espiritual donde convergen las mentes animales y los dioses mayores. Cada tipo de ser se percibe de forma distinta en sueños:</p>\n        <ul>\n          <li><strong>Gatos:</strong> Formas luminosas, nítidas y flexibles, con una presencia orgullosa (los Profetas Tigre brillan con especial intensidad).</li>\n          <li><strong>Presas:</strong> Pequeños destellos nerviosos, rápidos y dispersos.</li>\n          <li><strong>Carnívoros y Omnívoros:</strong> Siluetas densas, cargadas de hambre o instinto territorial; los perros aparecen como ecos de lealtad y manada.</li>\n          <li><strong>Humanos:</strong> Una nebulosa vasta, confusa y ruidosa, vulnerable a la presión psíquica sostenida.</li>\n          <li><strong>El Mal y los Dioses Primigenios:</strong> Vacíos fríos, geometrías imposibles o tentáculos que absorben la luz del Sueño.</li>\n        </ul>\n        <h2>Presión Psíquica (pág. 13)</h2>\n        <p>Los cultos acumulan presión mental en el Sueño para inclinar lentamente la conducta humana (como la <em>Gran Idea</em> de Fftar) o provocar ceguera social ante anomalías.</p>\n      "
+        }
+      },
+      {
+        "_id": "catPgL2Gui000002",
+        "name": "Rituales de Culto (Invocaciones, Ceremonias y Rituales Mayores)",
+        "type": "text",
+        "title": {
+          "show": true,
+          "level": 1
+        },
+        "text": {
+          "format": 1,
+          "content": "\n        <h2>Magia de Cultos (Libro II, págs. 10–13)</h2>\n        <ul>\n          <li><strong>Invocación:</strong> Un sectario realiza un pequeño gesto o cántico impío. <em>Efecto mecánico:</em> convierte uno de los dados del objetivo en un <strong>1 irrefutable</strong> en su próximo desafío (no puede modificarse con Chuches — activa la casilla <em>Maldición / Tirar del mantel</em> en el diálogo de Desafío). También puede provocar un pequeño accidente o atraer un peligro menor.</li>\n          <li><strong>Ceremonia (Aquelarre):</strong> Reunión básica del culto bajo un sacerdote para consolidar presión psíquica, bendecir sirvientes o preparar un espacio sagrado.</li>\n          <li><strong>Ritual Mayor:</strong> Requiere decenas o centenares de sectarios (a menudo 99+ o números simbólicos del culto). Permite abrir fisuras dimensionales o invocar a un <strong>Sirviente Mayor</strong> (Chuchgoth, Monstruo Animal, enjambres o avatares).</li>\n        </ul>\n      "
+        }
+      },
+      {
+        "_id": "catPgL2Gui000003",
+        "name": "Tabla de Gateríos por Tamaño y Las 5 Reglas de Zarpa",
+        "type": "text",
+        "title": {
+          "show": true,
+          "level": 1
+        },
+        "text": {
+          "format": 1,
+          "content": "\n        <h2>Tabla Completa de Resultados de Gateríos (pág. 43)</h2>\n        <table>\n          <thead><tr><th>Tamaño del Rival</th><th>Gato contra Rival</th><th>Rival contra Gato</th></tr></thead>\n          <tbody>\n            <tr><td><strong>Más pequeño (Presa)</strong></td><td>Herir mata; Aturdir lanza por los aires; Agarrar inmoviliza.</td><td>Solo 1dG; rara vez puede causar heridas reales salvo enjambres o veneno.</td></tr>\n            <tr><td><strong>Tamaño similar (Gato)</strong></td><td>Todos los efectos funcionan normal (Aturdir suele resolver la pelea).</td><td>Todos los efectos funcionan normal.</td></tr>\n            <tr><td><strong>Más grande (Perro / Humano)</strong></td><td>Herir apenas rasguña; Aturdir hace retroceder un instante; Esquivar y Empujar brillan.</td><td>Agarrar permite lanzar al gato en el siguiente asalto; Herir es muy peligroso.</td></tr>\n            <tr><td><strong>Monstruoso</strong></td><td>Inmune a heridas normales y a menudo a Aturdir; requiere ingenio o Muerte Súbita.</td><td>Puede afectar a varios gatos a la vez o causar Herida + Presa simultáneas.</td></tr>\n          </tbody>\n        </table>\n        <h2>Las 5 Reglas de Zarpa del DG (pág. 44)</h2>\n        <ol>\n          <li><strong>Plano congelado:</strong> Cambia de foco cuando una escena esté en tensión o alguien tenga una gran idea.</li>\n          <li><strong>Ninguna mascota:</strong> No introduzcas PNJs que roben el protagonismo heroico a los PG.</li>\n          <li><strong>Ninguna escena superflua:</strong> Salta directo a donde ocurren decisiones interesantes.</li>\n          <li><strong>Ningún monólogo:</strong> Los villanos y humanos actúan; los gatos solo captan emociones y acciones, no discursos.</li>\n          <li><strong>Suspense:</strong> Deja siempre preguntas abiertas, sonidos extraños y amenazas al acecho.</li>\n        </ol>\n      "
+        }
+      },
+      {
+        "_id": "catPgL2Gui000004",
+        "name": "El Libro de los Bípedos (págs. 78–83)",
+        "type": "text",
+        "title": {
+          "show": true,
+          "level": 1
+        },
+        "text": {
+          "format": 1,
+          "content": "\n        <h2>Tipos de Humanos según los Gatos</h2>\n        <ul>\n          <li><strong>Infantes:</strong> Ruidosos, impredecibles y con manos pegajosas; no entienden que tirar de la cola duele.</li>\n          <li><strong>Grandullones:</strong> Humanos grandes de pisadas pesadas, lentos de reflejos pero difíciles de mover.</li>\n          <li><strong>Gente Buena:</strong> Sirvientes bien adiestrados por la Gran Idea; abren latas, calientan regazos y dan caricias.</li>\n          <li><strong>Gente Mala:</strong>\n            <ul>\n              <li><em>Lanzador:</em> Arroja zapatos, agua o piedras desde lejos.</li>\n              <li><em>Cortador:</em> Veterinarios, perreros o tramperos con redes, jaulas y agujas.</li>\n              <li><em>Cascarrabias:</em> Vecinos armados con escobas que patrullan patios y vallas.</li>\n              <li><em>Loco de los pájaros / bichos:</em> Obsesionados con especies rivales, a veces títeres de otros cultos.</li>\n            </ul>\n          </li>\n        </ul>\n      "
+        }
+      }
+    ]
+  },
+  {
+    "_id": "catJrnLib2Dios02",
+    "name": "Dioses y Cultos Inmaullables (Libro II)",
+    "folderKey": "libro2",
+    "pages": [
+      {
+        "_id": "catPgL2Dio000001",
+        "name": "Dioses Felinos (Fftar, Axlan, Bastet, Hastpurr, Catthulhu, Purr-Niggupuaj)",
+        "type": "text",
+        "title": {
+          "show": true,
+          "level": 1
+        },
+        "text": {
+          "format": 1,
+          "content": "\n        <h2>Fftar (La Gran Idea)</h2>\n        <p><strong>Otras identidades:</strong> Padre Gato, Primer Pensador, Ptah. <strong>Seguidores:</strong> Gatos civilizados. <strong>Objetivo:</strong> Proteger la Gran Idea (mantener a la humanidad cómoda y al servicio felino sin que lo descubran). <strong>Sirvientes:</strong> ¡Los propios PG! <strong>Aquelarre:</strong> 13 gatos con un Profeta Tigre.</p>\n        <h2>Axlan (El Padre Tigre)</h2>\n        <p><strong>Otras identidades:</strong> El Gato que Camina Solo, Maahes. <strong>Seguidores:</strong> Grandes felinos y salvajes. <strong>Objetivo:</strong> Devolver a los gatos a la libertad indómita. <strong>Sirviente mayor:</strong> León comehombres. <strong>Ceremonia:</strong> Caza nocturna de al menos tres especies felinas.</p>\n        <h2>Bastet (La Madre Gata)</h2>\n        <p><strong>Otras identidades:</strong> Bast, Ailuros, Sekhmet. <strong>Seguidores:</strong> Madres gata, gatitos y protectores. <strong>Objetivo:</strong> Preservar la supervivencia y las camadas por encima de cualquier idea abstracta. <strong>Sirviente mayor:</strong> Ejército de madres gata furiosas.</p>\n        <h2>Hastpurr (El Ojo Amarillo)</h2>\n        <p><strong>Otras identidades:</strong> Hastpurr de Gatcosa, el Macho de Amarillo, el Gato Harapiento. <strong>Aspecto:</strong> Macho amarillo tuerto del ojo derecho. <strong>Objetivo:</strong> Destruir la civilización humana y acabar con el reinado desde las sombras. <strong>Ceremonia:</strong> 13 gatos tomando catnip de noche en cementerios humanos.</p>\n        <h2>El Gran Catthulhu</h2>\n        <p><strong>Otras identidades:</strong> El Durmiente, la Cosa Bajo las Aguas. <strong>Aspecto:</strong> Monstruo tentacular gigantesco con cabeza de gato de mirada hipnótica. <strong>Objetivo:</strong> Despertar y disolver la civilización en puro instinto desatado. <strong>Sirviente mayor:</strong> Chuchgoth. <strong>Lugares sagrados:</strong> Ídolos vetustos en pantanos y valles perdidos.</p>\n        <h2>Purr-Niggupuaj</h2>\n        <p><strong>Otras identidades:</strong> La Mala Madre, Madre de un Millón de Crías. <strong>Objetivo:</strong> Desatar abominaciones mutantes y chuchgoths sobre el mundo físico. <strong>Lugares sagrados:</strong> Bosques primigenios.</p>\n      "
+        }
+      },
+      {
+        "_id": "catPgL2Dio000002",
+        "name": "Dioses Animales (Chuch’Thra, Ran’agghordagg, Grrrlathotep, Insecto, Rata, Perron)",
+        "type": "text",
+        "title": {
+          "show": true,
+          "level": 1
+        },
+        "text": {
+          "format": 1,
+          "content": "\n        <h2>Chuch’Thra (El Dios Perro)</h2>\n        <p><strong>Otras identidades:</strong> El Palíndromo, el Alfa, la Manada. <strong>Objetivo:</strong> Lealtad feroz hacia la Manada y expulsar a los «parásitos» gatos del corazón humano. <strong>Sirviente mayor:</strong> Sabueso baskervilliano o la Cacería Salvaje. <strong>Ceremonia:</strong> Aullido comunal bajo la luna llena.</p>\n        <h2>Ran’agghordagg (El Dios Batracio)</h2>\n        <p><strong>Otras identidades:</strong> El de los Pies Palmeados, K’Dunk el Gordo. <strong>Objetivo:</strong> Proteger humedales y calentar/humedecer el planeta. Usa toxinas alucinógenas de ranas arbóreas. <strong>Sirviente mayor:</strong> Plagas de salamandras venenosas o anuro del tamaño de un camión.</p>\n        <h2>Grrrlathotep de las Mil Formas y Ninguna</h2>\n        <p><strong>Otras identidades:</strong> El Caos Ambulante, el Salvaje, el Faraón Negro. <strong>Aspecto:</strong> Idealización mesiánica de una especie desesperada. <strong>Debilidad:</strong> Sus masas hipnotizadas despiertan si se destruye al avatar (solo un pequeño núcleo de sectarios actúa por voluntad propia).</p>\n        <h2>El Dios Insecto</h2>\n        <p><strong>Aspecto:</strong> Larva → Imago → Reina. <strong>Objetivo:</strong> Tratar a todos los mamíferos como «harinas de sangre» para alimentar enjambres. <strong>Sirviente mayor:</strong> Enjambre de langostas.</p>\n        <h2>El Dios Rata</h2>\n        <p><strong>Otras identidades:</strong> El Maestro Enjaulado, Señor de las Alcantarillas. <strong>Sirviente mayor:</strong> El Rey Rata (figura humanoide compuesta por centenares de ratas). <strong>Objetivo:</strong> Infiltrarse y criar hasta desbordar el mundo.</p>\n        <h2>Perron (El Dios Pez)</h2>\n        <p><strong>Otras identidades:</strong> El Mitrado. <strong>Objetivo:</strong> Hibridar la vida terrestre con ADN ictícola. Sus sirvientes semipez odian a los perros y los ahogan en ceremonias costeras. <strong>Sirviente mayor:</strong> Hombre tiburón o quimeras acuáticas.</p>\n      "
+        }
+      },
+      {
+        "_id": "catPgL2Dio000003",
+        "name": "Dioses Poshumanos (Mammon y El Dios Máquina)",
+        "type": "text",
+        "title": {
+          "show": true,
+          "level": 1
+        },
+        "text": {
+          "format": 1,
+          "content": "\n        <h2>Mammon</h2>\n        <p><strong>Otras identidades:</strong> El Todopoderoso Dólar, Avaricia. <strong>Esfera:</strong> Plano social. Nacido cuando los humanos inventaron el dinero abstracto. <strong>Lugares sagrados:</strong> Bancos, bolsas y clubes exclusivos. <strong>Aquelarre:</strong> Juntas directivas. <strong>Ritual mayor:</strong> Burbuja mercantil.</p>\n        <h2>El Dios Máquina</h2>\n        <p>Espíritu reciente gestado desde la Revolución Industrial hasta el mundo digital. Perros y gatos saben que mirar demasiado una pantalla hipnotiza a los humanos —y que los brillantes <strong>puntitos rojos</strong> que se deslizan por suelos y paredes son sus ojos espías y deben ser cazados y aplastados sin piedad.</p>\n      "
+        }
+      }
+    ]
+  },
+  {
+    "_id": "catJrnLib2Perr03",
+    "name": "El Libro de los Perros (Libro II, págs. 83–95)",
+    "folderKey": "libro2",
+    "pages": [
+      {
+        "_id": "catPgL2Per000001",
+        "name": "Crear y Jugar Personajes Perro",
+        "type": "text",
+        "title": {
+          "show": true,
+          "level": 1
+        },
+        "text": {
+          "format": 1,
+          "content": "\n        <h2>El Paseador de Perros y los Perros Jugadores</h2>\n        <p>Usa el tipo de Actor <strong>Personaje Perro (<code>perro</code>)</strong> y los 5 arquetipos de la carpeta <em>El Libro de los Perros</em> en el compendio de Arquetipos:</p>\n        <ul>\n          <li><strong>Perro Guardián:</strong> Protector feroz e intimidante (éxito automático en Gateríos).</li>\n          <li><strong>Achucho:</strong> Diplomático y adorable, maestro en pedir comida y ayuda.</li>\n          <li><strong>Mejor Amigo:</strong> Leal, valiente y gran lector de las intenciones de su humano.</li>\n          <li><strong>Corazón Salvaje:</strong> Veloz, místico y sensible a los sueños y presagios de Chuch’Thra.</li>\n          <li><strong>Perrigrí:</strong> Aristócrata de concurso (exclusivo de <em>Pura raza</em>; los <em>Chuchos</em> no pueden ser Perrigrí).</li>\n        </ul>\n        <p><strong>Diferencias clave frente a los Gatos:</strong> Los perros tienen <strong>una sola vida</strong> (sin la regla de las 7 vidas ni Encuentro con la muerte), practican <strong>Gorronear</strong> en lugar de Cazar, entienden palabras clave del <strong>Habla humana</strong> (como <em>V-E-T-E</em> o <em>P-A-R-Q-U-E</em>), y se organizan mediante dinámicas de <strong>Manada</strong> basadas en fuerza y confianza.</p>\n      "
+        }
+      },
+      {
+        "_id": "catPgL2Per000002",
+        "name": "Sentidos, La Gran Promesa y Amenazas Caninas",
+        "type": "text",
+        "title": {
+          "show": true,
+          "level": 1
+        },
+        "text": {
+          "format": 1,
+          "content": "\n        <h2>Sentidos y Comunicación</h2>\n        <p>Su olfato detecta toxinas, enfermedades, emociones humanas y presencias monstruosas a gran distancia. Su oído capta vibraciones imposibles (como el aleteo de los Miau-Go), aunque temen los silbatos dolorosos. Transmiten noticias mediante ladridos a distancia y marcas territoriales cortas (<em>«NO ENTRAR», «MI FAROLA»</em>).</p>\n        <h2>La Gran Promesa de Chuch’Thra</h2>\n        <p>Juramento ancestral entre Chuch’Thra y el Primogénito humano: los perros protegerían a la humanidad a cambio de cojines cálidos, comida infinita y la promesa de <em>nunca ser sustituidos por otra mascota</em>. Por eso ven a los gatos como usurpadores parásitos.</p>\n        <h2>Amenazas Caninas (ver Bestiario Canino)</h2>\n        <p><em>Astracopth el Perrero, Pseudocanes, La Gran Estirpe de Yipp, Juguetes Chillones del Espacio Exterior, Puggens y sus Retrievers Nocturnos, Manadas Salvajes, Mapaches de la Hermandad de la Gloria Argéntea, Zarimüertos y La Locura Sangrienta.</em></p>\n      "
+        }
+      }
+    ]
+  },
+  {
+    "_id": "catJrnLib3Furi04",
+    "name": "Los Gatos de Furia — Guía Completa (Libro III)",
+    "folderKey": "libro3",
+    "pages": [
+      {
+        "_id": "catPgL3Fur000001",
+        "name": "Las Cortes, Estatus, Fama y Valencias",
+        "type": "text",
+        "title": {
+          "show": true,
+          "level": 1
+        },
+        "text": {
+          "format": 1,
+          "content": "\n        <h2>El Reino Feérico de Furia</h2>\n        <p>Sin humanos ni dioses de los Mitos: las Cortes <strong>Seelie</strong> (reina Gatania) y <strong>Unseelie</strong> (reina Miaob) compiten en intriga, duelos y glamour. Usa el tipo de Actor <strong>Gato de Furia (<code>furia</code>)</strong>.</p>\n        <h2>Escala de Estatus (0–6) y Disputas GATET</h2>\n        <ol start=\"0\">\n          <li><strong>0 · Nulo:</strong> Sirvientes sin voz ni nombre; llevan máscaras dominó lisas.</li>\n          <li><strong>1 · Trivial:</strong> Nivel inicial de los PG Nominarios (protegidos de un mecenas).</li>\n          <li><strong>2 · Aceptable:</strong> Cortesanos reconocidos con alojamiento propio y algunos sirvientes.</li>\n          <li><strong>3 · Notable:</strong> Nobles con séquito propio de Triviales y Aceptables.</li>\n          <li><strong>4 · Grande:</strong> Duques y grandes señores con haciendas y amplia influencia.</li>\n          <li><strong>5 · Alto:</strong> La cúspide de la corte (apenas ocho en todo el reino).</li>\n          <li><strong>6 · Supremo:</strong> La Reina (inmune a ataques directos de cualquiera por debajo de Grande).</li>\n        </ol>\n        <p><strong>Regla de Disputa de Estatus:</strong> En una tirada enfrentada entre dos gatos del mismo arquetipo, <em>solo el de mayor Estatus cuenta como GATET</em>.</p>\n        <h2>Valencias y Fama</h2>\n        <ul>\n          <li><strong>{+}{+}{+} (3 positivas en una sesión):</strong> Tu fama pasa a <em>En alza</em>. Tres sesiones seguidas <em>En alza</em> abren una misión para <strong>subir de Estatus</strong> (tras completarla, eres <em>Nuevo</em> e inmune a valencias un par de sesiones).</li>\n          <li><strong>{-}{-}{-} (3 negativas en una sesión):</strong> Tu fama pasa a <em>En declive</em>. Tres sesiones seguidas <em>En declive</em> arriesgan pérdida de Estatus o <strong>Destierro</strong> (solo reversible logrando una gran hazaña bajo Identidad Oculta).</li>\n        </ul>\n      "
+        }
+      },
+      {
+        "_id": "catPgL3Fur000002",
+        "name": "Porfolios, Dominó, Riqueza y los 10 Mecenas",
+        "type": "text",
+        "title": {
+          "show": true,
+          "level": 1
+        },
+        "text": {
+          "format": 1,
+          "content": "\n        <h2>Porfolios y el Dominó</h2>\n        <p>En Furia no existe dinero: la <strong>Riqueza</strong> (facilita estar En alza) y la <strong>Pobreza</strong> (impide estar En alza) son reflejo del destino. El <strong>Porfolio</strong> reúne Parafernalia, Sirvientes (Nulos) y Séquito. Vestir el <em>dominó</em> de un sirviente oculta mágicamente la identidad ante cualquier GNJ salvo la Reina (un compañero PG puede intentar descubrirte con un desafío).</p>\n        <h2>Los 10 Mecenas de la Corte (Commedia dell’Arte)</h2>\n        <ul>\n          <li><strong>Arlequín:</strong> Acróbata carismático, impredecible y amante del riesgo elegante.</li>\n          <li><strong>Dottor:</strong> Erudito pomposo, fuente de protocolo y saberes antiguos.</li>\n          <li><strong>Flavín y Flamín:</strong> Pareja de amantes cortesanos envueltos en eternos melodramas.</li>\n          <li><strong>Kapitán:</strong> Caballero fanfarrón y audaz, obsesionado con el honor marcial.</li>\n          <li><strong>Kolumbín:</strong> Cortesana perspicaz que teje redes de favores entre bastidores.</li>\n          <li><strong>Komeek:</strong> Bufón mordaz de lengua afilada; valora el ingenio rápido.</li>\n          <li><strong>Pagli:</strong> Artista y Changeling melancólico sensible a otros mundos.</li>\n          <li><strong>Pantalón:</strong> Noble adinerado y posesivo con su parafernalia.</li>\n          <li><strong>Pulki:</strong> Pícaro intrigante de alianzas grises y planes retorcidos.</li>\n          <li><strong>Zann:</strong> Siniestro consejero vinculado a reliquias, hechicería o guerra.</li>\n        </ul>\n      "
+        }
+      },
+      {
+        "_id": "catPgL3Fur000003",
+        "name": "Glamour, Aquelarres y Reglas de Batalla",
+        "type": "text",
+        "title": {
+          "show": true,
+          "level": 1
+        },
+        "text": {
+          "format": 1,
+          "content": "\n        <h2>Glamour (ver compendio Glamour de Furia)</h2>\n        <ul>\n          <li><strong>Invocaciones:</strong> Instantáneas, usos ilimitados; tirada Normal, ninguna o enfrentada.</li>\n          <li><strong>Rituales:</strong> Minutos u horas, requieren <em>Trocitos</em> del objetivo; tirada Difícil (Extremo si se leen con prisas).</li>\n          <li><strong>Tomos Rituales:</strong> Siempre funcionan sin tirada tras estudiarlos, pero cada Hechicero solo puede usarlos <strong>una vez</strong>.</li>\n          <li><strong>Aquelarres:</strong> 1 aprendiz agiliza; 3 cantores amplían alcance; 9 de coro dificultan resistirlo; <strong>13 gatos</strong> (Hechicero + 3 cantores + 9 coro) alcanzan cualquier objetivo del reino.</li>\n        </ul>\n        <h2>Reglas de Batalla y Tres Ejércitos</h2>\n        <p>Las fuerzas de la Reina se dividen en Infantería (<strong>Coraza</strong>), Caballería montada en perros y liebres (<strong>Brazorrecio</strong>) y División Aérea de Acróbatas (<strong>Aguijón</strong>). Los Caballeros progresan en <em>Experiencia en Batalla</em> (Inferior → Igual → Superior). En combate entre Nominarios, el vencido suele rendirse a cambio de rescate y una prenda de respeto; las levas Nulas huyen o caen tras un solo Gaterío perdido.</p>\n      "
+        }
+      }
+    ]
+  },
+  {
+    "_id": "catJrnLib3Mund05",
+    "name": "Los 7 Mundos de Catthulhu (Libro III)",
+    "folderKey": "libro3",
+    "pages": [
+      {
+        "_id": "catPgL3Mun000001",
+        "name": "1. La Edda de Hierro y Espadas de Catthulhu",
+        "type": "text",
+        "title": {
+          "show": true,
+          "level": 1
+        },
+        "text": {
+          "format": 1,
+          "content": "\n        <h2>La Edda de Hierro: Garras de Metal y Hueso (págs. 65–68)</h2>\n        <p>Midgard nórdico donde los humanos combaten enanos destructores vinculados a huesos de gigantes mientras los gatos defienden sus fortalezas contra amenazas animales: las ardillas chismosas de <strong>Ratatosk</strong>, los lobos apagafuegos de <strong>Fenrir</strong> y las serpientes de <strong>Jormungandr</strong>. Los Bipedólogos reciben aquí el nombre de <strong>Tramposos</strong>.</p>\n        <p><em>Herramienta integrada:</em> Usa el botón <strong>Generar Fortaleza (La Edda de Hierro)</strong> del Asistente del DG o la RollTable en <code>Tablas de Generación</code> para generar los 4–5 ganchos de la fortaleza.</p>\n        <h2>Espadas de Catthulhu — Castillo Felsmark (págs. 69–74)</h2>\n        <p>Fantasía épica alrededor del <strong>Castillo Felsmark</strong> (gobernado por la familia Marsmith durante 300 años), con murallas de enredaderas druídicas, bosques élficos, posadas y el Bar de Tanny.</p>\n      "
+        }
+      },
+      {
+        "_id": "catPgL3Mun000002",
+        "name": "2. Gatos de los Muertos (Nogales, 1892)",
+        "type": "text",
+        "title": {
+          "show": true,
+          "level": 1
+        },
+        "text": {
+          "format": 1,
+          "content": "\n        <h2>Frontera de Nogales, Arizona (págs. 75–78)</h2>\n        <p>Escenario de frontera y terror sobrenatural en el <strong>Mercado de Elías</strong>. Introduce una regla especial de aventura: los <strong>Símbolos Mágicos de la Curandera</strong> (1 vez por sesión, el gato puede sacrificar su símbolo en lugar de perder una vida).</p>\n      "
+        }
+      },
+      {
+        "_id": "catPgL3Mun000003",
+        "name": "3. Guerreros de las Galaxias contra los Robo-gatos",
+        "type": "text",
+        "title": {
+          "show": true,
+          "level": 1
+        },
+        "text": {
+          "format": 1,
+          "content": "\n        <h2>Ópera Espacial en Gatooine (págs. 79–84)</h2>\n        <p>El Imperio del <strong>Empurrador Cymric</strong> domina la galaxia con Perros Soldado y abominables <strong>Robo-gatos</strong>. Los gatos rebeldes de Gatooine protegen a sus granjeros, colaboran con un Sabio ermitaño y se infiltran en fábricas imperiales.</p>\n      "
+        }
+      },
+      {
+        "_id": "catPgL3Mun000004",
+        "name": "4. Gatos Grandes (Félidos Salvajes)",
+        "type": "text",
+        "title": {
+          "show": true,
+          "level": 1
+        },
+        "text": {
+          "format": 1,
+          "content": "\n        <h2>10 Especies Jugables (págs. 85–89)</h2>\n        <p>Importadas en el compendio de Arquetipos (carpeta <em>Gatos Grandes</em>): <strong>Tigre, León, Jaguar, Leopardo, Guepardo, Puma, Caracal, Gato dorado, Lince y Serval</strong>. Incluye seis ganchos de escenario: <em>La Manada, Banda de Solteros, Templo de los Ancianos, Callejón sin Salida, Safari</em> y <em>El Culto de Ib-Mab</em> (avatar de lo Salvaje/Grrrlathotep en Irlanda).</p>\n      "
+        }
+      },
+      {
+        "_id": "catPgL3Mun000005",
+        "name": "5. El Gran Catsby (Años 20)",
+        "type": "text",
+        "title": {
+          "show": true,
+          "level": 1
+        },
+        "text": {
+          "format": 1,
+          "content": "\n        <h2>Los Felices Años 20 y la Ley Seca (págs. 90–92)</h2>\n        <p>En 1924 los gatos asisten a las fastuosas fiestas de la mansión de <strong>Catsby</strong> (protegido por Fftar-Axlan) para frustrar las intrigas de <strong>Meyer Wolfsheim</strong> (agente de Chuch’Thra) y <strong>Klipschbringer</strong>. Sus <strong>15 Tipos de Dueños</strong> están disponibles en el compendio <em>Historias Gatunas</em> (carpeta <em>El Gran Catsby</em>).</p>\n      "
+        }
+      },
+      {
+        "_id": "catPgL3Mun000006",
+        "name": "6. Lámparas de Gas y Cajas de Engranajes (Victoriano)",
+        "type": "text",
+        "title": {
+          "show": true,
+          "level": 1
+        },
+        "text": {
+          "format": 1,
+          "content": "\n        <h2>Siglo XIX Industrial (págs. 93–99)</h2>\n        <p>Hambre, fábricas textiles, farolas de gas y el culto del Humo Rojo. Sustituye los 5 arquetipos clásicos por <strong>8 nuevos arquetipos</strong> (disponibles en la carpeta <em>Lámparas de Gas y Engranajes</em>): <strong>Golfo, Artificiero, Ratonero, Diletante, Suertudo, Matón, Enterado y Cerebrito</strong>.</p>\n      "
+        }
+      },
+      {
+        "_id": "catPgL3Mun000007",
+        "name": "7. El Código Catthulhu y La Gran Conjunción",
+        "type": "text",
+        "title": {
+          "show": true,
+          "level": 1
+        },
+        "text": {
+          "format": 1,
+          "content": "\n        <h2>Las 5 Gatábalas Secretas (págs. 100–105)</h2>\n        <p>Sociedades secretas que buscan el camino de regreso al <strong>Jardín</strong> para derrotar a la <strong>Sierpe</strong> y frenar a Catthulhu antes de la <em>Gran Conjunción</em> formando <em>gatsambleas</em>:</p>\n        <ul>\n          <li><strong>Seguidores de la Gatábala (Profetas Tigre):</strong> Escalan las virtudes del Árbol de la Vida hacia el Keter.</li>\n          <li><strong>Prrr’orato de Sion (Mimiados):</strong> Custodian el linaje Miaurovingio y buscan el Platillo (Sangrial).</li>\n          <li><strong>Gataballeros Templarios (Gatillos):</strong> Herederos estoicos de Candelabro y la sabiduría de Salomón.</li>\n          <li><strong>Orden del Ovillo Dorado (Bipedólogos):</strong> Practican rituales herméticos y el camino del Gato Negro.</li>\n          <li><strong>Hisshissin (Gatóbatas):</strong> «Nada es cierto, todo está purrrmitido»; viajeros y danzarines del éxtasis.</li>\n          <li><strong>Discordianos:</strong> Libres de toda orden, seguidores del <em>Principia Disgatia</em> y la diosa Eris.</li>\n        </ul>\n        <p>Todos sus <strong>31 trasfondos</strong> están listos en el compendio <em>Historias Gatunas</em> (carpeta <em>El Código Catthulhu</em>).</p>\n      "
         }
       }
     ]

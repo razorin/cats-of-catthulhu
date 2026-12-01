@@ -19,7 +19,7 @@ export class CatthulhuChat {
         ...d,
         img,
         rerolled: rerolledIndices.includes(d.index),
-        canReroll: evaluation.puedeChuche && !d.isSuccess && !d.autoUpgraded,
+        canReroll: evaluation.puedeChuche && !d.isSuccess && !d.autoUpgraded && !d.maldito,
       };
     });
 
@@ -112,8 +112,9 @@ export class CatthulhuChat {
           }))
         : [];
 
+    const isPlayable = Boolean(actor?.isPlayableCharacter);
     const hasWoundNotice =
-      actor?.type === "gato" && actor.system.heridas.value > 0
+      isPlayable && actor.system.heridas.value > 0
         ? {
             level: actor.system.heridas.value,
             label: game.i18n.localize(actor.system.estadoHeridaLabel),
@@ -125,7 +126,7 @@ export class CatthulhuChat {
       actorName: actor?.name ?? game.i18n.localize("CATTHULHU.GM.Title"),
       actorImg: actor?.img ?? CATTHULHU.ICONS.gato,
       actorUuid: actor?.uuid ?? "",
-      isCatActor: actor?.type === "gato",
+      isCatActor: isPlayable,
       motivo,
       evaluation,
       diceDisplay,
@@ -144,7 +145,7 @@ export class CatthulhuChat {
       rerollHistory,
       hasChucheAction:
         evaluation.puedeChuche &&
-        actor?.type === "gato" &&
+        isPlayable &&
         diceDisplay.some((d) => d.canReroll),
       hasWoundNotice,
       icons: CATTHULHU.ICONS,
@@ -179,6 +180,7 @@ export class CatthulhuChat {
               esMuerteSubita: evaluation.esMuerteSubita,
               esNoGato: evaluation.esNoGato,
               exitoAuto: evaluation.autoSuccessApplied,
+              malditoIndices: evaluation.malditoIndices ?? [],
             },
           },
         },

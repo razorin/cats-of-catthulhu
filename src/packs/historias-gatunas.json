@@ -5,6 +5,7 @@
     "type": "trasfondo",
     "img": "systems/cats-of-catthulhu/assets/icons/trasfondo.svg",
     "system": {
+      "ambientacion": "nekonomicon",
       "estiloVida": "salvaje",
       "tipoRaza": "mestizo",
       "arquetipoSugerido": "Gatóbata",
@@ -19,6 +20,7 @@
     "type": "trasfondo",
     "img": "systems/cats-of-catthulhu/assets/icons/trasfondo.svg",
     "system": {
+      "ambientacion": "nekonomicon",
       "estiloVida": "salvaje",
       "tipoRaza": "puraRaza",
       "arquetipoSugerido": "Gatóbata",
@@ -33,6 +35,7 @@
     "type": "trasfondo",
     "img": "systems/cats-of-catthulhu/assets/icons/trasfondo.svg",
     "system": {
+      "ambientacion": "nekonomicon",
       "estiloVida": "salvaje",
       "tipoRaza": "mestizo",
       "arquetipoSugerido": "Mimiado",
@@ -47,6 +50,7 @@
     "type": "trasfondo",
     "img": "systems/cats-of-catthulhu/assets/icons/trasfondo.svg",
     "system": {
+      "ambientacion": "nekonomicon",
       "estiloVida": "salvaje",
       "tipoRaza": "puraRaza",
       "arquetipoSugerido": "Mimiado",
@@ -61,6 +65,7 @@
     "type": "trasfondo",
     "img": "systems/cats-of-catthulhu/assets/icons/trasfondo.svg",
     "system": {
+      "ambientacion": "nekonomicon",
       "estiloVida": "salvaje",
       "tipoRaza": "mestizo",
       "arquetipoSugerido": "Gatillo",
@@ -75,6 +80,7 @@
     "type": "trasfondo",
     "img": "systems/cats-of-catthulhu/assets/icons/trasfondo.svg",
     "system": {
+      "ambientacion": "nekonomicon",
       "estiloVida": "salvaje",
       "tipoRaza": "puraRaza",
       "arquetipoSugerido": "Gatillo",
@@ -89,6 +95,7 @@
     "type": "trasfondo",
     "img": "systems/cats-of-catthulhu/assets/icons/trasfondo.svg",
     "system": {
+      "ambientacion": "nekonomicon",
       "estiloVida": "salvaje",
       "tipoRaza": "mestizo",
       "arquetipoSugerido": "Profeta Tigre",
@@ -103,6 +110,7 @@
     "type": "trasfondo",
     "img": "systems/cats-of-catthulhu/assets/icons/trasfondo.svg",
     "system": {
+      "ambientacion": "nekonomicon",
       "estiloVida": "salvaje",
       "tipoRaza": "puraRaza",
       "arquetipoSugerido": "Profeta Tigre",
@@ -117,6 +125,7 @@
     "type": "trasfondo",
     "img": "systems/cats-of-catthulhu/assets/icons/trasfondo.svg",
     "system": {
+      "ambientacion": "nekonomicon",
       "estiloVida": "salvaje",
       "tipoRaza": "mestizo",
       "arquetipoSugerido": "Bipedólogo",
@@ -131,6 +140,7 @@
     "type": "trasfondo",
     "img": "systems/cats-of-catthulhu/assets/icons/trasfondo.svg",
     "system": {
+      "ambientacion": "nekonomicon",
       "estiloVida": "salvaje",
       "tipoRaza": "puraRaza",
       "arquetipoSugerido": "Bipedólogo",
@@ -145,6 +155,7 @@
     "type": "trasfondo",
     "img": "systems/cats-of-catthulhu/assets/icons/trasfondo.svg",
     "system": {
+      "ambientacion": "nekonomicon",
       "estiloVida": "casero",
       "tipoRaza": "mestizo",
       "arquetipoSugerido": "Gatóbata",
@@ -159,6 +170,7 @@
     "type": "trasfondo",
     "img": "systems/cats-of-catthulhu/assets/icons/trasfondo.svg",
     "system": {
+      "ambientacion": "nekonomicon",
       "estiloVida": "casero",
       "tipoRaza": "puraRaza",
       "arquetipoSugerido": "Gatóbata",
@@ -173,6 +185,7 @@
     "type": "trasfondo",
     "img": "systems/cats-of-catthulhu/assets/icons/trasfondo.svg",
     "system": {
+      "ambientacion": "nekonomicon",
       "estiloVida": "casero",
       "tipoRaza": "mestizo",
       "arquetipoSugerido": "Mimiado",
@@ -187,6 +200,7 @@
     "type": "trasfondo",
     "img": "systems/cats-of-catthulhu/assets/icons/trasfondo.svg",
     "system": {
+      "ambientacion": "nekonomicon",
       "estiloVida": "casero",
       "tipoRaza": "puraRaza",
       "arquetipoSugerido": "Mimiado",
@@ -201,6 +215,7 @@
     "type": "trasfondo",
     "img": "systems/cats-of-catthulhu/assets/icons/trasfondo.svg",
     "system": {
+      "ambientacion": "nekonomicon",
       "estiloVida": "casero",
       "tipoRaza": "mestizo",
       "arquetipoSugerido": "Gatillo",
@@ -215,6 +230,7 @@
     "type": "trasfondo",
     "img": "systems/cats-of-catthulhu/assets/icons/trasfondo.svg",
     "system": {
+      "ambientacion": "nekonomicon",
       "estiloVida": "casero",
       "tipoRaza": "puraRaza",
       "arquetipoSugerido": "Gatillo",
@@ -229,6 +245,7 @@
     "type": "trasfondo",
     "img": "systems/cats-of-catthulhu/assets/icons/trasfondo.svg",
     "system": {
+      "ambientacion": "nekonomicon",
       "estiloVida": "casero",
       "tipoRaza": "mestizo",
       "arquetipoSugerido": "Profeta Tigre",
@@ -243,6 +260,7 @@
     "type": "trasfondo",
     "img": "systems/cats-of-catthulhu/assets/icons/trasfondo.svg",
     "system": {
+      "ambientacion": "nekonomicon",
       "estiloVida": "casero",
       "tipoRaza": "puraRaza",
       "arquetipoSugerido": "Profeta Tigre",
@@ -257,6 +275,7 @@
     "type": "trasfondo",
     "img": "systems/cats-of-catthulhu/assets/icons/trasfondo.svg",
     "system": {
+      "ambientacion": "nekonomicon",
       "estiloVida": "casero",
       "tipoRaza": "mestizo",
       "arquetipoSugerido": "Bipedólogo",
@@ -271,6 +290,7 @@
     "type": "trasfondo",
     "img": "systems/cats-of-catthulhu/assets/icons/trasfondo.svg",
     "system": {
+      "ambientacion": "nekonomicon",
       "estiloVida": "casero",
       "tipoRaza": "puraRaza",
       "arquetipoSugerido": "Bipedólogo",
@@ -285,6 +305,7 @@
     "type": "trasfondo",
     "img": "systems/cats-of-catthulhu/assets/icons/trasfondo.svg",
     "system": {
+      "ambientacion": "nekonomicon",
       "estiloVida": "concurso",
       "tipoRaza": "mestizo",
       "arquetipoSugerido": "Gatóbata",
@@ -299,6 +320,7 @@
     "type": "trasfondo",
     "img": "systems/cats-of-catthulhu/assets/icons/trasfondo.svg",
     "system": {
+      "ambientacion": "nekonomicon",
       "estiloVida": "concurso",
       "tipoRaza": "puraRaza",
       "arquetipoSugerido": "Gatóbata",
@@ -313,6 +335,7 @@
     "type": "trasfondo",
     "img": "systems/cats-of-catthulhu/assets/icons/trasfondo.svg",
     "system": {
+      "ambientacion": "nekonomicon",
       "estiloVida": "concurso",
       "tipoRaza": "mestizo",
       "arquetipoSugerido": "Mimiado",
@@ -327,6 +350,7 @@
     "type": "trasfondo",
     "img": "systems/cats-of-catthulhu/assets/icons/trasfondo.svg",
     "system": {
+      "ambientacion": "nekonomicon",
       "estiloVida": "concurso",
       "tipoRaza": "puraRaza",
       "arquetipoSugerido": "Mimiado",
@@ -341,6 +365,7 @@
     "type": "trasfondo",
     "img": "systems/cats-of-catthulhu/assets/icons/trasfondo.svg",
     "system": {
+      "ambientacion": "nekonomicon",
       "estiloVida": "concurso",
       "tipoRaza": "mestizo",
       "arquetipoSugerido": "Gatillo",
@@ -355,6 +380,7 @@
     "type": "trasfondo",
     "img": "systems/cats-of-catthulhu/assets/icons/trasfondo.svg",
     "system": {
+      "ambientacion": "nekonomicon",
       "estiloVida": "concurso",
       "tipoRaza": "puraRaza",
       "arquetipoSugerido": "Gatillo",
@@ -369,6 +395,7 @@
     "type": "trasfondo",
     "img": "systems/cats-of-catthulhu/assets/icons/trasfondo.svg",
     "system": {
+      "ambientacion": "nekonomicon",
       "estiloVida": "concurso",
       "tipoRaza": "mestizo",
       "arquetipoSugerido": "Profeta Tigre",
@@ -383,6 +410,7 @@
     "type": "trasfondo",
     "img": "systems/cats-of-catthulhu/assets/icons/trasfondo.svg",
     "system": {
+      "ambientacion": "nekonomicon",
       "estiloVida": "concurso",
       "tipoRaza": "puraRaza",
       "arquetipoSugerido": "Profeta Tigre",
@@ -397,6 +425,7 @@
     "type": "trasfondo",
     "img": "systems/cats-of-catthulhu/assets/icons/trasfondo.svg",
     "system": {
+      "ambientacion": "nekonomicon",
       "estiloVida": "concurso",
       "tipoRaza": "mestizo",
       "arquetipoSugerido": "Bipedólogo",
@@ -411,12 +440,703 @@
     "type": "trasfondo",
     "img": "systems/cats-of-catthulhu/assets/icons/trasfondo.svg",
     "system": {
+      "ambientacion": "nekonomicon",
       "estiloVida": "concurso",
       "tipoRaza": "puraRaza",
       "arquetipoSugerido": "Bipedólogo",
       "ventaja": "Reconoce idiomas, símbolos, objetos, olores o costumbres foráneas ajenas al escenario para sacar información útil.",
       "usadoSesion": false,
       "descripcion": "<p>El comportamiento humano varía dependiendo del lugar. Un Bipedólogo ambicioso que quiera entender a los Primeros Sirvientes debería estudiarlos en más de un territorio. Algunos viven en museos, universidades o librerías; otros, acompañan a exploradores y trotamundos. Ya sea por contacto físico o estudio, el Sabio del conocimiento foráneo ha sido expuesto a ideas, idiomas, imaginerías, objetos, olores, animales y bípedos de muchas partes del mundo. En el transcurso de una aventura, un Sabio puede reconocer algo alógeno al escenario y sacar de ello información útil.</p>"
+    }
+  },
+  {
+    "_id": "catHistCat000001",
+    "name": "Chico de los periódicos (El Gran Catsby)",
+    "type": "trasfondo",
+    "img": "systems/cats-of-catthulhu/assets/icons/trasfondo.svg",
+    "system": {
+      "ambientacion": "catsby",
+      "estiloVida": "duenoSinBlanca",
+      "tipoRaza": "cualquiera",
+      "arquetipoSugerido": "Gatóbata",
+      "ventaja": "Ágil en calles abarrotadas, salidas de incendios y espacios estrechos.",
+      "usadoSesion": false,
+      "descripcion": "<p><strong>Tipo de dueño (El Gran Catsby, 1924):</strong> El trabajo de un chico de los periódicos es venderlos allá donde pueda sacarse un dólar. Como su compañero inseparable, un Gatóbata debe ser tan ágil como su dueño y escurrirse por calles abarrotadas, salidas de incendios y espacios estrechos. Lo más probable es que se colase en una de las fiestas de Catsby.</p>"
+    }
+  },
+  {
+    "_id": "catHistCat000002",
+    "name": "Estafador (El Gran Catsby)",
+    "type": "trasfondo",
+    "img": "systems/cats-of-catthulhu/assets/icons/trasfondo.svg",
+    "system": {
+      "ambientacion": "catsby",
+      "estiloVida": "duenoRespetado",
+      "tipoRaza": "cualquiera",
+      "arquetipoSugerido": "Gatóbata",
+      "ventaja": "Maestro del sigilo, la distracción y el engaño aprendido de su dueño.",
+      "usadoSesion": false,
+      "descripcion": "<p><strong>Tipo de dueño (El Gran Catsby, 1924):</strong> El Gatóbata de un estafador ha estudiado a su maestro, que usa el juego de manos y la distracción como un mago. Este Gatóbata es un maestro del sigilo y el engaño.</p>"
+    }
+  },
+  {
+    "_id": "catHistCat000003",
+    "name": "Artista de circo (El Gran Catsby)",
+    "type": "trasfondo",
+    "img": "systems/cats-of-catthulhu/assets/icons/trasfondo.svg",
+    "system": {
+      "ambientacion": "catsby",
+      "estiloVida": "duenoDestacado",
+      "tipoRaza": "cualquiera",
+      "arquetipoSugerido": "Gatóbata",
+      "ventaja": "Entrenado desde gatito para ser el más flexible y acrobático.",
+      "usadoSesion": false,
+      "descripcion": "<p><strong>Tipo de dueño (El Gran Catsby, 1924):</strong> Un Gatóbata que pertenezca a un famoso acróbata de circo suele encontrarse en el centro de la actuación de su dueño, entrenado desde gatito para ser el más flexible y acrobático de todos los gatos.</p>"
+    }
+  },
+  {
+    "_id": "catHistCat000004",
+    "name": "Novia de un gánster (El Gran Catsby)",
+    "type": "trasfondo",
+    "img": "systems/cats-of-catthulhu/assets/icons/trasfondo.svg",
+    "system": {
+      "ambientacion": "catsby",
+      "estiloVida": "duenoSinBlanca",
+      "tipoRaza": "cualquiera",
+      "arquetipoSugerido": "Mimiado",
+      "ventaja": "Se adapta con facilidad y disfruta del lujo incluso en situaciones turbulentas.",
+      "usadoSesion": false,
+      "descripcion": "<p><strong>Tipo de dueño (El Gran Catsby, 1924):</strong> La novia de un gánster disfruta del dinero ilícito que llega a casa. Su Mimiado vive entre confort y mimos incluso en circunstancias lejos de lo ideal, adaptándose fácilmente a cualquier exceso.</p>"
+    }
+  },
+  {
+    "_id": "catHistCat000005",
+    "name": "Viejo rico (El Gran Catsby)",
+    "type": "trasfondo",
+    "img": "systems/cats-of-catthulhu/assets/icons/trasfondo.svg",
+    "system": {
+      "ambientacion": "catsby",
+      "estiloVida": "duenoRespetado",
+      "tipoRaza": "cualquiera",
+      "arquetipoSugerido": "Mimiado",
+      "ventaja": "Nadie puede decirle que no a su adorabilidad mimada.",
+      "usadoSesion": false,
+      "descripcion": "<p><strong>Tipo de dueño (El Gran Catsby, 1924):</strong> Acostumbrado a una vida fácil entre palmitos en una mansión cerrada, este Mimiado solo ha necesitado confiar en su adorabilidad: nadie puede decirle que no.</p>"
+    }
+  },
+  {
+    "_id": "catHistCat000006",
+    "name": "Estrella en ciernes (El Gran Catsby)",
+    "type": "trasfondo",
+    "img": "systems/cats-of-catthulhu/assets/icons/trasfondo.svg",
+    "system": {
+      "ambientacion": "catsby",
+      "estiloVida": "duenoDestacado",
+      "tipoRaza": "cualquiera",
+      "arquetipoSugerido": "Mimiado",
+      "ventaja": "Famoso en el cine y respetado incluso por perros y otros animales.",
+      "usadoSesion": false,
+      "descripcion": "<p><strong>Tipo de dueño (El Gran Catsby, 1924):</strong> Suele aparecer en las películas de su dueño y se ha hecho célebre en el reino animal; incluso perros y otras mascotas respetan su fama y sucumben a sus encantos.</p>"
+    }
+  },
+  {
+    "_id": "catHistCat000007",
+    "name": "Pillo (El Gran Catsby)",
+    "type": "trasfondo",
+    "img": "systems/cats-of-catthulhu/assets/icons/trasfondo.svg",
+    "system": {
+      "ambientacion": "catsby",
+      "estiloVida": "duenoSinBlanca",
+      "tipoRaza": "cualquiera",
+      "arquetipoSugerido": "Gatillo",
+      "ventaja": "Curtido en el peligro constante de las calles y recados de gánsteres.",
+      "usadoSesion": false,
+      "descripcion": "<p><strong>Tipo de dueño (El Gran Catsby, 1924):</strong> Un pillo nace pobre pero sabe pelear haciendo recados para gánsteres locales. Su Gatillo ha aprendido a luchar porque su vida siempre pende de un hilo.</p>"
+    }
+  },
+  {
+    "_id": "catHistCat000008",
+    "name": "Sicario (El Gran Catsby)",
+    "type": "trasfondo",
+    "img": "systems/cats-of-catthulhu/assets/icons/trasfondo.svg",
+    "system": {
+      "ambientacion": "catsby",
+      "estiloVida": "duenoRespetado",
+      "tipoRaza": "cualquiera",
+      "arquetipoSugerido": "Gatillo",
+      "ventaja": "Entrenado en peleas constantes y dispuesto a defender a su dueño.",
+      "usadoSesion": false,
+      "descripcion": "<p><strong>Tipo de dueño (El Gran Catsby, 1924):</strong> Ser el sicario principal conlleva abundancia de peleas injustas que curten al Gatillo para proteger a su dueño sin vacilar.</p>"
+    }
+  },
+  {
+    "_id": "catHistCat000009",
+    "name": "Mafioso (El Gran Catsby)",
+    "type": "trasfondo",
+    "img": "systems/cats-of-catthulhu/assets/icons/trasfondo.svg",
+    "system": {
+      "ambientacion": "catsby",
+      "estiloVida": "duenoDestacado",
+      "tipoRaza": "cualquiera",
+      "arquetipoSugerido": "Gatillo",
+      "ventaja": "Temido y respetado como cabeza de la mafia gatuna.",
+      "usadoSesion": false,
+      "descripcion": "<p><strong>Tipo de dueño (El Gran Catsby, 1924):</strong> Los demás gatos saben que su dueño tiene poder real en el mundo humano. Es uno de los Gatillos más duros, siempre en guardia frente a rivales que codician su puesto.</p>"
+    }
+  },
+  {
+    "_id": "catHistCat000010",
+    "name": "Pitonisa (El Gran Catsby)",
+    "type": "trasfondo",
+    "img": "systems/cats-of-catthulhu/assets/icons/trasfondo.svg",
+    "system": {
+      "ambientacion": "catsby",
+      "estiloVida": "duenoSinBlanca",
+      "tipoRaza": "cualquiera",
+      "arquetipoSugerido": "Profeta Tigre",
+      "ventaja": "Dormir en el hombro de una adivina potencia sus visiones.",
+      "usadoSesion": false,
+      "descripcion": "<p><strong>Tipo de dueño (El Gran Catsby, 1924):</strong> Igual que la pitonisa llega a la fiesta de Catsby con visiones del futuro, su Profeta Tigre ha aguzado su sabiduría sobre el verdadero camino del Tigre.</p>"
+    }
+  },
+  {
+    "_id": "catHistCat000011",
+    "name": "Bibliotecario (El Gran Catsby)",
+    "type": "trasfondo",
+    "img": "systems/cats-of-catthulhu/assets/icons/trasfondo.svg",
+    "system": {
+      "ambientacion": "catsby",
+      "estiloVida": "duenoRespetado",
+      "tipoRaza": "cualquiera",
+      "arquetipoSugerido": "Profeta Tigre",
+      "ventaja": "Sed de conocimiento arcano tras dormir entre volúmenes de cuero.",
+      "usadoSesion": false,
+      "descripcion": "<p><strong>Tipo de dueño (El Gran Catsby, 1924):</strong> Dormir encima de grandes volúmenes de cuero o en los huecos de las estanterías de Catsby ha dotado a este Profeta Tigre de una sed de conocimiento única.</p>"
+    }
+  },
+  {
+    "_id": "catHistCat000012",
+    "name": "Nuevo rico (El Gran Catsby)",
+    "type": "trasfondo",
+    "img": "systems/cats-of-catthulhu/assets/icons/trasfondo.svg",
+    "system": {
+      "ambientacion": "catsby",
+      "estiloVida": "duenoDestacado",
+      "tipoRaza": "cualquiera",
+      "arquetipoSugerido": "Profeta Tigre",
+      "ventaja": "Ha viajado en trenes, coches y barcos por medio mundo.",
+      "usadoSesion": false,
+      "descripcion": "<p><strong>Tipo de dueño (El Gran Catsby, 1924):</strong> Ha contemplado cosas que ningún otro gato ha visto en sus viajes por países remotos, estrechando su conexión con el verdadero camino del Tigre.</p>"
+    }
+  },
+  {
+    "_id": "catHistCat000013",
+    "name": "Policía (El Gran Catsby)",
+    "type": "trasfondo",
+    "img": "systems/cats-of-catthulhu/assets/icons/trasfondo.svg",
+    "system": {
+      "ambientacion": "catsby",
+      "estiloVida": "duenoSinBlanca",
+      "tipoRaza": "cualquiera",
+      "arquetipoSugerido": "Bipedólogo",
+      "ventaja": "Maestro de herramientas cotidianas al servicio de un policía torpe.",
+      "usadoSesion": false,
+      "descripcion": "<p><strong>Tipo de dueño (El Gran Catsby, 1924):</strong> Ha pasado los días ayudando a su incompetente dueño buscando llaves, llevando el periódico o escondiendo botellas de ginebra cuando bebe de más. Maestro de las herramientas.</p>"
+    }
+  },
+  {
+    "_id": "catHistCat000014",
+    "name": "Inspector (El Gran Catsby)",
+    "type": "trasfondo",
+    "img": "systems/cats-of-catthulhu/assets/icons/trasfondo.svg",
+    "system": {
+      "ambientacion": "catsby",
+      "estiloVida": "duenoRespetado",
+      "tipoRaza": "cualquiera",
+      "arquetipoSugerido": "Bipedólogo",
+      "ventaja": "Curtido en escenas del crimen; deduce el uso de objetos desconocidos.",
+      "usadoSesion": false,
+      "descripcion": "<p><strong>Tipo de dueño (El Gran Catsby, 1924):</strong> Yendo de una escena del crimen a otra, ha aprendido cómo funcionan las herramientas de los bípedos y posee la astucia para deducir el uso de objetos nunca vistos.</p>"
+    }
+  },
+  {
+    "_id": "catHistCat000015",
+    "name": "Comisario (El Gran Catsby)",
+    "type": "trasfondo",
+    "img": "systems/cats-of-catthulhu/assets/icons/trasfondo.svg",
+    "system": {
+      "ambientacion": "catsby",
+      "estiloVida": "duenoDestacado",
+      "tipoRaza": "cualquiera",
+      "arquetipoSugerido": "Bipedólogo",
+      "ventaja": "Se mueve por salones abarrotados e investiga cualquier pista sospechosa.",
+      "usadoSesion": false,
+      "descripcion": "<p><strong>Tipo de dueño (El Gran Catsby, 1924):</strong> Goza de una posición privilegiada en las fiestas de Catsby, moviéndose entre multitudes y usando cualquier objeto disponible para investigar lo sospechoso.</p>"
+    }
+  },
+  {
+    "_id": "catHistCod000001",
+    "name": "Gato entre la Multitud (Hisshissin)",
+    "type": "trasfondo",
+    "img": "systems/cats-of-catthulhu/assets/icons/trasfondo.svg",
+    "system": {
+      "ambientacion": "codigo",
+      "estiloVida": "salvaje",
+      "tipoRaza": "mestizo",
+      "arquetipoSugerido": "Gatóbata",
+      "ventaja": "Pasar desapercibido entre multitudes y calles con agilidad de jaguar.",
+      "usadoSesion": false,
+      "descripcion": "<p><strong>El Código Catthulhu:</strong> Parece común y fácil de olvidar; te mueves entre los pies de una multitud con la agilidad de un jaguar acechando la jungla de noche.</p>"
+    }
+  },
+  {
+    "_id": "catHistCod000002",
+    "name": "Artista Callejero (Hisshissin)",
+    "type": "trasfondo",
+    "img": "systems/cats-of-catthulhu/assets/icons/trasfondo.svg",
+    "system": {
+      "ambientacion": "codigo",
+      "estiloVida": "salvaje",
+      "tipoRaza": "puraRaza",
+      "arquetipoSugerido": "Gatóbata",
+      "ventaja": "Brincos y fintas por calles y mercados, siempre alerta para el salto.",
+      "usadoSesion": false,
+      "descripcion": "<p><strong>El Código Catthulhu:</strong> Buscas el camino al Jardín en autopistas y senderos, brincando por mercados mejor que cualquier gimnasta, listo para el salto y la caza.</p>"
+    }
+  },
+  {
+    "_id": "catHistCod000003",
+    "name": "Ojos y Oídos (Hisshissin)",
+    "type": "trasfondo",
+    "img": "systems/cats-of-catthulhu/assets/icons/trasfondo.svg",
+    "system": {
+      "ambientacion": "codigo",
+      "estiloVida": "casero",
+      "tipoRaza": "mestizo",
+      "arquetipoSugerido": "Gatóbata",
+      "ventaja": "Vigilancia desde azoteas y chimeneas; detectas cualquier mal cercano.",
+      "usadoSesion": false,
+      "descripcion": "<p><strong>El Código Catthulhu:</strong> Trepas a las azoteas más altas y te escurres entre chimeneas mejor que nadie. Si algo ocurre a tu alrededor, lo sabrás.</p>"
+    }
+  },
+  {
+    "_id": "catHistCod000004",
+    "name": "Miaulevi (Hisshissin)",
+    "type": "trasfondo",
+    "img": "systems/cats-of-catthulhu/assets/icons/trasfondo.svg",
+    "system": {
+      "ambientacion": "codigo",
+      "estiloVida": "casero",
+      "tipoRaza": "puraRaza",
+      "arquetipoSugerido": "Gatóbata",
+      "ventaja": "Danza extática del Camino interior con ayuda del catnip.",
+      "usadoSesion": false,
+      "descripcion": "<p><strong>El Código Catthulhu:</strong> Gato del éxtasis que gira según las antiguas enseñanzas de los Hisshissin para mantener los ojos abiertos al Camino interior.</p>"
+    }
+  },
+  {
+    "_id": "catHistCod000005",
+    "name": "Asesino (Hisshissin)",
+    "type": "trasfondo",
+    "img": "systems/cats-of-catthulhu/assets/icons/trasfondo.svg",
+    "system": {
+      "ambientacion": "codigo",
+      "estiloVida": "concurso",
+      "tipoRaza": "mestizo",
+      "arquetipoSugerido": "Gatóbata",
+      "ventaja": "Maestro del Brinco, el Salto y la Muerte desde Arriba.",
+      "usadoSesion": false,
+      "descripcion": "<p><strong>El Código Catthulhu:</strong> Un misterio dentro del misterio, modesto y letal maestro de la Danza de la Muerte que allana el camino a otros Hisshissin.</p>"
+    }
+  },
+  {
+    "_id": "catHistCod000006",
+    "name": "Derviche Giratorio (Hisshissin)",
+    "type": "trasfondo",
+    "img": "systems/cats-of-catthulhu/assets/icons/trasfondo.svg",
+    "system": {
+      "ambientacion": "codigo",
+      "estiloVida": "concurso",
+      "tipoRaza": "puraRaza",
+      "arquetipoSugerido": "Gatóbata",
+      "ventaja": "Su gloriosa danza inspira y abre sendas hacia el Jardín.",
+      "usadoSesion": false,
+      "descripcion": "<p><strong>El Código Catthulhu:</strong> Has refinado la danza del éxtasis para maravillar a otros, creyendo que la danza perfecta abrirá las puertas del Jardín.</p>"
+    }
+  },
+  {
+    "_id": "catHistCod000007",
+    "name": "Buscador (Prrr’orato de Sion)",
+    "type": "trasfondo",
+    "img": "systems/cats-of-catthulhu/assets/icons/trasfondo.svg",
+    "system": {
+      "ambientacion": "codigo",
+      "estiloVida": "salvaje",
+      "tipoRaza": "mestizo",
+      "arquetipoSugerido": "Mimiado",
+      "ventaja": "Conoce escondites callejeros, sobornos y signos Miaurovingios.",
+      "usadoSesion": false,
+      "descripcion": "<p><strong>El Código Catthulhu:</strong> Infantería del Prrr’orato; recorres los callejones buscando Gatitos Perdidos del linaje Miaurovingio y conociendo a todos los amos de las calles.</p>"
+    }
+  },
+  {
+    "_id": "catHistCod000008",
+    "name": "Gatito Perdido (Prrr’orato de Sion)",
+    "type": "trasfondo",
+    "img": "systems/cats-of-catthulhu/assets/icons/trasfondo.svg",
+    "system": {
+      "ambientacion": "codigo",
+      "estiloVida": "salvaje",
+      "tipoRaza": "puraRaza",
+      "arquetipoSugerido": "Mimiado",
+      "ventaja": "Carisma natural irresistible y marcas de estrella en cada pata.",
+      "usadoSesion": false,
+      "descripcion": "<p><strong>El Código Catthulhu:</strong> Un Miaurovingio que aún desconoce su linaje; tu pelo largo y carisma natural atraen a otros gatos hacia ti.</p>"
+    }
+  },
+  {
+    "_id": "catHistCod000009",
+    "name": "Gato de Biblioteca (Prrr’orato de Sion)",
+    "type": "trasfondo",
+    "img": "systems/cats-of-catthulhu/assets/icons/trasfondo.svg",
+    "system": {
+      "ambientacion": "codigo",
+      "estiloVida": "casero",
+      "tipoRaza": "mestizo",
+      "arquetipoSugerido": "Mimiado",
+      "ventaja": "Estudioso genealogista bienvenido por bípedos en bibliotecas.",
+      "usadoSesion": false,
+      "descripcion": "<p><strong>El Código Catthulhu:</strong> Buscas líneas de sangre perdidas y pistas del Platillo; tu carácter abierto te permite moverte con libertad entre libros y bípedos.</p>"
+    }
+  },
+  {
+    "_id": "catHistCod000010",
+    "name": "Miaurovingio en Prácticas (Prrr’orato de Sion)",
+    "type": "trasfondo",
+    "img": "systems/cats-of-catthulhu/assets/icons/trasfondo.svg",
+    "system": {
+      "ambientacion": "codigo",
+      "estiloVida": "casero",
+      "tipoRaza": "puraRaza",
+      "arquetipoSugerido": "Mimiado",
+      "ventaja": "Atrae seguidores fácilmente con su belleza melenuda y linaje.",
+      "usadoSesion": false,
+      "descripcion": "<p><strong>El Código Catthulhu:</strong> Joven Miaurovingio recién descubierto que aprende de los Gatos de Biblioteca antes de emprender la búsqueda del Jardín.</p>"
+    }
+  },
+  {
+    "_id": "catHistCod000011",
+    "name": "Miaulogista (Prrr’orato de Sion)",
+    "type": "trasfondo",
+    "img": "systems/cats-of-catthulhu/assets/icons/trasfondo.svg",
+    "system": {
+      "ambientacion": "codigo",
+      "estiloVida": "concurso",
+      "tipoRaza": "mestizo",
+      "arquetipoSugerido": "Mimiado",
+      "ventaja": "Maestro del Miau manipulador y los acertijos esotéricos Miaurovingios.",
+      "usadoSesion": false,
+      "descripcion": "<p><strong>El Código Catthulhu:</strong> Dominas todos los trucos para manipular bípedos con un simple miau y descifrar los signos antiguos dejados hacia el Jardín.</p>"
+    }
+  },
+  {
+    "_id": "catHistCod000012",
+    "name": "Miaurovingio (Prrr’orato de Sion)",
+    "type": "trasfondo",
+    "img": "systems/cats-of-catthulhu/assets/icons/trasfondo.svg",
+    "system": {
+      "ambientacion": "codigo",
+      "estiloVida": "concurso",
+      "tipoRaza": "puraRaza",
+      "arquetipoSugerido": "Mimiado",
+      "ventaja": "Sangre de reyes antiguos profetizada para beber del Platillo.",
+      "usadoSesion": false,
+      "descripcion": "<p><strong>El Código Catthulhu:</strong> Líder carismático de belleza deslumbrante; en ti vive la sangre profetizada para abrir el Jardín y vencer a la Sierpe.</p>"
+    }
+  },
+  {
+    "_id": "catHistCod000013",
+    "name": "Cazador (Gataballeros Templarios)",
+    "type": "trasfondo",
+    "img": "systems/cats-of-catthulhu/assets/icons/trasfondo.svg",
+    "system": {
+      "ambientacion": "codigo",
+      "estiloVida": "salvaje",
+      "tipoRaza": "mestizo",
+      "arquetipoSugerido": "Gatillo",
+      "ventaja": "Experto proveedor de caza para sustentar a la orden.",
+      "usadoSesion": false,
+      "descripcion": "<p><strong>El Código Catthulhu:</strong> Eres el sostén de los Gataballeros Templarios, trayendo ratones, bichos y pájaros con sabiduría de la caza.</p>"
+    }
+  },
+  {
+    "_id": "catHistCod000014",
+    "name": "Explorador (Gataballeros Templarios)",
+    "type": "trasfondo",
+    "img": "systems/cats-of-catthulhu/assets/icons/trasfondo.svg",
+    "system": {
+      "ambientacion": "codigo",
+      "estiloVida": "salvaje",
+      "tipoRaza": "puraRaza",
+      "arquetipoSugerido": "Gatillo",
+      "ventaja": "Rastrea templos ocultos y vigila ataques de órdenes rivales.",
+      "usadoSesion": false,
+      "descripcion": "<p><strong>El Código Catthulhu:</strong> Vagas buscando templos escondidos de Salomón y vigilando a los Hisshissin para alertar a tu orden ante cualquier peligro.</p>"
+    }
+  },
+  {
+    "_id": "catHistCod000015",
+    "name": "Sargento (Gataballeros Templarios)",
+    "type": "trasfondo",
+    "img": "systems/cats-of-catthulhu/assets/icons/trasfondo.svg",
+    "system": {
+      "ambientacion": "codigo",
+      "estiloVida": "casero",
+      "tipoRaza": "mestizo",
+      "arquetipoSugerido": "Gatillo",
+      "ventaja": "Veterano curtido que organiza y entrena equipos Templarios.",
+      "usadoSesion": false,
+      "descripcion": "<p><strong>El Código Catthulhu:</strong> Comandas Cazadores, Exploradores y Gataballeros luciendo con orgullo las cicatrices de antiguas cruzadas.</p>"
+    }
+  },
+  {
+    "_id": "catHistCod000016",
+    "name": "Gataballero (Gataballeros Templarios)",
+    "type": "trasfondo",
+    "img": "systems/cats-of-catthulhu/assets/icons/trasfondo.svg",
+    "system": {
+      "ambientacion": "codigo",
+      "estiloVida": "casero",
+      "tipoRaza": "puraRaza",
+      "arquetipoSugerido": "Gatillo",
+      "ventaja": "Encarnación estoica de Candelabro; defiende a los débiles con honor.",
+      "usadoSesion": false,
+      "descripcion": "<p><strong>El Código Catthulhu:</strong> Has tomado el estandarte Templario para defender las perlas de sabiduría de Salomón con valor y honradez hasta el último aliento.</p>"
+    }
+  },
+  {
+    "_id": "catHistCod000017",
+    "name": "Maestro Templario (Gataballeros Templarios)",
+    "type": "trasfondo",
+    "img": "systems/cats-of-catthulhu/assets/icons/trasfondo.svg",
+    "system": {
+      "ambientacion": "codigo",
+      "estiloVida": "concurso",
+      "tipoRaza": "mestizo",
+      "arquetipoSugerido": "Gatillo",
+      "ventaja": "Lidera templos y domina la política interna de la orden.",
+      "usadoSesion": false,
+      "descripcion": "<p><strong>El Código Catthulhu:</strong> Has servido años en las catedrales de la orden combinando fuerza, astucia y carisma para guiar a los Gataballeros.</p>"
+    }
+  },
+  {
+    "_id": "catHistCod000018",
+    "name": "Gran Maestro (Gataballeros Templarios)",
+    "type": "trasfondo",
+    "img": "systems/cats-of-catthulhu/assets/icons/trasfondo.svg",
+    "system": {
+      "ambientacion": "codigo",
+      "estiloVida": "concurso",
+      "tipoRaza": "puraRaza",
+      "arquetipoSugerido": "Gatillo",
+      "ventaja": "Uno de los tres iguales que conocen la Verdad de Salomón.",
+      "usadoSesion": false,
+      "descripcion": "<p><strong>El Código Catthulhu:</strong> Lideras toda la Gatábala Templaria tras años de paciencia como Candelabro; conoces el Último Secreto de Salomón.</p>"
+    }
+  },
+  {
+    "_id": "catHistCod000019",
+    "name": "Fuerte (Seguidores de la Gatábala)",
+    "type": "trasfondo",
+    "img": "systems/cats-of-catthulhu/assets/icons/trasfondo.svg",
+    "system": {
+      "ambientacion": "codigo",
+      "estiloVida": "salvaje",
+      "tipoRaza": "mestizo",
+      "arquetipoSugerido": "Profeta Tigre",
+      "ventaja": "Encarna la virtud de la Fortaleza en el Árbol de la Vida.",
+      "usadoSesion": false,
+      "descripcion": "<p><strong>El Código Catthulhu:</strong> Miembro igualitario de los Seguidores de la Gatábala dedicado a dominar el escalón de la Fuerza en la senda hacia el Jardín.</p>"
+    }
+  },
+  {
+    "_id": "catHistCod000020",
+    "name": "Amable (Seguidores de la Gatábala)",
+    "type": "trasfondo",
+    "img": "systems/cats-of-catthulhu/assets/icons/trasfondo.svg",
+    "system": {
+      "ambientacion": "codigo",
+      "estiloVida": "salvaje",
+      "tipoRaza": "puraRaza",
+      "arquetipoSugerido": "Profeta Tigre",
+      "ventaja": "Encarna la virtud de la Amabilidad en el Árbol de la Vida.",
+      "usadoSesion": false,
+      "descripcion": "<p><strong>El Código Catthulhu:</strong> Miembro igualitario de los Seguidores de la Gatábala que cultiva la Amabilidad para comprender las Sefirot y trepar el Árbol de la Vida.</p>"
+    }
+  },
+  {
+    "_id": "catHistCod000021",
+    "name": "Sabio (Seguidores de la Gatábala)",
+    "type": "trasfondo",
+    "img": "systems/cats-of-catthulhu/assets/icons/trasfondo.svg",
+    "system": {
+      "ambientacion": "codigo",
+      "estiloVida": "casero",
+      "tipoRaza": "mestizo",
+      "arquetipoSugerido": "Profeta Tigre",
+      "ventaja": "Encarna la virtud de la Sabiduría en el Árbol de la Vida.",
+      "usadoSesion": false,
+      "descripcion": "<p><strong>El Código Catthulhu:</strong> Estudioso igualitario de la Gatábala centrado en el escalón de la Sabiduría y el ovillo de lana del Keter.</p>"
+    }
+  },
+  {
+    "_id": "catHistCod000022",
+    "name": "Conocedor (Seguidores de la Gatábala)",
+    "type": "trasfondo",
+    "img": "systems/cats-of-catthulhu/assets/icons/trasfondo.svg",
+    "system": {
+      "ambientacion": "codigo",
+      "estiloVida": "casero",
+      "tipoRaza": "puraRaza",
+      "arquetipoSugerido": "Profeta Tigre",
+      "ventaja": "Encarna la virtud del Conocimiento en el Árbol de la Vida.",
+      "usadoSesion": false,
+      "descripcion": "<p><strong>El Código Catthulhu:</strong> Buscador igualitario de la Gatábala que estudia las pistas dejadas en los textos sagrados para escalar el Árbol de la Vida.</p>"
+    }
+  },
+  {
+    "_id": "catHistCod000023",
+    "name": "Victorioso (Seguidores de la Gatábala)",
+    "type": "trasfondo",
+    "img": "systems/cats-of-catthulhu/assets/icons/trasfondo.svg",
+    "system": {
+      "ambientacion": "codigo",
+      "estiloVida": "concurso",
+      "tipoRaza": "mestizo",
+      "arquetipoSugerido": "Profeta Tigre",
+      "ventaja": "Encarna la virtud de la Victoria en el Árbol de la Vida.",
+      "usadoSesion": false,
+      "descripcion": "<p><strong>El Código Catthulhu:</strong> Miembro igualitario de los Seguidores de la Gatábala enfocado en la Victoria espiritual para alcanzar la corona del Árbol.</p>"
+    }
+  },
+  {
+    "_id": "catHistCod000024",
+    "name": "Majestuoso (Seguidores de la Gatábala)",
+    "type": "trasfondo",
+    "img": "systems/cats-of-catthulhu/assets/icons/trasfondo.svg",
+    "system": {
+      "ambientacion": "codigo",
+      "estiloVida": "concurso",
+      "tipoRaza": "puraRaza",
+      "arquetipoSugerido": "Profeta Tigre",
+      "ventaja": "Encarna la virtud de la Majestad en el Árbol de la Vida.",
+      "usadoSesion": false,
+      "descripcion": "<p><strong>El Código Catthulhu:</strong> Miembro igualitario de los Seguidores de la Gatábala que domina la Majestad en su ascenso hacia el Jardín.</p>"
+    }
+  },
+  {
+    "_id": "catHistCod000025",
+    "name": "Miaufito (Ovillo Dorado)",
+    "type": "trasfondo",
+    "img": "systems/cats-of-catthulhu/assets/icons/trasfondo.svg",
+    "system": {
+      "ambientacion": "codigo",
+      "estiloVida": "salvaje",
+      "tipoRaza": "mestizo",
+      "arquetipoSugerido": "Bipedólogo",
+      "ventaja": "Distingue verdadera magia hermética de charlatanería humana.",
+      "usadoSesion": false,
+      "descripcion": "<p><strong>El Código Catthulhu:</strong> Iniciado enviado a las calles para observar hábitos bípedos y rastrear rituales herméticos genuinos.</p>"
+    }
+  },
+  {
+    "_id": "catHistCod000026",
+    "name": "Seguidor del Gato Negro (Ovillo Dorado)",
+    "type": "trasfondo",
+    "img": "systems/cats-of-catthulhu/assets/icons/trasfondo.svg",
+    "system": {
+      "ambientacion": "codigo",
+      "estiloVida": "salvaje",
+      "tipoRaza": "puraRaza",
+      "arquetipoSugerido": "Bipedólogo",
+      "ventaja": "Sigue los ritos antiguos y la leyenda del legendario Gato Negro.",
+      "usadoSesion": false,
+      "descripcion": "<p><strong>El Código Catthulhu:</strong> Sigues el camino del Gato Negro expulsado del Jardín, buscando hallarlo o reencarnar su sabiduría.</p>"
+    }
+  },
+  {
+    "_id": "catHistCod000027",
+    "name": "Adepto (Ovillo Dorado)",
+    "type": "trasfondo",
+    "img": "systems/cats-of-catthulhu/assets/icons/trasfondo.svg",
+    "system": {
+      "ambientacion": "codigo",
+      "estiloVida": "casero",
+      "tipoRaza": "mestizo",
+      "arquetipoSugerido": "Bipedólogo",
+      "ventaja": "Iniciado en el segundo círculo y conocedor de su primer ritual hermético.",
+      "usadoSesion": false,
+      "descripcion": "<p><strong>El Código Catthulhu:</strong> Pasas el día estudiando rituales herméticos del Ovillo Dorado mientras sueñas con estirarte al sol.</p>"
+    }
+  },
+  {
+    "_id": "catHistCod000028",
+    "name": "Compañero del Gato Negro (Ovillo Dorado)",
+    "type": "trasfondo",
+    "img": "systems/cats-of-catthulhu/assets/icons/trasfondo.svg",
+    "system": {
+      "ambientacion": "codigo",
+      "estiloVida": "casero",
+      "tipoRaza": "puraRaza",
+      "arquetipoSugerido": "Bipedólogo",
+      "ventaja": "Conoce al dedillo las manías de su bípedo aprendiz de magia.",
+      "usadoSesion": false,
+      "descripcion": "<p><strong>El Código Catthulhu:</strong> Entrenas junto a un bípedo con potencial mágico para ayudarle en sus estudios y convertirte algún día en su Familiar.</p>"
+    }
+  },
+  {
+    "_id": "catHistCod000029",
+    "name": "Magus (Ovillo Dorado)",
+    "type": "trasfondo",
+    "img": "systems/cats-of-catthulhu/assets/icons/trasfondo.svg",
+    "system": {
+      "ambientacion": "codigo",
+      "estiloVida": "concurso",
+      "tipoRaza": "mestizo",
+      "arquetipoSugerido": "Bipedólogo",
+      "ventaja": "Domina todos los rituales herméticos que una mente felina soporta.",
+      "usadoSesion": false,
+      "descripcion": "<p><strong>El Código Catthulhu:</strong> Maestro del Ovillo Dorado; conoces los ritos secretos capaces de derrotar a la Sierpe si logras llegar al Jardín.</p>"
+    }
+  },
+  {
+    "_id": "catHistCod000030",
+    "name": "Familiar del Gato Negro (Ovillo Dorado)",
+    "type": "trasfondo",
+    "img": "systems/cats-of-catthulhu/assets/icons/trasfondo.svg",
+    "system": {
+      "ambientacion": "codigo",
+      "estiloVida": "concurso",
+      "tipoRaza": "puraRaza",
+      "arquetipoSugerido": "Bipedólogo",
+      "ventaja": "Vínculo telepático directo con la mente de su bruja o mago humano.",
+      "usadoSesion": false,
+      "descripcion": "<p><strong>El Código Catthulhu:</strong> Bendecido con un vínculo mágico: puedes hablar directamente dentro de la mente de tu humano y te entenderá.</p>"
+    }
+  },
+  {
+    "_id": "catHistCod000031",
+    "name": "Discordiano (Principia Disgatia)",
+    "type": "trasfondo",
+    "img": "systems/cats-of-catthulhu/assets/icons/trasfondo.svg",
+    "system": {
+      "ambientacion": "codigo",
+      "estiloVida": "cualquiera",
+      "tipoRaza": "cualquiera",
+      "arquetipoSugerido": "",
+      "ventaja": "Libre de arquetipos y sociedades; abraza el caos ingenioso de Eris.",
+      "usadoSesion": false,
+      "descripcion": "<p><strong>El Código Catthulhu:</strong> Seguidor del Principia Disgatia y de la diosa Eris. No perteneces a ninguna sociedad: encarna lo que significa ser un gato (o no) y quizá encuentres la manzana dorada de «Kallisti».</p>"
     }
   }
 ]

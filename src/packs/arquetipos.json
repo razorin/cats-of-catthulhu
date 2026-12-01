@@ -5,6 +5,7 @@
     "type": "arquetipo",
     "img": "systems/cats-of-catthulhu/assets/icons/arquetipo-bipedologo.svg",
     "system": {
+      "ambientacion": "nekonomicon",
       "clave": "bipedologo",
       "apodo": "Toqueteador",
       "siempre": "Siempre se da cuenta de lo que trama un humano.",
@@ -23,6 +24,7 @@
     "type": "arquetipo",
     "img": "systems/cats-of-catthulhu/assets/icons/arquetipo-gatillo.svg",
     "system": {
+      "ambientacion": "nekonomicon",
       "clave": "gatillo",
       "apodo": "Luchador de callejón",
       "siempre": "Puede evaluar siempre una amenaza física. Obtiene un éxito automático en Gateríos cuando es GATET.",
@@ -41,6 +43,7 @@
     "type": "arquetipo",
     "img": "systems/cats-of-catthulhu/assets/icons/arquetipo-gatobata.svg",
     "system": {
+      "ambientacion": "nekonomicon",
       "clave": "gatobata",
       "apodo": "Acróbata felino",
       "siempre": "Siempre actúa el primero (en Gateríos, huidas, emboscadas y la regla de la Siguiente cosa). No sufre emboscadas normales.",
@@ -59,6 +62,7 @@
     "type": "arquetipo",
     "img": "systems/cats-of-catthulhu/assets/icons/arquetipo-mimiado.svg",
     "system": {
+      "ambientacion": "nekonomicon",
       "clave": "mimiado",
       "apodo": "Pelusa encantadora",
       "siempre": "Siempre llama la atención. Consigue caricias humanas automáticamente para la Cura por caricias.",
@@ -77,6 +81,7 @@
     "type": "arquetipo",
     "img": "systems/cats-of-catthulhu/assets/icons/arquetipo-profeta.svg",
     "system": {
+      "ambientacion": "nekonomicon",
       "clave": "profetaTigre",
       "apodo": "Caminante del Sueño",
       "siempre": "Siempre se huele cuando algo no anda bien. Sensible a vibraciones cósmicas, visiones en el Sueño e Influenciar humanos.",
@@ -87,6 +92,538 @@
       "cariciasAuto": false,
       "sensibleSueno": true,
       "descripcion": "<p>Todos los gatos saben que son tigres disfrazados. Si perros y humanos han elegido dejarse engañar por el tamaño, más fácil para los gatos salirse con la suya. Un Profeta Tigre posee una conexión especial con el poderoso linaje salvaje de los gatos. Este felino duerme un montón, incluso más que el resto de los gatos. Y, en sueños, encuentra respuestas. Una vez despierto, su extenso conocimiento sobre el Verdadero Camino del Tigre sirve de ayuda a otros gatos.</p>"
+    }
+  },
+  {
+    "_id": "catArchDog000001",
+    "name": "Perro Guardián",
+    "type": "arquetipo",
+    "img": "systems/cats-of-catthulhu/assets/icons/perro.svg",
+    "system": {
+      "ambientacion": "perros",
+      "clave": "perroGuardian",
+      "apodo": "Protector territorial",
+      "siempre": "Siempre percibe intrusos y protege con ferocidad su territorio y a los suyos. Obtiene éxito automático en Gateríos como GATET.",
+      "conFacilidad": "Dejar atrás a un humano.\nSaltar una valla pequeña.\nIntimidar con su gruñido.\nOler intrusos.",
+      "conSuerte": "Mantener la calma tras detectar a un intruso.\nDetener su ataque rápidamente.\nOrientarse en territorio desconocido.\nSer diplomático con otros perros.",
+      "actuaPrimero": false,
+      "exitoGaterio": true,
+      "cariciasAuto": false,
+      "sensibleSueno": false,
+      "descripcion": "<p>Fuerte, vigilante y valiente, el <strong>Perro Guardián</strong> vive para defender su hogar, su manada y a sus humanos. Su gruñido basta para detener a la mayoría de amenazas físicas, aunque a veces le cuesta frenar su propio ímpetu protector.</p>"
+    }
+  },
+  {
+    "_id": "catArchDog000002",
+    "name": "Achucho",
+    "type": "arquetipo",
+    "img": "systems/cats-of-catthulhu/assets/icons/perro.svg",
+    "system": {
+      "ambientacion": "perros",
+      "clave": "achucho",
+      "apodo": "Encanto canino",
+      "siempre": "Siempre despierta ternura y simpatía; consigue mimos y ayuda de humanos y perros con facilidad.",
+      "conFacilidad": "Conseguir ayuda de humanos y otros canes.\nPedir comida.\nMeterse en una habitación sin ser visto.\nSer diplomático con otros perros.",
+      "conSuerte": "Intimidar a otro perro.\nLadrar o aullar amenazante.\nDejar atrás a un perro atlético en carrera.\nBuscar comida en las calles.",
+      "actuaPrimero": false,
+      "exitoGaterio": false,
+      "cariciasAuto": true,
+      "sensibleSueno": false,
+      "descripcion": "<p>Zalamero, sociable y maestro en poner ojitos tiernos, el <strong>Achucho</strong> suaviza tensiones dentro de la manada y se gana a los humanos con un meneo de cola.</p>"
+    }
+  },
+  {
+    "_id": "catArchDog000003",
+    "name": "Mejor Amigo",
+    "type": "arquetipo",
+    "img": "systems/cats-of-catthulhu/assets/icons/perro.svg",
+    "system": {
+      "ambientacion": "perros",
+      "clave": "mejorAmigo",
+      "apodo": "Lealtad inquebrantable",
+      "siempre": "Siempre entiende a su humano y se mantiene valiente para proteger a sus compañeros.",
+      "conFacilidad": "Memorizar amenazas potenciales.\nConvencer a su compañero de que está en peligro.\nRescatar a un cachorrito atrapado.\nAbrir puertas.\nSer valiente frente al peligro.",
+      "conSuerte": "Abandonar a su mejor amigo.\nIgnorar amenazas potenciales.\nExcusar un mal comportamiento.\nInterpretar las intenciones de los perros callejeros.",
+      "actuaPrimero": false,
+      "exitoGaterio": false,
+      "cariciasAuto": false,
+      "sensibleSueno": false,
+      "descripcion": "<p>Encarnación viva de la <em>Gran Promesa de Chuch’Thra</em>, el <strong>Mejor Amigo</strong> vigila incansablemente a su compañero humano, aprende trucos, abre puertas y nunca deja atrás a un amigo en apuros.</p>"
+    }
+  },
+  {
+    "_id": "catArchDog000004",
+    "name": "Corazón Salvaje",
+    "type": "arquetipo",
+    "img": "systems/cats-of-catthulhu/assets/icons/perro.svg",
+    "system": {
+      "ambientacion": "perros",
+      "clave": "corazonSalvaje",
+      "apodo": "Místico y veloz",
+      "siempre": "Sensible al mundo invisible, los sueños y los susurros de Chuch’Thra; veloz e indomable en campo abierto.",
+      "conFacilidad": "Recordar conocimientos ocultos escuchados de pasada.\nSaltar vallas y repisas.\nCorrer muy rápido durante largos periodos.\nSobrevivir en la naturaleza.",
+      "conSuerte": "Resistir la tentación de tomar caminos peligrosos.\nQuedarse quieto durante largos periodos.\nColarse en un patio sin ser visto.\nConvencer a otros de sus propios talentos.",
+      "actuaPrimero": true,
+      "exitoGaterio": false,
+      "cariciasAuto": false,
+      "sensibleSueno": true,
+      "descripcion": "<p>El <strong>Corazón Salvaje</strong> conserva la chispa mística de los lobos ancestrales y actúa como sacerdote o vidente natural de la manada, recibiendo presagios en sueños sobre peligros sobrenaturales.</p>"
+    }
+  },
+  {
+    "_id": "catArchDog000005",
+    "name": "Perrigrí",
+    "type": "arquetipo",
+    "img": "systems/cats-of-catthulhu/assets/icons/perro.svg",
+    "system": {
+      "ambientacion": "perros",
+      "clave": "perrigri",
+      "apodo": "Aristócrata de concurso",
+      "siempre": "Solo para Pura Raza (nunca Chuchos). Irradia dignidad y prestigio ante humanos y perros.",
+      "conFacilidad": "Ganarse el respeto de humanos y otros perros.\nMantenerse digno bajo presión.\nSer un bien preciado para otros humanos.\nHacer amistad con los niños.",
+      "conSuerte": "Enfrentarse a perros callejeros.\nEvitar las enfermedades.\nCorrer durante largo rato (problemas en las articulaciones).\nEscapar de sus posesivos dueños.",
+      "actuaPrimero": false,
+      "exitoGaterio": false,
+      "cariciasAuto": true,
+      "sensibleSueno": false,
+      "descripcion": "<p>Criado entre premios, cepillados y mansiones, el <strong>Perrigrí</strong> impone respeto automático por su linaje (exclusivo de perros de <em>Pura raza</em>), aunque sufre en peleas callejeras y largas carreras.</p>"
+    }
+  },
+  {
+    "_id": "catArchFur000001",
+    "name": "Acróbata (Furia)",
+    "type": "arquetipo",
+    "img": "systems/cats-of-catthulhu/assets/icons/furia.svg",
+    "system": {
+      "ambientacion": "furia",
+      "clave": "acrobata",
+      "apodo": "Gato alado de la corte",
+      "siempre": "Posee alas (emplumadas, mariposa, libélula o murciélago) y actúa siempre el primero. Maestro del vuelo corto, remonte, crucero y picado.",
+      "conFacilidad": "Vuelo ágil entre galerías y salones.\nCaer en picado o remontar corrientes térmicas.\nEscabullirse y realizar proezas acrobáticas.\nServir como mensajero o explorador aéreo.",
+      "conSuerte": "Combatir en interiores cerrados sin espacio.\nVolar en mitad de una tormenta.\nMantener la compostura en aburridos protocolos.",
+      "actuaPrimero": true,
+      "exitoGaterio": false,
+      "cariciasAuto": false,
+      "sensibleSueno": false,
+      "descripcion": "<p>El <strong>Acróbata</strong> de Furia surca los cielos con alas propias. Prefiere capotes cortos y máscaras aerodinámicas (o gafas de cristal si sirve en la División Aérea). En Disputas de Estatus actúa primero que cualquier gato sin alas.</p>"
+    }
+  },
+  {
+    "_id": "catArchFur000002",
+    "name": "Changeling",
+    "type": "arquetipo",
+    "img": "systems/cats-of-catthulhu/assets/icons/furia.svg",
+    "system": {
+      "ambientacion": "furia",
+      "clave": "changeling",
+      "apodo": "Caminante de los Mundos",
+      "siempre": "Octavo Sentido: percibe grietas dimensionales, Lugares blandos, Puertas y Tomos rituales. Puede caminar entre Furia y el mundo mortal.",
+      "conFacilidad": "Detectar Lugares blandos y Puertas entre mundos.\nPercibir magia oculta y presencias de otros planos.\nOrientarse en reinos ajenos.\nCruzar solo por un Lugar blando.",
+      "conSuerte": "Llevar compañeros a través de un Lugar blando (cuesta Chuches o heridas).\nNegociar con un Demonio de la Puerta.\nRecordar todos los matices del protocolo cortesano.",
+      "actuaPrimero": false,
+      "exitoGaterio": false,
+      "cariciasAuto": false,
+      "sensibleSueno": true,
+      "descripcion": "<p>Nacido entre dos realidades, el <strong>Changeling</strong> suele portar una <em>filacteria</em> de su mundo de origen. Es el único capaz de hallar y cruzar <em>Lugares blandos</em> sin recurrir a los lentos Rituales de la Puerta de un Hechicero.</p>"
+    }
+  },
+  {
+    "_id": "catArchFur000003",
+    "name": "Cortesano",
+    "type": "arquetipo",
+    "img": "systems/cats-of-catthulhu/assets/icons/furia.svg",
+    "system": {
+      "ambientacion": "furia",
+      "clave": "cortesano",
+      "apodo": "Maestro del juego social",
+      "siempre": "Adepto del juego social: 1 vez por sesión puede actuar como GATET en la especialidad de otro arquetipo mundano. Experto en Favores, moda y etiqueta.",
+      "conFacilidad": "Intercambiar favores y rumores en palacio.\nImpresionar a Superiores y sortear insultos.\nIdentificar linajes, modas y alianzas.\nDetectar intenciones ocultas en una conversación.",
+      "conSuerte": "Sobrevivir en la campiña sin parafernalia.\nSostener un duelo físico prolongado.\nDescifrar un tomo arcano.",
+      "actuaPrimero": false,
+      "exitoGaterio": false,
+      "cariciasAuto": true,
+      "sensibleSueno": false,
+      "descripcion": "<p>El alma de las cortes Seelie y Unseelie. El <strong>Cortesano</strong> brilla con varias máscaras y capas impecables, comercia con <em>Favores</em> y conoce el momento exacto para elevar o hundir la Fama de un rival.</p>"
+    }
+  },
+  {
+    "_id": "catArchFur000004",
+    "name": "Caballero",
+    "type": "arquetipo",
+    "img": "systems/cats-of-catthulhu/assets/icons/furia.svg",
+    "system": {
+      "ambientacion": "furia",
+      "clave": "caballero",
+      "apodo": "Gato de armas de la Reina",
+      "siempre": "Obtiene éxito automático en Gateríos y duelos. Acumula Experiencia en Batalla (Inferior → Igual → Superior) y Heridas carismáticas.",
+      "conFacilidad": "Combatir en duelos y Gateríos con armas militares.\nLiderar tropas de Infantería, Caballería o Aérea.\nEvaluar amenazas tácticas y emboscadas.\nIntimidar a guardias Nulos.",
+      "conSuerte": "Navegar intrigas sutiles sin ofender a un Superior.\nContener una maldición de Glamour.\nOcultar sus cicatrices o su orgullo marcial.",
+      "actuaPrimero": false,
+      "exitoGaterio": true,
+      "cariciasAuto": false,
+      "sensibleSueno": false,
+      "descripcion": "<p>Sirve en los Tres Ejércitos de la Reina (Coraza, Brazorrecio o Aguijón), luce medallas y trofeos de honor y respeta el protocolo de rescates con Nominarios derrotados.</p>"
+    }
+  },
+  {
+    "_id": "catArchFur000005",
+    "name": "Hechicero",
+    "type": "arquetipo",
+    "img": "systems/cats-of-catthulhu/assets/icons/glamour.svg",
+    "system": {
+      "ambientacion": "furia",
+      "clave": "hechicero",
+      "apodo": "Tejedor del Glamour",
+      "siempre": "Conocimiento Arcano (1/sesión reconoce automáticamente cualquier glifo, aura o reliquia) y Maestría Arcana (1/sesión gasta 1 Chuche + Difícil). Empieza con Tornafortuna y Tirar del mantel o Enredamentes.",
+      "conFacilidad": "Lanzar Invocaciones y preparar Rituales con Trocitos.\nDescifrar Tomos rituales y dirigir Aquelarres.\nReconocer energías arcanas y residuos de Glamour.",
+      "conSuerte": "Improvisar una invocación nueva sobre la marcha.\nLeer un ritual apresuradamente desde un libro (Extremo).\nMantener un aspecto pulcro y sociable ante la corte.",
+      "actuaPrimero": false,
+      "exitoGaterio": false,
+      "cariciasAuto": false,
+      "sensibleSueno": true,
+      "descripcion": "<p>Temido y envidiado a partes iguales, el <strong>Hechicero</strong> acumula alambiques, Trocitos y grimorios prohibidos. Domina el <em>Glamour</em> (Invocaciones instantáneas, Rituales duraderos y Tomos de un solo uso).</p>"
+    }
+  },
+  {
+    "_id": "catArchLam000001",
+    "name": "Golfo",
+    "type": "arquetipo",
+    "img": "systems/cats-of-catthulhu/assets/icons/arquetipo-gatobata.svg",
+    "system": {
+      "ambientacion": "lamparas",
+      "clave": "golfo",
+      "apodo": "Pícaro callejero victoriano",
+      "siempre": "Experto en moverse entre la multitud industrial y meterse en los mejores líos con descaro encantador.",
+      "conFacilidad": "Moverse por la ciudad y fundirse con la muchedumbre.\nDistraer a un humano.\nColarse a través de puertas y vallas.\nAndar por una cornisa.",
+      "conSuerte": "Robar un bolso o una cartera.\nMoverse por carreteras comarcales.\nDistraer a un grupo entero.\nEncontrar un escondite o esquivar vehículos en movimiento.",
+      "actuaPrimero": true,
+      "exitoGaterio": false,
+      "cariciasAuto": false,
+      "sensibleSueno": false,
+      "descripcion": "<p>Arquetipo de <em>Lámparas de gas y cajas de engranajes</em>. Desaliñado pero irresistiblemente simpático, el <strong>Golfo</strong> domina los callejones iluminados a gas y vacía bolsillos distraídos.</p>"
+    }
+  },
+  {
+    "_id": "catArchLam000002",
+    "name": "Artificiero",
+    "type": "arquetipo",
+    "img": "systems/cats-of-catthulhu/assets/icons/arquetipo-bipedologo.svg",
+    "system": {
+      "ambientacion": "lamparas",
+      "clave": "artificiero",
+      "apodo": "Polidáctilo mecánico",
+      "siempre": "Muchos cuentan con dedos extra en sus patas; sabe encender, explorar y manipular maquinaria industrial.",
+      "conFacilidad": "Apretar un botón o pulsar un interruptor.\nEscalar equipamientos y máquinas.\nDistinguir combustibles por el olor.\nDeducir cómo encender una máquina.",
+      "conSuerte": "Distinguir las letras de los dibujos.\nAccionar una palanca o abrir una puerta.\nIdentificar el uso de una pieza de maquinaria.\nDeducir cómo apagar un aparato.",
+      "actuaPrimero": false,
+      "exitoGaterio": false,
+      "cariciasAuto": false,
+      "sensibleSueno": false,
+      "descripcion": "<p>Arquetipo de <em>Lámparas de gas y cajas de engranajes</em>. El mejor compañero para adentrarse en fábricas textiles, calderas y talleres llenos de engranajes y vapor.</p>"
+    }
+  },
+  {
+    "_id": "catArchLam000003",
+    "name": "Ratonero",
+    "type": "arquetipo",
+    "img": "systems/cats-of-catthulhu/assets/icons/arquetipo-gatillo.svg",
+    "system": {
+      "ambientacion": "lamparas",
+      "clave": "ratonero",
+      "apodo": "Cazador y gourmet urbano",
+      "siempre": "Siempre hambriento, infalible cazador de alimañas y rastreador de olores por restaurantes y callejones.",
+      "conFacilidad": "Cazar animales pequeños y encontrar comida básica.\nPerseguir a un perro.\nLocalizar animales por su olor.\nEncontrar buena cobertura.",
+      "conSuerte": "Atrapar un animal más grande.\nEncontrar comidas raras.\nPerseguir o localizar humanos por su olor.\nEsconderse a plena vista.",
+      "actuaPrimero": false,
+      "exitoGaterio": false,
+      "cariciasAuto": false,
+      "sensibleSueno": false,
+      "descripcion": "<p>Arquetipo de <em>Lámparas de gas y cajas de engranajes</em>. Cazador por necesidad y amante de la buena cocina, recorre los callejones tras los restaurantes y acecha a las ratas bajo las farolas.</p>"
+    }
+  },
+  {
+    "_id": "catArchLam000004",
+    "name": "Diletante",
+    "type": "arquetipo",
+    "img": "systems/cats-of-catthulhu/assets/icons/arquetipo-mimiado.svg",
+    "system": {
+      "ambientacion": "lamparas",
+      "clave": "diletante",
+      "apodo": "Erudito de salón",
+      "siempre": "Experto en cultura, artes y lujos humanos; consigue atenciones y manjares sin levantar una pata.",
+      "conFacilidad": "Conseguir comida de un humano y llamar su atención.\nReconocer bocados exquisitos.\nIdentificar objetos humanos.\nDistinguir humanos por el sonido.",
+      "conSuerte": "Pedir ayuda a un perro.\nEntender el uso de las máquinas humanas.\nRecordar el aroma de un humano.\nReconfortar a un humano.",
+      "actuaPrimero": false,
+      "exitoGaterio": false,
+      "cariciasAuto": true,
+      "sensibleSueno": false,
+      "descripcion": "<p>Arquetipo de <em>Lámparas de gas y cajas de engranajes</em>. Lo ha visto todo desde un bolso de terciopelo: inteligente, exigente y gran conocedor de las costumbres de la alta sociedad.</p>"
+    }
+  },
+  {
+    "_id": "catArchLam000005",
+    "name": "Suertudo",
+    "type": "arquetipo",
+    "img": "systems/cats-of-catthulhu/assets/icons/arquetipo-profeta.svg",
+    "system": {
+      "ambientacion": "lamparas",
+      "clave": "suertudo",
+      "apodo": "Favorito de la Fortuna",
+      "siempre": "La diosa Fortuna le sonríe: siempre intuye la salida más cercana y el camino correcto incluso bajo tierra.",
+      "conFacilidad": "Pasar al lado de un humano sin ser visto.\nAdivinar la dirección incluso bajo tierra.\nEncontrar la ventana o puerta más cercana.\nOír cuando alguien se acerca o mantener el equilibrio en una viga.",
+      "conSuerte": "Predecir cuándo va a caer algo.\nEsquivar objetos en movimiento.\nEntender un juego.",
+      "actuaPrimero": true,
+      "exitoGaterio": false,
+      "cariciasAuto": false,
+      "sensibleSueno": false,
+      "descripcion": "<p>Arquetipo de <em>Lámparas de gas y cajas de engranajes</em>. Parece tener más de siete vidas; la moneda siempre cae del lado que eligió.</p>"
+    }
+  },
+  {
+    "_id": "catArchLam000006",
+    "name": "Matón",
+    "type": "arquetipo",
+    "img": "systems/cats-of-catthulhu/assets/icons/arquetipo-gatillo.svg",
+    "system": {
+      "ambientacion": "lamparas",
+      "clave": "maton",
+      "apodo": "Músculo leal del barrio",
+      "siempre": "Grande, fornido y lleno de cicatrices; reparte mucho más de lo que recibe. Éxito automático en Gateríos como GATET.",
+      "conFacilidad": "Propinar un ataque sorpresa.\nForcejear con un perro.\nAsustar a otros gatos.\nRomper una cuerda con los dientes o desgarrar materiales blandos.",
+      "conSuerte": "Asustar a un humano.\nVencer a un perro en una pelea.\nDerribar un objeto pesado.\nRomper un alambre con los dientes.",
+      "actuaPrimero": false,
+      "exitoGaterio": true,
+      "cariciasAuto": false,
+      "sensibleSueno": false,
+      "descripcion": "<p>Arquetipo de <em>Lámparas de gas y cajas de engranajes</em>. Puro músculo callejero, pero sumamente leal y amable con los amigos a los que decide proteger.</p>"
+    }
+  },
+  {
+    "_id": "catArchLam000007",
+    "name": "Enterado",
+    "type": "arquetipo",
+    "img": "systems/cats-of-catthulhu/assets/icons/arquetipo-profeta.svg",
+    "system": {
+      "ambientacion": "lamparas",
+      "clave": "enterado",
+      "apodo": "Espía de los cotilleos",
+      "siempre": "Aguza el oído mejor que nadie; interpreta el ánimo humano y convierte cada susurro en información útil.",
+      "conFacilidad": "Reconocer imágenes.\nEntender el ánimo en las palabras de un humano.\nOír susurros.\nEncontrar la fuente de un sonido.",
+      "conSuerte": "Mantenerse despierto durante largos periodos.\nComunicar sus necesidades básicas a un humano.\nConfundir a un perro.\nRastrear a un humano por su olor.",
+      "actuaPrimero": false,
+      "exitoGaterio": false,
+      "cariciasAuto": false,
+      "sensibleSueno": true,
+      "descripcion": "<p>Arquetipo de <em>Lámparas de gas y cajas de engranajes</em>. Nadie cierra el pico delante de un gatito, y el <strong>Enterado</strong> transforma los secretos humanos en noticias para toda la colonia.</p>"
+    }
+  },
+  {
+    "_id": "catArchLam000008",
+    "name": "Cerebrito",
+    "type": "arquetipo",
+    "img": "systems/cats-of-catthulhu/assets/icons/arquetipo-bipedologo.svg",
+    "system": {
+      "ambientacion": "lamparas",
+      "clave": "cerebrito",
+      "apodo": "Sanador excéntrico",
+      "siempre": "Brillante científico y sanador poco ortodoxo: calma gatos, identifica heridas y encuentra remedios donde nadie mira.",
+      "conFacilidad": "Calmar a un gato.\nEncontrar agua limpia.\nLamer e identificar heridas.\nEncontrar un espacio seguro donde esconderse.",
+      "conSuerte": "Contener la sangre de una herida.\nCalmar a un perro.\nEncontrar a un veterinario.\nConseguir ayuda de un humano.",
+      "actuaPrimero": false,
+      "exitoGaterio": false,
+      "cariciasAuto": false,
+      "sensibleSueno": false,
+      "descripcion": "<p>Arquetipo de <em>Lámparas de gas y cajas de engranajes</em>. Capaz de arreglar desde una cola partida hasta un resfriado con métodos tan excéntricos como efectivos.</p>"
+    }
+  },
+  {
+    "_id": "catArchBig000001",
+    "name": "Tigre (Gato Grande)",
+    "type": "arquetipo",
+    "img": "systems/cats-of-catthulhu/assets/icons/arquetipo-profeta.svg",
+    "system": {
+      "ambientacion": "gatosGrandes",
+      "clave": "gatoGrande",
+      "apodo": "Mortífero · Muy grande (130–360 kg)",
+      "siempre": "Especie salvaje (Las junglas de la India). Rasgo destacado: Mortífero. Arquetipo típico: Gatillo.",
+      "conFacilidad": "Aprovechar su rasgo natural (Mortífero).\nCazar y sobrevivir en su hábitat (Las junglas de la India).\nImponer su tamaño (Muy grande (130–360 kg)) frente a amenazas menores.",
+      "conSuerte": "Cooperar con felinos de otras especies.\nTratar con humanos sin despertar pánico ni cazadores.\nEsconderse en entornos urbanos.",
+      "actuaPrimero": false,
+      "exitoGaterio": true,
+      "cariciasAuto": false,
+      "sensibleSueno": false,
+      "descripcion": "<p>Especie jugable de <strong>Gatos Grandes</strong> (Libro III, págs. 85–86). <strong>Tamaño:</strong> Muy grande (130–360 kg). <strong>Hábitat:</strong> Las junglas de la India. <strong>Rasgo:</strong> Mortífero. <strong>Arquetipo típico:</strong> Gatillo.</p><p><em>Nota:</em> Las panteras son jaguares o leopardos melánicos de sigilo extraordinario; una rara pantera albina suele estar marcada por los dioses como Profeta Tigre.</p>"
+    }
+  },
+  {
+    "_id": "catArchBig000002",
+    "name": "León (Gato Grande)",
+    "type": "arquetipo",
+    "img": "systems/cats-of-catthulhu/assets/icons/arquetipo-profeta.svg",
+    "system": {
+      "ambientacion": "gatosGrandes",
+      "clave": "gatoGrande",
+      "apodo": "Fuerte · Muy grande (113–220 kg)",
+      "siempre": "Especie salvaje (La sabana africana). Rasgo destacado: Fuerte. Arquetipo típico: Hembras: Gatillo · Machos: Mimiado.",
+      "conFacilidad": "Aprovechar su rasgo natural (Fuerte).\nCazar y sobrevivir en su hábitat (La sabana africana).\nImponer su tamaño (Muy grande (113–220 kg)) frente a amenazas menores.",
+      "conSuerte": "Cooperar con felinos de otras especies.\nTratar con humanos sin despertar pánico ni cazadores.\nEsconderse en entornos urbanos.",
+      "actuaPrimero": false,
+      "exitoGaterio": true,
+      "cariciasAuto": false,
+      "sensibleSueno": false,
+      "descripcion": "<p>Especie jugable de <strong>Gatos Grandes</strong> (Libro III, págs. 85–86). <strong>Tamaño:</strong> Muy grande (113–220 kg). <strong>Hábitat:</strong> La sabana africana. <strong>Rasgo:</strong> Fuerte. <strong>Arquetipo típico:</strong> Hembras: Gatillo · Machos: Mimiado.</p><p><em>Nota:</em> Las panteras son jaguares o leopardos melánicos de sigilo extraordinario; una rara pantera albina suele estar marcada por los dioses como Profeta Tigre.</p>"
+    }
+  },
+  {
+    "_id": "catArchBig000003",
+    "name": "Jaguar (Gato Grande)",
+    "type": "arquetipo",
+    "img": "systems/cats-of-catthulhu/assets/icons/arquetipo-profeta.svg",
+    "system": {
+      "ambientacion": "gatosGrandes",
+      "clave": "gatoGrande",
+      "apodo": "Cazador (las panteras negras destacan en sigilo nocturno) · Grande (90–130 kg)",
+      "siempre": "Especie salvaje (América Central y del Sur). Rasgo destacado: Cazador (las panteras negras destacan en sigilo nocturno). Arquetipo típico: Gatillo.",
+      "conFacilidad": "Aprovechar su rasgo natural (Cazador (las panteras negras destacan en sigilo nocturno)).\nCazar y sobrevivir en su hábitat (América Central y del Sur).\nImponer su tamaño (Grande (90–130 kg)) frente a amenazas menores.",
+      "conSuerte": "Cooperar con felinos de otras especies.\nTratar con humanos sin despertar pánico ni cazadores.\nEsconderse en entornos urbanos.",
+      "actuaPrimero": false,
+      "exitoGaterio": true,
+      "cariciasAuto": false,
+      "sensibleSueno": false,
+      "descripcion": "<p>Especie jugable de <strong>Gatos Grandes</strong> (Libro III, págs. 85–86). <strong>Tamaño:</strong> Grande (90–130 kg). <strong>Hábitat:</strong> América Central y del Sur. <strong>Rasgo:</strong> Cazador (las panteras negras destacan en sigilo nocturno). <strong>Arquetipo típico:</strong> Gatillo.</p><p><em>Nota:</em> Las panteras son jaguares o leopardos melánicos de sigilo extraordinario; una rara pantera albina suele estar marcada por los dioses como Profeta Tigre.</p>"
+    }
+  },
+  {
+    "_id": "catArchBig000004",
+    "name": "Leopardo (Gato Grande)",
+    "type": "arquetipo",
+    "img": "systems/cats-of-catthulhu/assets/icons/arquetipo-profeta.svg",
+    "system": {
+      "ambientacion": "gatosGrandes",
+      "clave": "gatoGrande",
+      "apodo": "Escalador (las panteras negras son excepcionalmente sigilosas) · Mediano (45–90 kg)",
+      "siempre": "Especie salvaje (África y Asia). Rasgo destacado: Escalador (las panteras negras son excepcionalmente sigilosas). Arquetipo típico: Gatóbata.",
+      "conFacilidad": "Aprovechar su rasgo natural (Escalador (las panteras negras son excepcionalmente sigilosas)).\nCazar y sobrevivir en su hábitat (África y Asia).\nImponer su tamaño (Mediano (45–90 kg)) frente a amenazas menores.",
+      "conSuerte": "Cooperar con felinos de otras especies.\nTratar con humanos sin despertar pánico ni cazadores.\nEsconderse en entornos urbanos.",
+      "actuaPrimero": true,
+      "exitoGaterio": false,
+      "cariciasAuto": false,
+      "sensibleSueno": false,
+      "descripcion": "<p>Especie jugable de <strong>Gatos Grandes</strong> (Libro III, págs. 85–86). <strong>Tamaño:</strong> Mediano (45–90 kg). <strong>Hábitat:</strong> África y Asia. <strong>Rasgo:</strong> Escalador (las panteras negras son excepcionalmente sigilosas). <strong>Arquetipo típico:</strong> Gatóbata.</p><p><em>Nota:</em> Las panteras son jaguares o leopardos melánicos de sigilo extraordinario; una rara pantera albina suele estar marcada por los dioses como Profeta Tigre.</p>"
+    }
+  },
+  {
+    "_id": "catArchBig000005",
+    "name": "Guepardo (Gato Grande)",
+    "type": "arquetipo",
+    "img": "systems/cats-of-catthulhu/assets/icons/arquetipo-profeta.svg",
+    "system": {
+      "ambientacion": "gatosGrandes",
+      "clave": "gatoGrande",
+      "apodo": "Rápido · Medio (20–70 kg)",
+      "siempre": "Especie salvaje (África y la India). Rasgo destacado: Rápido. Arquetipo típico: Gatóbata.",
+      "conFacilidad": "Aprovechar su rasgo natural (Rápido).\nCazar y sobrevivir en su hábitat (África y la India).\nImponer su tamaño (Medio (20–70 kg)) frente a amenazas menores.",
+      "conSuerte": "Cooperar con felinos de otras especies.\nTratar con humanos sin despertar pánico ni cazadores.\nEsconderse en entornos urbanos.",
+      "actuaPrimero": true,
+      "exitoGaterio": false,
+      "cariciasAuto": false,
+      "sensibleSueno": false,
+      "descripcion": "<p>Especie jugable de <strong>Gatos Grandes</strong> (Libro III, págs. 85–86). <strong>Tamaño:</strong> Medio (20–70 kg). <strong>Hábitat:</strong> África y la India. <strong>Rasgo:</strong> Rápido. <strong>Arquetipo típico:</strong> Gatóbata.</p><p><em>Nota:</em> Las panteras son jaguares o leopardos melánicos de sigilo extraordinario; una rara pantera albina suele estar marcada por los dioses como Profeta Tigre.</p>"
+    }
+  },
+  {
+    "_id": "catArchBig000006",
+    "name": "Puma (Gato Grande)",
+    "type": "arquetipo",
+    "img": "systems/cats-of-catthulhu/assets/icons/arquetipo-profeta.svg",
+    "system": {
+      "ambientacion": "gatosGrandes",
+      "clave": "gatoGrande",
+      "apodo": "Sigiloso · Medio (45–90 kg)",
+      "siempre": "Especie salvaje (Las Américas (león de montaña)). Rasgo destacado: Sigiloso. Arquetipo típico: Bipedólogo (cuidadoso observador).",
+      "conFacilidad": "Aprovechar su rasgo natural (Sigiloso).\nCazar y sobrevivir en su hábitat (Las Américas (león de montaña)).\nImponer su tamaño (Medio (45–90 kg)) frente a amenazas menores.",
+      "conSuerte": "Cooperar con felinos de otras especies.\nTratar con humanos sin despertar pánico ni cazadores.\nEsconderse en entornos urbanos.",
+      "actuaPrimero": false,
+      "exitoGaterio": false,
+      "cariciasAuto": false,
+      "sensibleSueno": false,
+      "descripcion": "<p>Especie jugable de <strong>Gatos Grandes</strong> (Libro III, págs. 85–86). <strong>Tamaño:</strong> Medio (45–90 kg). <strong>Hábitat:</strong> Las Américas (león de montaña). <strong>Rasgo:</strong> Sigiloso. <strong>Arquetipo típico:</strong> Bipedólogo (cuidadoso observador).</p><p><em>Nota:</em> Las panteras son jaguares o leopardos melánicos de sigilo extraordinario; una rara pantera albina suele estar marcada por los dioses como Profeta Tigre.</p>"
+    }
+  },
+  {
+    "_id": "catArchBig000007",
+    "name": "Caracal (Gato Grande)",
+    "type": "arquetipo",
+    "img": "systems/cats-of-catthulhu/assets/icons/arquetipo-profeta.svg",
+    "system": {
+      "ambientacion": "gatosGrandes",
+      "clave": "gatoGrande",
+      "apodo": "Saltador · Pequeño (13–18 kg)",
+      "siempre": "Especie salvaje (La sabana africana). Rasgo destacado: Saltador. Arquetipo típico: Gatóbata.",
+      "conFacilidad": "Aprovechar su rasgo natural (Saltador).\nCazar y sobrevivir en su hábitat (La sabana africana).\nImponer su tamaño (Pequeño (13–18 kg)) frente a amenazas menores.",
+      "conSuerte": "Cooperar con felinos de otras especies.\nTratar con humanos sin despertar pánico ni cazadores.\nEsconderse en entornos urbanos.",
+      "actuaPrimero": true,
+      "exitoGaterio": false,
+      "cariciasAuto": false,
+      "sensibleSueno": false,
+      "descripcion": "<p>Especie jugable de <strong>Gatos Grandes</strong> (Libro III, págs. 85–86). <strong>Tamaño:</strong> Pequeño (13–18 kg). <strong>Hábitat:</strong> La sabana africana. <strong>Rasgo:</strong> Saltador. <strong>Arquetipo típico:</strong> Gatóbata.</p><p><em>Nota:</em> Las panteras son jaguares o leopardos melánicos de sigilo extraordinario; una rara pantera albina suele estar marcada por los dioses como Profeta Tigre.</p>"
+    }
+  },
+  {
+    "_id": "catArchBig000008",
+    "name": "Gato dorado (Gato Grande)",
+    "type": "arquetipo",
+    "img": "systems/cats-of-catthulhu/assets/icons/arquetipo-profeta.svg",
+    "system": {
+      "ambientacion": "gatosGrandes",
+      "clave": "gatoGrande",
+      "apodo": "Hablador · Pequeño (4–18 kg)",
+      "siempre": "Especie salvaje (África central y el bosque asiático). Rasgo destacado: Hablador. Arquetipo típico: Mimiado.",
+      "conFacilidad": "Aprovechar su rasgo natural (Hablador).\nCazar y sobrevivir en su hábitat (África central y el bosque asiático).\nImponer su tamaño (Pequeño (4–18 kg)) frente a amenazas menores.",
+      "conSuerte": "Cooperar con felinos de otras especies.\nTratar con humanos sin despertar pánico ni cazadores.\nEsconderse en entornos urbanos.",
+      "actuaPrimero": false,
+      "exitoGaterio": false,
+      "cariciasAuto": true,
+      "sensibleSueno": false,
+      "descripcion": "<p>Especie jugable de <strong>Gatos Grandes</strong> (Libro III, págs. 85–86). <strong>Tamaño:</strong> Pequeño (4–18 kg). <strong>Hábitat:</strong> África central y el bosque asiático. <strong>Rasgo:</strong> Hablador. <strong>Arquetipo típico:</strong> Mimiado.</p><p><em>Nota:</em> Las panteras son jaguares o leopardos melánicos de sigilo extraordinario; una rara pantera albina suele estar marcada por los dioses como Profeta Tigre.</p>"
+    }
+  },
+  {
+    "_id": "catArchBig000009",
+    "name": "Lince (Gato Grande)",
+    "type": "arquetipo",
+    "img": "systems/cats-of-catthulhu/assets/icons/arquetipo-profeta.svg",
+    "system": {
+      "ambientacion": "gatosGrandes",
+      "clave": "gatoGrande",
+      "apodo": "Cazador · Pequeño (9–27 kg)",
+      "siempre": "Especie salvaje (Eurasia y Norteamérica). Rasgo destacado: Cazador. Arquetipo típico: Gatillo.",
+      "conFacilidad": "Aprovechar su rasgo natural (Cazador).\nCazar y sobrevivir en su hábitat (Eurasia y Norteamérica).\nImponer su tamaño (Pequeño (9–27 kg)) frente a amenazas menores.",
+      "conSuerte": "Cooperar con felinos de otras especies.\nTratar con humanos sin despertar pánico ni cazadores.\nEsconderse en entornos urbanos.",
+      "actuaPrimero": false,
+      "exitoGaterio": true,
+      "cariciasAuto": false,
+      "sensibleSueno": false,
+      "descripcion": "<p>Especie jugable de <strong>Gatos Grandes</strong> (Libro III, págs. 85–86). <strong>Tamaño:</strong> Pequeño (9–27 kg). <strong>Hábitat:</strong> Eurasia y Norteamérica. <strong>Rasgo:</strong> Cazador. <strong>Arquetipo típico:</strong> Gatillo.</p><p><em>Nota:</em> Las panteras son jaguares o leopardos melánicos de sigilo extraordinario; una rara pantera albina suele estar marcada por los dioses como Profeta Tigre.</p>"
+    }
+  },
+  {
+    "_id": "catArchBig000010",
+    "name": "Serval (Gato Grande)",
+    "type": "arquetipo",
+    "img": "systems/cats-of-catthulhu/assets/icons/arquetipo-profeta.svg",
+    "system": {
+      "ambientacion": "gatosGrandes",
+      "clave": "gatoGrande",
+      "apodo": "Sigiloso · Pequeño (7–18 kg)",
+      "siempre": "Especie salvaje (Sabana africana). Rasgo destacado: Sigiloso. Arquetipo típico: Bipedólogo.",
+      "conFacilidad": "Aprovechar su rasgo natural (Sigiloso).\nCazar y sobrevivir en su hábitat (Sabana africana).\nImponer su tamaño (Pequeño (7–18 kg)) frente a amenazas menores.",
+      "conSuerte": "Cooperar con felinos de otras especies.\nTratar con humanos sin despertar pánico ni cazadores.\nEsconderse en entornos urbanos.",
+      "actuaPrimero": false,
+      "exitoGaterio": false,
+      "cariciasAuto": false,
+      "sensibleSueno": false,
+      "descripcion": "<p>Especie jugable de <strong>Gatos Grandes</strong> (Libro III, págs. 85–86). <strong>Tamaño:</strong> Pequeño (7–18 kg). <strong>Hábitat:</strong> Sabana africana. <strong>Rasgo:</strong> Sigiloso. <strong>Arquetipo típico:</strong> Bipedólogo.</p><p><em>Nota:</em> Las panteras son jaguares o leopardos melánicos de sigilo extraordinario; una rara pantera albina suele estar marcada por los dioses como Profeta Tigre.</p>"
     }
   }
 ]

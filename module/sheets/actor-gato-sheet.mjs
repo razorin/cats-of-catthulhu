@@ -451,14 +451,26 @@ export class CatthulhuGatoSheet extends api.HandlebarsApplicationMixin(sheets.Ac
   static async _onPickArchetype() {
     const pack = game.packs.get(`${CATTHULHU.SYSTEM_ID}.arquetipos`);
     if (!pack) return;
-    const docs = await pack.getDocuments();
-    docs.sort((a, b) => a.name.localeCompare(b.name));
+    const allDocs = await pack.getDocuments();
+    // En la ficha de Gato mostramos por defecto Nekonomicón, con selector para Lámparas de Gas, Gatos Grandes o Todos
+    const docs = allDocs
+      .filter((d) => !["perros", "furia"].includes(d.system?.ambientacion))
+      .sort((a, b) => a.name.localeCompare(b.name));
+
+    const settingOpts = [
+      { id: "nekonomicon", label: game.i18n.localize("CATTHULHU.Setting.Nekonomicon") },
+      { id: "lamparas", label: game.i18n.localize("CATTHULHU.Setting.Lamparas") },
+      { id: "gatosGrandes", label: game.i18n.localize("CATTHULHU.Setting.GatosGrandes") },
+      { id: "", label: game.i18n.localize("CATTHULHU.Picker.AllSettings") },
+    ]
+      .map((s) => `<option value="${s.id}" ${s.id === "nekonomicon" ? "selected" : ""}>${s.label}</option>`)
+      .join("");
 
     const currentName = this.actor.arquetipo?.name ?? "";
     const rows = docs
       .map(
         (d) => `
-        <button type="button" class="cat-picker-row ${d.name === currentName ? "is-selected" : ""}" data-pick-id="${d.id}">
+        <button type="button" class="cat-picker-row ${d.name === currentName ? "is-selected" : ""}" data-pick-id="${d.id}" data-setting="${d.system?.ambientacion ?? "nekonomicon"}">
           <img src="${d.img}" alt="" />
           <div class="cat-picker-info">
             <strong>${d.name}${d.system.apodo ? ` <em>(${d.system.apodo})</em>` : ""}</strong>
@@ -475,9 +487,26 @@ export class CatthulhuGatoSheet extends api.HandlebarsApplicationMixin(sheets.Ac
         icon: "fas fa-paw",
       },
       classes: ["catthulhu", "catthulhu-dialog"],
-      content: `<div class="cat-picker-list">${rows}</div>`,
+      content: `
+        <div class="cat-picker-filter">
+          <label>${game.i18n.localize("CATTHULHU.Setting.Label")}</label>
+          <select data-setting-filter>${settingOpts}</select>
+        </div>
+        <div class="cat-picker-list">${rows}</div>
+      `,
       render: (_event, dialog) => {
-        dialog.element.querySelectorAll("[data-pick-id]").forEach((btn) => {
+        const el = dialog.element;
+        const sel = el.querySelector("[data-setting-filter]");
+        const apply = () => {
+          const val = sel?.value ?? "";
+          el.querySelectorAll("[data-pick-id]").forEach((btn) => {
+            btn.style.display = !val || btn.dataset.setting === val ? "flex" : "none";
+          });
+        };
+        sel?.addEventListener("change", apply);
+        apply();
+
+        el.querySelectorAll("[data-pick-id]").forEach((btn) => {
           btn.addEventListener("click", async () => {
             const chosen = docs.find((d) => d.id === btn.dataset.pickId);
             if (chosen) await this._assignUniqueCompendiumItem(chosen);
@@ -507,6 +536,7 @@ export class CatthulhuGatoSheet extends api.HandlebarsApplicationMixin(sheets.Ac
     const exact = archName
       ? docs.find(
           (d) =>
+            (d.system.ambientacion ?? "nekonomicon") === "nekonomicon" &&
             d.system.arquetipoSugerido === archName &&
             d.system.estiloVida === estilo &&
             d.system.tipoRaza === linaje
@@ -533,18 +563,18 @@ export class CatthulhuGatoSheet extends api.HandlebarsApplicationMixin(sheets.Ac
     const estilo = this.actor.system.estiloVida;
     const linaje = this.actor.system.tipoRaza;
 
-    const estiloLabels = {
-      salvaje: game.i18n.localize("CATTHULHU.Lifestyle.Salvaje"),
-      casero: game.i18n.localize("CATTHULHU.Lifestyle.Casero"),
-      concurso: game.i18n.localize("CATTHULHU.Lifestyle.Concurso"),
-    };
+    const estiloLabels = Object.fromEntries(
+      Object.entries(CATTHULHU.ESTILOS_VIDA_TRASFONDO).map(([k, v]) => [k, game.i18n.localize(v)])
+    );
     const linajeLabels = {
+      cualquiera: game.i18n.localize("CATTHULHU.Any"),
       mestizo: game.i18n.localize("CATTHULHU.BreedType.Mestizo"),
       puraRaza: game.i18n.localize("CATTHULHU.BreedType.PuraRaza"),
     };
 
     const scoreDoc = (d) => {
       let s = 0;
+      if ((d.system.ambientacion ?? "nekonomicon") === "nekonomicon") s += 8;
       if (archName && d.system.arquetipoSugerido === archName) s += 4;
       if (d.system.estiloVida === estilo) s += 2;
       if (d.system.tipoRaza === linaje) s += 1;
@@ -555,6 +585,15 @@ export class CatthulhuGatoSheet extends api.HandlebarsApplicationMixin(sheets.Ac
       const diff = scoreDoc(b) - scoreDoc(a);
       return diff !== 0 ? diff : a.name.localeCompare(b.name);
     });
+
+    const settingOptions = [
+      { id: "nekonomicon", label: game.i18n.localize("CATTHULHU.Setting.Nekonomicon") },
+      { id: "catsby", label: game.i18n.localize("CATTHULHU.Setting.Catsby") },
+      { id: "codigo", label: game.i18n.localize("CATTHULHU.Setting.Codigo") },
+      { id: "", label: game.i18n.localize("CATTHULHU.Picker.AllSettings") },
+    ]
+      .map((s) => `<option value="${s.id}" ${s.id === "nekonomicon" ? "selected" : ""}>${s.label}</option>`)
+      .join("");
 
     const archList = ["", "Bipedólogo", "Gatillo", "Gatóbata", "Mimiado", "Profeta Tigre"];
     const filterOptions = archList
@@ -568,18 +607,26 @@ export class CatthulhuGatoSheet extends api.HandlebarsApplicationMixin(sheets.Ac
 
     const rows = sorted
       .map((d) => {
+        const setting = d.system.ambientacion ?? "nekonomicon";
         const isExact =
+          setting === "nekonomicon" &&
           archName &&
           d.system.arquetipoSugerido === archName &&
           d.system.estiloVida === estilo &&
           d.system.tipoRaza === linaje;
-        const meta = `${d.system.arquetipoSugerido || "—"} · ${estiloLabels[d.system.estiloVida] ?? ""} · ${linajeLabels[d.system.tipoRaza] ?? ""}`;
+        const metaParts = [d.system.arquetipoSugerido || "—"];
+        if (d.system.estiloVida && d.system.estiloVida !== "cualquiera") {
+          metaParts.push(estiloLabels[d.system.estiloVida] ?? d.system.estiloVida);
+        }
+        if (d.system.tipoRaza && d.system.tipoRaza !== "cualquiera") {
+          metaParts.push(linajeLabels[d.system.tipoRaza] ?? d.system.tipoRaza);
+        }
         return `
-        <button type="button" class="cat-picker-row ${isExact ? "is-exact" : ""}" data-pick-id="${d.id}" data-arch="${d.system.arquetipoSugerido ?? ""}">
+        <button type="button" class="cat-picker-row ${isExact ? "is-exact" : ""}" data-pick-id="${d.id}" data-arch="${d.system.arquetipoSugerido ?? ""}" data-setting="${setting}">
           <img src="${d.img}" alt="" />
           <div class="cat-picker-info">
             <strong>${isExact ? "★ " : ""}${d.name}</strong>
-            <span>${meta}</span>
+            <span>${metaParts.join(" · ")}</span>
           </div>
         </button>`;
       })
@@ -593,22 +640,33 @@ export class CatthulhuGatoSheet extends api.HandlebarsApplicationMixin(sheets.Ac
       },
       classes: ["catthulhu", "catthulhu-dialog"],
       content: `
-        <div class="cat-picker-filter">
-          <label>${game.i18n.localize("CATTHULHU.Picker.FilterByArchetype")}</label>
-          <select data-arch-filter>${filterOptions}</select>
+        <div class="cat-picker-filter-row">
+          <div class="cat-picker-filter">
+            <label>${game.i18n.localize("CATTHULHU.Setting.Label")}</label>
+            <select data-setting-filter>${settingOptions}</select>
+          </div>
+          <div class="cat-picker-filter">
+            <label>${game.i18n.localize("CATTHULHU.Picker.FilterByArchetype")}</label>
+            <select data-arch-filter>${filterOptions}</select>
+          </div>
         </div>
         <div class="cat-picker-list">${rows}</div>
       `,
       render: (_event, dialog) => {
         const el = dialog.element;
-        const select = el.querySelector("[data-arch-filter]");
+        const archSel = el.querySelector("[data-arch-filter]");
+        const setSel = el.querySelector("[data-setting-filter]");
         const applyFilter = () => {
-          const val = select?.value ?? "";
+          const archVal = archSel?.value ?? "";
+          const setVal = setSel?.value ?? "";
           el.querySelectorAll("[data-pick-id]").forEach((btn) => {
-            btn.style.display = !val || btn.dataset.arch === val ? "flex" : "none";
+            const matchArch = !archVal || btn.dataset.arch === archVal || !btn.dataset.arch;
+            const matchSet = !setVal || btn.dataset.setting === setVal;
+            btn.style.display = matchArch && matchSet ? "flex" : "none";
           });
         };
-        select?.addEventListener("change", applyFilter);
+        archSel?.addEventListener("change", applyFilter);
+        setSel?.addEventListener("change", applyFilter);
         applyFilter();
 
         el.querySelectorAll("[data-pick-id]").forEach((btn) => {

@@ -1,0 +1,232 @@
+<section class="tab cat-tab-panel {{tab.cssClass}}" data-group="primary" data-tab="ficha">
+  <div class="cat-ficha-grid">
+    {{!-- COLUMNA IZQUIERDA: Ficha Canina --}}
+    <div class="cat-index-card">
+      <div class="cat-index-card-header">
+        <span class="cat-index-title">-- {{localize "CATTHULHU.Dog.IndexCardTitle"}} --</span>
+      </div>
+
+      <div class="cat-index-body">
+        <div class="cat-ruled-row-2">
+          <div class="cat-ruled-field">
+            <label>{{localize "CATTHULHU.Sheet.OtherNames"}}</label>
+            <input type="text" name="system.otrosNombres" value="{{system.otrosNombres}}" placeholder="{{localize 'CATTHULHU.Dog.OtherNamesPlaceholder'}}" />
+          </div>
+          <div class="cat-ruled-field">
+            <label>{{localize "CATTHULHU.Dog.PackRole"}}</label>
+            <input type="text" name="system.rolManada" value="{{system.rolManada}}" placeholder="{{localize 'CATTHULHU.Dog.PackRolePlaceholder'}}" />
+          </div>
+        </div>
+
+        <div class="cat-ruled-row-2">
+          <div class="cat-ruled-field">
+            <label>{{localize "CATTHULHU.Sheet.Lifestyle"}}</label>
+            <select name="system.estiloVida">
+              {{selectOptions estilosVidaOptions selected=system.estiloVida}}
+            </select>
+            <small class="cat-field-tip">{{estiloVidaHint}}</small>
+          </div>
+          <div class="cat-ruled-field">
+            <label>{{localize "CATTHULHU.Sheet.BreedType"}}</label>
+            <select name="system.tipoRaza">
+              {{selectOptions tiposRazaOptions selected=system.tipoRaza}}
+            </select>
+            <small class="cat-field-tip">{{tipoRazaHint}}</small>
+          </div>
+        </div>
+
+        <div class="cat-ruled-row-2">
+          <div class="cat-ruled-field">
+            <label>{{localize "CATTHULHU.Sheet.BreedName"}}</label>
+            <input type="text" name="system.raza" value="{{system.raza}}" placeholder="{{localize 'CATTHULHU.Dog.BreedPlaceholder'}}" />
+          </div>
+          <div class="cat-ruled-field">
+            <label>{{localize "CATTHULHU.Dog.ScroungingLabel"}}</label>
+            <select name="system.gorronear">
+              {{selectOptions gorronearOptions selected=system.gorronear}}
+            </select>
+          </div>
+        </div>
+
+        <div class="cat-ruled-field">
+          <label>{{localize "CATTHULHU.Dog.HumanSpeech"}}</label>
+          <input type="text" name="system.hablaHumana" value="{{system.hablaHumana}}" placeholder="{{localize 'CATTHULHU.Dog.HumanSpeechPlaceholder'}}" />
+        </div>
+
+        <div class="cat-index-divider">
+          <span>{{localize "CATTHULHU.Sheet.PhysicalDescription"}}</span>
+        </div>
+
+        <div class="cat-ruled-row-2">
+          <div class="cat-ruled-field">
+            <label>{{localize "CATTHULHU.Sheet.FurColor"}}</label>
+            <input type="text" name="system.descripcion.colorPelaje" value="{{system.descripcion.colorPelaje}}" placeholder="{{localize 'CATTHULHU.Dog.FurColorPlaceholder'}}" />
+          </div>
+          <div class="cat-ruled-field">
+            <label>{{localize "CATTHULHU.Dog.CoatType"}}</label>
+            <select name="system.descripcion.tipoPelaje">
+              {{selectOptions tipoPelajeOptions selected=system.descripcion.tipoPelaje}}
+            </select>
+            <small class="cat-field-tip">{{tipoPelajeHint}}</small>
+          </div>
+        </div>
+
+        <div class="cat-ruled-row-2">
+          <div class="cat-ruled-field">
+            <label>{{localize "CATTHULHU.Sheet.EyeColor"}}</label>
+            <input type="text" name="system.descripcion.colorOjos" value="{{system.descripcion.colorOjos}}" placeholder="{{localize 'CATTHULHU.Sheet.EyeColorPlaceholder'}}" />
+          </div>
+          <div class="cat-ruled-field">
+            <label>{{localize "CATTHULHU.Dog.BarkVoice"}}</label>
+            <input type="text" name="system.descripcion.ladrido" value="{{system.descripcion.ladrido}}" placeholder="{{localize 'CATTHULHU.Dog.BarkPlaceholder'}}" />
+          </div>
+        </div>
+
+        <div class="cat-ruled-row-2">
+          <div class="cat-ruled-field">
+            <label>{{localize "CATTHULHU.Sheet.Sex"}}</label>
+            <input type="text" name="system.descripcion.sexo" value="{{system.descripcion.sexo}}" placeholder="{{localize 'CATTHULHU.Sheet.SexPlaceholder'}}" />
+          </div>
+          <div class="cat-ruled-field cat-ruled-checkbox">
+            <label>
+              <input type="checkbox" name="system.descripcion.castrado" {{checked system.descripcion.castrado}} />
+              <span>{{localize "CATTHULHU.Sheet.Neutered"}}</span>
+            </label>
+          </div>
+        </div>
+
+        <div class="cat-ruled-field">
+          <label>{{localize "CATTHULHU.Sheet.Marks"}}</label>
+          <input type="text" name="system.descripcion.rasgos" value="{{system.descripcion.rasgos}}" placeholder="{{localize 'CATTHULHU.Sheet.MarksPlaceholder'}}" />
+        </div>
+      </div>
+
+      <div class="cat-index-card-footer">
+        <span>{{localize "CATTHULHU.Dog.Motto"}}</span>
+      </div>
+    </div>
+
+    {{!-- COLUMNA DERECHA: Arquetipo Canino + Trasfondo --}}
+    <div class="cat-cards-column">
+      <div class="cat-panel-card cat-archetype-card">
+        <div class="cat-panel-head">
+          <h3><img src="{{icons.paw}}" alt="" class="cat-inline-icon" /> {{localize "CATTHULHU.Dog.Archetype"}}</h3>
+          <div class="cat-panel-tools">
+            <button type="button" class="cat-btn-mini" data-action="pickArchetype" data-tooltip="{{localize 'CATTHULHU.Dog.PickArchetypeTitle'}}">
+              <i class="fas fa-book-open"></i> {{localize "CATTHULHU.Sheet.FromCompendium"}}
+            </button>
+            {{#if arquetipo}}
+            <button type="button" class="cat-icon-btn" data-action="postItemToChat" data-item-id="{{arquetipo.id}}" data-tooltip="{{localize 'CATTHULHU.Sheet.SendToChat'}}">
+              <i class="fas fa-comment-alt"></i>
+            </button>
+            <button type="button" class="cat-icon-btn" data-action="openItem" data-item-id="{{arquetipo.id}}" data-tooltip="{{localize 'CATTHULHU.Sheet.EditItem'}}">
+              <i class="fas fa-edit"></i>
+            </button>
+            <button type="button" class="cat-icon-btn danger" data-action="deleteItem" data-item-id="{{arquetipo.id}}" data-tooltip="{{localize 'CATTHULHU.Sheet.RemoveItem'}}">
+              <i class="fas fa-trash"></i>
+            </button>
+            {{else}}
+            <button type="button" class="cat-btn-mini" data-action="createItem" data-type="arquetipo">
+              <i class="fas fa-plus"></i> {{localize "CATTHULHU.Sheet.CreateCustom"}}
+            </button>
+            {{/if}}
+          </div>
+        </div>
+
+        {{#if arquetipo}}
+        <div class="cat-arch-content">
+          <div class="cat-arch-title-row">
+            <img src="{{arquetipo.img}}" alt="{{arquetipo.name}}" class="cat-item-thumb" />
+            <div>
+              <h4 class="cat-item-title">{{arquetipo.name}}</h4>
+              {{#if arquetipo.system.apodo}}
+              <span class="cat-item-sub">({{arquetipo.system.apodo}})</span>
+              {{/if}}
+            </div>
+          </div>
+
+          {{#if arquetipo.system.siempre}}
+          <div class="cat-arch-always">
+            <i class="fas fa-star"></i>
+            <span>{{arquetipo.system.siempre}}</span>
+          </div>
+          {{/if}}
+
+          {{#if arquetipoFacilidad.length}}
+          <div class="cat-arch-list">
+            <strong>{{localize "CATTHULHU.Archetype.EasyTasks"}}</strong>
+            <ul>
+              {{#each arquetipoFacilidad}}
+              <li>{{this}}</li>
+              {{/each}}
+            </ul>
+          </div>
+          {{/if}}
+
+          {{#if arquetipoSuerte.length}}
+          <div class="cat-arch-list">
+            <strong>{{localize "CATTHULHU.Archetype.LuckyTasks"}}</strong>
+            <ul>
+              {{#each arquetipoSuerte}}
+              <li>{{this}}</li>
+              {{/each}}
+            </ul>
+          </div>
+          {{/if}}
+        </div>
+        {{else}}
+        <div class="cat-drop-empty">
+          <i class="fas fa-dog"></i>
+          <p>{{localize "CATTHULHU.Dog.DropArchetype"}}</p>
+        </div>
+        {{/if}}
+      </div>
+
+      {{!-- TRASFONDO CANINO PERSONALIZABLE --}}
+      <div class="cat-panel-card cat-trasfondo-card">
+        <div class="cat-panel-head">
+          <h3><i class="fas fa-scroll"></i> {{localize "CATTHULHU.Sheet.Background"}}</h3>
+          <div class="cat-panel-tools">
+            {{#if trasfondo}}
+            <button
+              type="button"
+              class="cat-pill-toggle {{#if trasfondo.system.usadoSesion}}is-used{{/if}}"
+              data-action="toggleTrasfondoUsado"
+            >
+              {{#if trasfondo.system.usadoSesion}}
+              <i class="fas fa-check-circle"></i> {{localize "CATTHULHU.Background.Used"}}
+              {{else}}
+              <i class="far fa-circle"></i> {{localize "CATTHULHU.Background.Available"}}
+              {{/if}}
+            </button>
+            <button type="button" class="cat-icon-btn" data-action="openItem" data-item-id="{{trasfondo.id}}" data-tooltip="{{localize 'CATTHULHU.Sheet.EditItem'}}">
+              <i class="fas fa-edit"></i>
+            </button>
+            <button type="button" class="cat-icon-btn danger" data-action="deleteItem" data-item-id="{{trasfondo.id}}" data-tooltip="{{localize 'CATTHULHU.Sheet.RemoveItem'}}">
+              <i class="fas fa-trash"></i>
+            </button>
+            {{else}}
+            <button type="button" class="cat-btn-mini" data-action="createItem" data-type="trasfondo">
+              <i class="fas fa-plus"></i> {{localize "CATTHULHU.Sheet.CreateCustom"}}
+            </button>
+            {{/if}}
+          </div>
+        </div>
+
+        {{#if trasfondo}}
+        <div class="cat-trasfondo-content">
+          <div class="cat-arch-title-row">
+            <img src="{{trasfondo.img}}" alt="{{trasfondo.name}}" class="cat-item-thumb" />
+            <h4 class="cat-item-title">{{trasfondo.name}}</h4>
+          </div>
+          <div class="cat-rich-preview">{{{trasfondoDescHTML}}}</div>
+        </div>
+        {{else}}
+        <div class="cat-drop-empty compact">
+          <p>{{localize "CATTHULHU.Dog.DropBackground"}}</p>
+        </div>
+        {{/if}}
+      </div>
+    </div>
+  </div>
+</section>

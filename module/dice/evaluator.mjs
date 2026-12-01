@@ -1,5 +1,6 @@
 /**
- * Evaluador puro y determinista de Dados de Gato (dG) según El Nekonomicón.
+ * Evaluador puro y determinista de Dados de Gato (dG) según El Nekonomicón,
+ * Unaussprechlichen Katzen (Libro II) y Mundos de Catthulhu (Libro III).
  * Sin dependencias de Foundry para permitir pruebas unitarias completas.
  */
 
@@ -19,6 +20,7 @@ export function isHappyFace(value) {
  * @param {boolean} [options.esMuerteSubita=false]
  * @param {boolean} [options.esNoGato=false]
  * @param {boolean} [options.exitoAuto=false]
+ * @param {number[]} [options.malditoIndices=[]] - Índices forzados a 1 irrefutable (Maldición de Culto / Tirar del mantel)
  * @param {boolean} [options.ruleDoubles=true]
  * @param {boolean} [options.ruleSilence=true]
  */
@@ -31,11 +33,16 @@ export function evaluateCatDice(values, options = {}) {
     esMuerteSubita = false,
     esNoGato = false,
     exitoAuto = false,
+    malditoIndices = [],
     ruleDoubles = true,
     ruleSilence = true,
   } = options;
 
-  const cleanValues = values.map((v) => Math.max(1, Math.min(6, Number(v) || 1)));
+  const cursedSet = new Set((malditoIndices ?? []).map((n) => Number(n)));
+
+  const cleanValues = values.map((v, idx) =>
+    cursedSet.has(idx) ? 1 : Math.max(1, Math.min(6, Number(v) || 1))
+  );
   const happyCount = cleanValues.filter((v) => v >= 3).length;
   const sadCount = cleanValues.length - happyCount;
 
@@ -48,12 +55,14 @@ export function evaluateCatDice(values, options = {}) {
   const dice = cleanValues.map((val, idx) => {
     const isHappy = val >= 3;
     const isSuccessForRoller = esNoGato ? !isHappy : isHappy;
+    const maldito = cursedSet.has(idx);
     return {
       index: idx,
       value: val,
       isHappy,
       isSuccess: isSuccessForRoller,
       autoUpgraded: false,
+      maldito,
     };
   });
 
@@ -80,6 +89,9 @@ export function evaluateCatDice(values, options = {}) {
   let efectosRivalMuerteSubita = 0;
   let puedeChuche = false;
 
+  const findUpgradeableFail = () =>
+    dice.find((d) => !d.isSuccess && !d.maldito) ?? dice.find((d) => !d.isSuccess);
+
   if (mode === "desafio") {
     if (dificultad === "extremo") {
       // Desafío Extremo: no aplica éxito automático de GATET ni Chuches.
@@ -91,7 +103,7 @@ export function evaluateCatDice(values, options = {}) {
     } else {
       // Fácil / Normal / Difícil: GATET convierte un dado fallido en éxito automático
       if (esGatet) {
-        const failedDie = dice.find((d) => !d.isSuccess);
+        const failedDie = findUpgradeableFail();
         if (failedDie) {
           failedDie.autoUpgraded = true;
           effectiveSuccesses = rawSuccesses + 1;
@@ -118,7 +130,6 @@ export function evaluateCatDice(values, options = {}) {
     }
   } else if (mode === "muerte") {
     // Encuentro con la muerte (3dG, gasta 1 vida, sin Chuches)
-    // 3 éxitos: ileso; 2 éxitos: escapa con 1 herida; 0-1 éxitos: muere.
     effectiveSuccesses = rawSuccesses;
     if (effectiveSuccesses >= 3) {
       outcome = "exito";
@@ -134,7 +145,7 @@ export function evaluateCatDice(values, options = {}) {
   } else if (mode === "gaterio") {
     const hasAuto = Boolean(esGatet || exitoAuto);
     if (hasAuto) {
-      const failedDie = dice.find((d) => !d.isSuccess);
+      const failedDie = findUpgradeableFail();
       if (failedDie) {
         failedDie.autoUpgraded = true;
         effectiveSuccesses = rawSuccesses + 1;
@@ -155,17 +166,14 @@ export function evaluateCatDice(values, options = {}) {
     else outcome = "fracaso";
     puedeChuche = true;
   } else if (mode === "suerteFallo") {
-    // Fallo técnico (2dG Fácil): 0 éxitos = algo falla; 1+ = todo bien
     effectiveSuccesses = rawSuccesses;
     outcome = effectiveSuccesses >= 1 ? "exito" : "fracaso";
     puedeChuche = false;
   } else if (mode === "suerteMenor") {
-    // Suerte menor (1dG): 3-6 bueno para gatos, 1-2 opuesto
     effectiveSuccesses = rawSuccesses;
     outcome = effectiveSuccesses >= 1 ? "exito" : "fracaso";
     puedeChuche = false;
   } else if (mode === "suerteAciaga" || mode === "bipedos") {
-    // 2dG Difícil: 2 éxitos = bien para los gatos / el humano entiende
     effectiveSuccesses = rawSuccesses;
     outcome = effectiveSuccesses >= 2 ? "exito" : "fracaso";
     puedeChuche = false;
@@ -179,6 +187,8 @@ export function evaluateCatDice(values, options = {}) {
     esMuerteSubita,
     esNoGato,
     autoSuccessApplied,
+    malditoIndices: Array.from(cursedSet),
+    tieneMaldicion: cursedSet.size > 0,
     dice,
     values: cleanValues,
     happyCount,

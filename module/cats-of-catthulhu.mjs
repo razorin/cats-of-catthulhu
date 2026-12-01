@@ -8,13 +8,15 @@ import { CatthulhuRoller } from "./dice/roller.mjs";
 import { CatthulhuDialogs } from "./dice/dialogs.mjs";
 import { CatthulhuChat } from "./dice/chat.mjs";
 import { CatthulhuGatoSheet } from "./sheets/actor-gato-sheet.mjs";
+import { CatthulhuPerroSheet } from "./sheets/actor-perro-sheet.mjs";
+import { CatthulhuFuriaSheet } from "./sheets/actor-furia-sheet.mjs";
 import { CatthulhuCriaturaSheet } from "./sheets/actor-criatura-sheet.mjs";
 import { CatthulhuItemSheet } from "./sheets/item-sheet.mjs";
 import { CatthulhuGMAssistant } from "./sheets/gm-assistant.mjs";
 import { registerHandlebarsHelpers } from "./helpers/handlebars.mjs";
 
 Hooks.once("init", async () => {
-  console.log("Cats of Catthulhu | Inicializando sistema nativo para Foundry VTT v14");
+  console.log("Cats of Catthulhu | Inicializando sistema nativo para Foundry VTT v14 (Libros I–III)");
 
   CONFIG.CATTHULHU = CATTHULHU;
 
@@ -44,6 +46,8 @@ Hooks.once("init", async () => {
   // TypeDataModels nativos de Foundry v14
   CONFIG.Actor.dataModels = {
     gato: dataModels.GatoData,
+    perro: dataModels.PerroData,
+    furia: dataModels.FuriaData,
     criatura: dataModels.CriaturaData,
   };
 
@@ -51,6 +55,7 @@ Hooks.once("init", async () => {
     arquetipo: dataModels.ArquetipoData,
     trasfondo: dataModels.TrasfondoData,
     experiencia: dataModels.ExperienciaData,
+    glamour: dataModels.GlamourData,
   };
 
   // Registro de hojas ApplicationV2
@@ -69,6 +74,18 @@ Hooks.once("init", async () => {
     label: "CATTHULHU.Sheet.Gato",
   });
 
+  DocumentSheetConfig.registerSheet(Actor, CATTHULHU.SYSTEM_ID, CatthulhuPerroSheet, {
+    types: ["perro"],
+    makeDefault: true,
+    label: "CATTHULHU.Sheet.Perro",
+  });
+
+  DocumentSheetConfig.registerSheet(Actor, CATTHULHU.SYSTEM_ID, CatthulhuFuriaSheet, {
+    types: ["furia"],
+    makeDefault: true,
+    label: "CATTHULHU.Sheet.Furia",
+  });
+
   DocumentSheetConfig.registerSheet(Actor, CATTHULHU.SYSTEM_ID, CatthulhuCriaturaSheet, {
     types: ["criatura"],
     makeDefault: true,
@@ -76,7 +93,7 @@ Hooks.once("init", async () => {
   });
 
   DocumentSheetConfig.registerSheet(Item, CATTHULHU.SYSTEM_ID, CatthulhuItemSheet, {
-    types: ["arquetipo", "trasfondo", "experiencia"],
+    types: ["arquetipo", "trasfondo", "experiencia", "glamour"],
     makeDefault: true,
     label: "CATTHULHU.Sheet.Item",
   });
@@ -89,6 +106,14 @@ Hooks.once("init", async () => {
     "systems/cats-of-catthulhu/templates/actor/gato-ficha.hbs",
     "systems/cats-of-catthulhu/templates/actor/gato-aventuras.hbs",
     "systems/cats-of-catthulhu/templates/actor/gato-chuleta.hbs",
+    "systems/cats-of-catthulhu/templates/actor/perro-header.hbs",
+    "systems/cats-of-catthulhu/templates/actor/perro-ficha.hbs",
+    "systems/cats-of-catthulhu/templates/actor/perro-chuleta.hbs",
+    "systems/cats-of-catthulhu/templates/actor/furia-header.hbs",
+    "systems/cats-of-catthulhu/templates/actor/furia-ficha.hbs",
+    "systems/cats-of-catthulhu/templates/actor/furia-corte.hbs",
+    "systems/cats-of-catthulhu/templates/actor/furia-glamour.hbs",
+    "systems/cats-of-catthulhu/templates/actor/furia-chuleta.hbs",
     "systems/cats-of-catthulhu/templates/actor/criatura-sheet.hbs",
     "systems/cats-of-catthulhu/templates/item/item-sheet.hbs",
     "systems/cats-of-catthulhu/templates/dialogs/challenge-roll.hbs",
@@ -128,9 +153,9 @@ Hooks.on("getSceneControlButtons", (controls) => {
   }
 });
 
-// Refrescar el Asistente del DG si está abierto y se actualiza un Actor Gato
+// Refrescar el Asistente del DG si está abierto y se actualiza un Personaje Jugador
 Hooks.on("updateActor", (actor) => {
-  if (actor.type === "gato" && CatthulhuGMAssistant._instance?.rendered) {
+  if (actor.isPlayableCharacter && CatthulhuGMAssistant._instance?.rendered) {
     CatthulhuGMAssistant._instance.render();
   }
 });
@@ -165,7 +190,6 @@ Hooks.once("diceSoNiceReady", async (dice3d) => {
     const labels = CATTHULHU.DICE_3D.faces;
     const bumpMaps = CATTHULHU.DICE_3D.bumps;
 
-    // Dado nativo de Gato (dg -> 2dg, 3dg, 1dg)
     dice3d.addDicePreset(
       {
         type: "dg",
@@ -177,7 +201,6 @@ Hooks.once("diceSoNiceReady", async (dice3d) => {
       "d6"
     );
 
-    // También disponible como preset para d6 estándar
     dice3d.addDicePreset({
       type: "d6",
       labels,

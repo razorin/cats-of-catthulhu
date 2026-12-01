@@ -1,0 +1,110 @@
+<section class="tab cat-tab-panel {{tab.cssClass}}" data-group="primary" data-tab="corte">
+  {{!-- ESTATUS, FAMA Y VALENCIAS DE SESIÓN --}}
+  <div class="cat-panel-card">
+    <div class="cat-panel-head">
+      <h3><img src="{{icons.crown}}" alt="" class="cat-inline-icon" /> {{localize "CATTHULHU.Furia.StatusAndFame"}}</h3>
+      <label class="cat-check-row">
+        <input type="checkbox" name="system.desterrado" {{checked system.desterrado}} />
+        <span>{{localize "CATTHULHU.Furia.Exiled"}}</span>
+      </label>
+    </div>
+
+    <div class="cat-three-col">
+      <div class="cat-form-group">
+        <label>{{localize "CATTHULHU.Furia.StatusLabel"}}</label>
+        <select name="system.estatus" data-dtype="Number">
+          {{selectOptions estatusOptions selected=estatusSelected}}
+        </select>
+        <small class="cat-field-tip">{{estatusDesc}}</small>
+      </div>
+      <div class="cat-form-group">
+        <label>{{localize "CATTHULHU.Furia.FameLabel"}}</label>
+        <select name="system.fama">
+          {{selectOptions famaOptions selected=system.fama}}
+        </select>
+      </div>
+      <div class="cat-form-group">
+        <label>{{localize "CATTHULHU.Furia.WealthLabel"}}</label>
+        <select name="system.riqueza">
+          {{selectOptions riquezaOptions selected=system.riqueza}}
+        </select>
+      </div>
+    </div>
+
+    {{!-- Valencias de sesión {+} y {-} --}}
+    <div class="cat-valencias-bar">
+      <div class="cat-valencia-group is-pos">
+        <span class="cat-valencia-label">{{localize "CATTHULHU.Furia.PositiveValences"}}</span>
+        <div class="cat-valencia-pills">
+          {{#each valenciaPosSlots}}
+          <button type="button" class="cat-valencia-btn {{#if filled}}is-active{{/if}}" data-action="setValenciaPos" data-index="{{index}}">{+}</button>
+          {{/each}}
+        </div>
+      </div>
+
+      <div class="cat-valencia-group is-neg">
+        <span class="cat-valencia-label">{{localize "CATTHULHU.Furia.NegativeValences"}}</span>
+        <div class="cat-valencia-pills">
+          {{#each valenciaNegSlots}}
+          <button type="button" class="cat-valencia-btn {{#if filled}}is-active{{/if}}" data-action="setValenciaNeg" data-index="{{index}}">{-}</button>
+          {{/each}}
+        </div>
+      </div>
+
+      <div class="cat-valencia-streak">
+        <label>{{localize "CATTHULHU.Furia.SessionStreak"}}</label>
+        <input type="number" name="system.sesionesRacha" value="{{system.sesionesRacha}}" min="0" max="3" />
+      </div>
+    </div>
+    <p class="cat-section-note">{{localize "CATTHULHU.Furia.ValenceRuleHint"}}</p>
+  </div>
+
+  {{!-- PORFOLIO Y CARRERA MILITAR --}}
+  <div class="cat-two-col">
+    <div class="cat-panel-card">
+      <div class="cat-panel-head">
+        <h3><i class="fas fa-gem"></i> {{localize "CATTHULHU.Furia.Portfolio"}}</h3>
+      </div>
+      <div class="cat-form-group">
+        <label>{{localize "CATTHULHU.Furia.Paraphernalia"}}</label>
+        <textarea name="system.porfolio.parafernalia" rows="2" placeholder="{{localize 'CATTHULHU.Furia.ParaphernaliaPlaceholder'}}">{{system.porfolio.parafernalia}}</textarea>
+      </div>
+      <div class="cat-form-group">
+        <label>{{localize "CATTHULHU.Furia.Servants"}}</label>
+        <input type="text" name="system.porfolio.sirvientes" value="{{system.porfolio.sirvientes}}" placeholder="{{localize 'CATTHULHU.Furia.ServantsPlaceholder'}}" />
+      </div>
+      <div class="cat-form-group">
+        <label>{{localize "CATTHULHU.Furia.Retinue"}}</label>
+        <input type="text" name="system.porfolio.sequito" value="{{system.porfolio.sequito}}" placeholder="{{localize 'CATTHULHU.Furia.RetinuePlaceholder'}}" />
+      </div>
+      <div class="cat-form-group">
+        <label>{{localize "CATTHULHU.Furia.Favors"}}</label>
+        <textarea name="system.porfolio.favores" rows="2" placeholder="{{localize 'CATTHULHU.Furia.FavorsPlaceholder'}}">{{system.porfolio.favores}}</textarea>
+      </div>
+      <div class="cat-form-group">
+        <label>{{localize "CATTHULHU.Furia.Phylactery"}}</label>
+        <input type="text" name="system.porfolio.filacteria" value="{{system.porfolio.filacteria}}" placeholder="{{localize 'CATTHULHU.Furia.PhylacteryPlaceholder'}}" />
+      </div>
+    </div>
+
+    <div class="cat-panel-card">
+      <div class="cat-panel-head">
+        <h3><i class="fas fa-shield-alt"></i> {{localize "CATTHULHU.Furia.MilitaryCareer"}}</h3>
+      </div>
+      <div class="cat-form-group">
+        <label>{{localize "CATTHULHU.Furia.MilitaryRank"}}</label>
+        <input type="text" name="system.militar.rango" value="{{system.militar.rango}}" placeholder="{{localize 'CATTHULHU.Furia.MilitaryRankPlaceholder'}}" />
+      </div>
+      <div class="cat-form-group">
+        <label>{{localize "CATTHULHU.Furia.BattleExperience"}}</label>
+        <select name="system.militar.experienciaBatalla">
+          {{selectOptions batallaOptions selected=system.militar.experienciaBatalla}}
+        </select>
+      </div>
+      <div class="cat-form-group">
+        <label>{{localize "CATTHULHU.Furia.CharismaticWounds"}}</label>
+        <textarea name="system.militar.heridasCarismaticas" rows="4" placeholder="{{localize 'CATTHULHU.Furia.CharismaticWoundsPlaceholder'}}">{{system.militar.heridasCarismaticas}}</textarea>
+      </div>
+    </div>
+  </div>
+</section>

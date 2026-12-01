@@ -28,6 +28,10 @@
         <img src="{{icons.bell}}" alt="" class="cat-btn-die" />
         <span>{{localize "CATTHULHU.GM.RingTheBell"}}</span>
       </button>
+      <button type="button" class="cat-btn cat-btn-subtle cat-gm-span-full" data-action="rollFortress" data-tooltip="{{localize 'CATTHULHU.GM.FortressTooltip'}}">
+        <img src="{{icons.fortress}}" alt="" class="cat-btn-die" />
+        <span>{{localize "CATTHULHU.GM.RollFortress"}}</span>
+      </button>
     </div>
   </section>
 
@@ -52,7 +56,8 @@
         <div class="cat-gm-cat-meta">
           <strong data-action="openCat" data-actor-id="{{cat.id}}">{{cat.name}}</strong>
           <span>
-            {{cat.arquetipo}}
+            {{cat.typeLabel}} · {{cat.arquetipo}}
+            {{#if cat.isFuria}}<em>· {{cat.furiaStatus}}</em>{{/if}}
             {{#if cat.actuaPrimero}}<em>· {{localize "CATTHULHU.GM.ActsFirstBadge"}}</em>{{/if}}
           </span>
         </div>
@@ -63,9 +68,11 @@
           <span class="cat-mini-pill pill-plum" title="{{cat.estadoHerida}}">
             <img src="{{../icons.wound}}" alt="" /> {{cat.heridas}}
           </span>
+          {{#if cat.hasLives}}
           <span class="cat-mini-pill pill-teal" title="{{localize 'CATTHULHU.Resources.Lives'}}">
             <img src="{{../icons.lifeActive}}" alt="" /> {{cat.vidas}}
           </span>
+          {{/if}}
           <button
             type="button"
             class="cat-btn-mini"
@@ -83,4 +90,44 @@
     <p class="cat-section-note">{{localize "CATTHULHU.GM.NoCats"}}</p>
     {{/if}}
   </section>
+
+  {{!-- LIBRO II: Tabla de Resultados de Gateríos por tamaño relativo (pág. 43) --}}
+  <details class="cat-panel-card cat-gm-details">
+    <summary class="cat-panel-head">
+      <h3><i class="fas fa-bolt"></i> {{localize "CATTHULHU.ScuffleMatrix.Title"}}</h3>
+    </summary>
+    <table class="cat-ref-table cat-ref-compact">
+      <thead>
+        <tr>
+          <th>{{localize "CATTHULHU.ScuffleMatrix.SizeCol"}}</th>
+          <th>{{localize "CATTHULHU.ScuffleMatrix.CatVsCol"}}</th>
+          <th>{{localize "CATTHULHU.ScuffleMatrix.VsCatCol"}}</th>
+        </tr>
+      </thead>
+      <tbody>
+        {{#each scuffleMatrix}}
+        <tr>
+          <td><strong>{{size}}</strong></td>
+          <td>{{catVsTarget}}</td>
+          <td>{{targetVsCat}}</td>
+        </tr>
+        {{/each}}
+      </tbody>
+    </table>
+  </details>
+
+  {{!-- LIBRO II: Las 5 Reglas de Zarpa del DG (pág. 44) --}}
+  <details class="cat-panel-card cat-gm-details">
+    <summary class="cat-panel-head">
+      <h3><img src="{{icons.paw}}" alt="" class="cat-inline-icon" /> {{localize "CATTHULHU.ClawRules.Title"}}</h3>
+    </summary>
+    <div class="cat-paw-rules-grid">
+      {{#each reglasDeZarpa}}
+      <div class="cat-paw-rule">
+        <strong>{{title}}</strong>
+        <p>{{desc}}</p>
+      </div>
+      {{/each}}
+    </div>
+  </details>
 </div>

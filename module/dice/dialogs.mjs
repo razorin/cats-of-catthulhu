@@ -9,10 +9,10 @@ const { renderTemplate } = foundry.applications.handlebars;
  */
 export class CatthulhuDialogs {
   /**
-   * Comprueba si un Personaje Gato está fallecido / sin vidas y avisa antes de abrir cualquier diálogo.
+   * Comprueba si un personaje jugador está fallecido / sin vidas y avisa antes de abrir cualquier diálogo.
    */
-  static _checkCatAlive(actor) {
-    if (actor?.type === "gato" && actor.system.sinVidas) {
+  static _checkAlive(actor) {
+    if (actor?.isPlayableCharacter && actor.system.sinVidas) {
       ui.notifications?.warn(game.i18n.localize("CATTHULHU.Warnings.CatDeceased"));
       return false;
     }
@@ -20,30 +20,37 @@ export class CatthulhuDialogs {
   }
 
   /**
-   * Diálogo de Desafío para un Personaje Gato (Fácil, Normal, Difícil, Extremo + GATET + Gloria + Destello).
+   * Diálogo de Desafío para Gatos, Perros y Gatos de Furia.
    */
   static async openChallengeDialog(actor, { defaultDifficulty = "normal" } = {}) {
-    if (!this._checkCatAlive(actor)) return null;
+    if (!this._checkAlive(actor)) return null;
 
-    const isCat = actor?.type === "gato";
-    const arquetipo = isCat ? actor.arquetipo : null;
-    const trasfondo = isCat ? actor.trasfondo : null;
-    const experiencias = isCat ? actor.experiencias : [];
-    const woundLevel = isCat ? actor.system.heridas.value : 0;
-    const vidasRestantes = isCat ? actor.system.vidas.value : 0;
+    const isPlayable = Boolean(actor?.isPlayableCharacter);
+    const hasLives = Boolean(actor?.hasSevenLives);
+    const isFuria = actor?.type === "furia";
+    const arquetipo = isPlayable ? actor.arquetipo : null;
+    const trasfondo = isPlayable ? actor.trasfondo : null;
+    const experiencias = isPlayable ? actor.experiencias : [];
+    const woundLevel = isPlayable ? actor.system.heridas.value : 0;
+    const vidasRestantes = hasLives ? actor.system.vidas.value : 0;
 
     const content = await renderTemplate(
       "systems/cats-of-catthulhu/templates/dialogs/challenge-roll.hbs",
       {
         actor,
-        isCat,
+        isPlayable,
+        hasLives,
+        isFuria,
+        furiaStatusText: isFuria
+          ? `${actor.system.estatus} · ${game.i18n.localize(actor.system.estatusLabel)} (${game.i18n.localize(actor.system.corteLabel)})`
+          : "",
         defaultDifficulty,
         arquetipo,
         trasfondo,
         experiencias,
         vidasRestantes,
-        puedeGastarVida: vidasRestantes > 1,
-        chuchesRestantes: isCat ? actor.system.chuches.value : 0,
+        puedeGastarVida: hasLives && vidasRestantes > 1,
+        chuchesRestantes: isPlayable ? actor.system.chuches.value : 0,
         woundNotice:
           woundLevel > 0
             ? {
@@ -79,7 +86,7 @@ export class CatthulhuDialogs {
         const syncVisibility = () => {
           const selected = el.querySelector("input[name='dificultad']:checked")?.value;
           const isExtreme = selected === "extremo";
-          if (gloriaRow) gloriaRow.style.display = isExtreme && isCat ? "flex" : "none";
+          if (gloriaRow) gloriaRow.style.display = isExtreme && hasLives ? "flex" : "none";
           if (extremeNotice) extremeNotice.style.display = isExtreme ? "block" : "none";
         };
         diffRadios.forEach((r) => r.addEventListener("change", syncVisibility));
@@ -96,7 +103,8 @@ export class CatthulhuDialogs {
             const fd = new FormData(form);
             const dificultad = String(fd.get("dificultad") || "normal");
             const esGatet = fd.get("esGatet") === "on";
-            const esGloria = dificultad === "extremo" && fd.get("esGloria") === "on";
+            const esGloria = hasLives && dificultad === "extremo" && fd.get("esGloria") === "on";
+            const esMaldito = fd.get("esMaldito") === "on";
 
             return CatthulhuRoller.roll({
               actor,
@@ -104,11 +112,12 @@ export class CatthulhuDialogs {
               dificultad,
               esGatet,
               esGloria,
+              esMaldito,
               gastarVidaAuto: esGloria,
             });
           },
         },
-        ...(isCat
+        ...(hasLives
           ? [
               {
                 action: "blaze",
@@ -136,14 +145,14 @@ export class CatthulhuDialogs {
   }
 
   /**
-   * Diálogo de Gaterío (Pelea) válido para Gatos y Criaturas/No-Gatos.
+   * Diálogo de Gaterío (Pelea) válido para Gatos, Perros, Gatos de Furia y Criaturas/No-Gatos.
    */
   static async openScuffleDialog(actor) {
-    if (!this._checkCatAlive(actor)) return null;
+    if (!this._checkAlive(actor)) return null;
 
-    const isCat = actor?.type === "gato";
+    const isPlayable = Boolean(actor?.isPlayableCharacter);
     const isCreature = actor?.type === "criatura";
-    const defaultGatet = isCat
+    const defaultGatet = isPlayable
       ? Boolean(actor.arquetipo?.system?.exitoGaterio)
       : Boolean(actor?.system?.belicoso);
     const defaultPresa = isCreature ? Boolean(actor.system.esPresa) : false;
@@ -152,7 +161,7 @@ export class CatthulhuDialogs {
       "systems/cats-of-catthulhu/templates/dialogs/scuffle-roll.hbs",
       {
         actor,
-        isCat,
+        isCat: isPlayable,
         isCreature,
         usaLogicaInvertida: isCreature && actor.system.usaLogicaInvertida,
         defaultGatet,
@@ -180,13 +189,13 @@ export class CatthulhuDialogs {
             const form = dialog.element.querySelector("form");
             const fd = new FormData(form);
             const exitoAuto = fd.get("exitoAuto") === "on";
-            const esMuerteSubita = isCat && fd.get("esMuerteSubita") === "on";
+            const esMuerteSubita = isPlayable && fd.get("esMuerteSubita") === "on";
             const esPresa = isCreature && fd.get("esPresa") === "on";
 
             return CatthulhuRoller.roll({
               actor,
               mode: "gaterio",
-              esGatet: isCat && exitoAuto,
+              esGatet: isPlayable && exitoAuto,
               exitoAuto,
               esMuerteSubita,
               esPresa,
@@ -203,11 +212,11 @@ export class CatthulhuDialogs {
   }
 
   /**
-   * Diálogo de Encuentro con la Muerte (gasta automáticamente 1 vida y tira 3dG).
+   * Diálogo de Encuentro con la Muerte (gasta automáticamente 1 vida y tira 3dG; solo Gatos y Gatos de Furia).
    */
   static async openDeathsDoorDialog(actor) {
-    if (!actor || actor.type !== "gato") return null;
-    if (!this._checkCatAlive(actor)) return null;
+    if (!actor || !actor.hasSevenLives) return null;
+    if (!this._checkAlive(actor)) return null;
 
     if (actor.system.vidas.value <= 1) {
       ui.notifications?.warn(game.i18n.localize("CATTHULHU.Warnings.LastLifeCannotSpend"));

@@ -1,8 +1,8 @@
 {
   "id": "cats-of-catthulhu",
   "title": "Cats of Catthulhu",
-  "description": "Sistema nativo para Foundry VTT v14 del juego de rol Cats of Catthulhu (El Nekonomicón), creado por Joel Sparks. Incluye fichas de Personaje Gato y Criaturas/No-Gatos, ítems arrastrables de Arquetipos, Historias Gatunas y Experiencias, motor de Dados de Gato (dG), Desafíos, GATET, Gloria, Desafíos Extremos, Gateríos, Reglas de Pata, Asistente del Director de Gatos y compendios completos.",
-  "version": "1.0.3",
+  "description": "Sistema nativo para Foundry VTT v14 de la trilogía Cats of Catthulhu (El Nekonomicón, Unaussprechlichen Katzen y Mundos de Catthulhu), creada por Joel Sparks. Incluye fichas para Personajes Gato, Personajes Perro, Gatos de Furia y Criaturas/No-Gatos; ítems arrastrables de Arquetipos, Historias Gatunas, Experiencias y Glamour; motor de Dados de Gato (dG) con integración 3D en Dice So Nice!, Asistente del Director de Gatos, RollTables y compendios completos de los 3 libros.",
+  "version": "1.1.0",
   "compatibility": {
     "minimum": "13",
     "verified": "14"
@@ -39,6 +39,18 @@
           "notas"
         ]
       },
+      "perro": {
+        "htmlFields": [
+          "historia",
+          "notas"
+        ]
+      },
+      "furia": {
+        "htmlFields": [
+          "historia",
+          "notas"
+        ]
+      },
       "criatura": {
         "htmlFields": [
           "descripcion",
@@ -61,13 +73,18 @@
         "htmlFields": [
           "descripcion"
         ]
+      },
+      "glamour": {
+        "htmlFields": [
+          "descripcion"
+        ]
       }
     }
   },
   "packs": [
     {
       "name": "arquetipos",
-      "label": "Arquetipos Felinos",
+      "label": "Arquetipos y Especies (Libros I–III)",
       "path": "packs/arquetipos",
       "type": "Item",
       "system": "cats-of-catthulhu",
@@ -78,7 +95,7 @@
     },
     {
       "name": "historias-gatunas",
-      "label": "Historias Gatunas (Trasfondos)",
+      "label": "Historias Gatunas y Trasfondos (Libros I y III)",
       "path": "packs/historias-gatunas",
       "type": "Item",
       "system": "cats-of-catthulhu",
@@ -99,8 +116,19 @@
       }
     },
     {
+      "name": "glamour-furia",
+      "label": "Glamour de Furia (Invocaciones, Rituales y Tomos)",
+      "path": "packs/glamour-furia",
+      "type": "Item",
+      "system": "cats-of-catthulhu",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
       "name": "reglas-nekonomicon",
-      "label": "El Nekonomicón (Reglas y Referencias)",
+      "label": "Biblioteca de Catthulhu (Reglas, Cultos y Mundos)",
       "path": "packs/reglas-nekonomicon",
       "type": "JournalEntry",
       "system": "cats-of-catthulhu",
@@ -111,12 +139,34 @@
     },
     {
       "name": "criaturas",
-      "label": "Criaturas y No-Gatos (Libro I)",
+      "label": "Bestiario, Bípedos y Amenazas (Libros I–III)",
       "path": "packs/criaturas",
       "type": "Actor",
       "system": "cats-of-catthulhu",
       "ownership": {
         "PLAYER": "LIMITED",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "gatoaventuras",
+      "label": "Gatoaventuras y Semillas (Solo DG)",
+      "path": "packs/gatoaventuras",
+      "type": "JournalEntry",
+      "system": "cats-of-catthulhu",
+      "ownership": {
+        "PLAYER": "NONE",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "tablas-mundos",
+      "label": "Tablas de Generación (Mundos de Catthulhu)",
+      "path": "packs/tablas-mundos",
+      "type": "RollTable",
+      "system": "cats-of-catthulhu",
+      "ownership": {
+        "PLAYER": "OBSERVER",
         "ASSISTANT": "OWNER"
       }
     },
@@ -134,22 +184,32 @@
   ],
   "packFolders": [
     {
-      "name": "Cats of Catthulhu — Personajes Gato",
+      "name": "Cats of Catthulhu — Personajes y Glamour",
       "sorting": "m",
       "color": "#1f5e66",
       "packs": [
         "arquetipos",
         "historias-gatunas",
-        "experiencias"
+        "experiencias",
+        "glamour-furia"
       ]
     },
     {
-      "name": "Cats of Catthulhu — El Nekonomicón y Mesa",
+      "name": "Cats of Catthulhu — Biblioteca y Bestiario",
       "sorting": "m",
       "color": "#4e273c",
       "packs": [
         "reglas-nekonomicon",
         "criaturas",
+        "tablas-mundos"
+      ]
+    },
+    {
+      "name": "Cats of Catthulhu — Director de Gatos",
+      "sorting": "m",
+      "color": "#2b3f44",
+      "packs": [
+        "gatoaventuras",
         "macros"
       ]
     }
@@ -176,7 +236,7 @@
   "secondaryTokenAttribute": "chuches",
   "url": "https://github.com/razorin/cats-of-catthulhu",
   "manifest": "https://github.com/razorin/cats-of-catthulhu/releases/latest/download/system.json",
-  "download": "https://github.com/razorin/cats-of-catthulhu/releases/download/v1.0.3/cats-of-catthulhu.zip",
+  "download": "https://github.com/razorin/cats-of-catthulhu/releases/download/v1.1.0/cats-of-catthulhu.zip",
   "readme": "https://github.com/razorin/cats-of-catthulhu/blob/main/README.md",
   "bugs": "https://github.com/razorin/cats-of-catthulhu/issues",
   "license": "MIT"

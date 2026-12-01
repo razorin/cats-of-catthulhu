@@ -6,7 +6,9 @@ const { ApplicationV2, HandlebarsApplicationMixin } = foundry.applications.api;
 
 /**
  * Asistente flotante del Director de Gatos (ApplicationV2, solo para el DG).
- * Centraliza Tiradas de Suerte, Simples Bípedos, Ponerle el cascabel al gato y gestión de Chuches/sesión.
+ * Centraliza Tiradas de Suerte, Simples Bípedos, Ponerle el cascabel al gato,
+ * gestión de Colonia/Manada/Corte, Generador de Fortalezas (Edda de Hierro) y
+ * referencias rápidas del Libro II y Libro III (Tabla de Gateríos por tamaño y 5 Reglas de Zarpa).
  */
 export class CatthulhuGMAssistant extends HandlebarsApplicationMixin(ApplicationV2) {
   static _instance = null;
@@ -15,8 +17,8 @@ export class CatthulhuGMAssistant extends HandlebarsApplicationMixin(Application
     id: "catthulhu-gm-assistant",
     classes: ["catthulhu", "catthulhu-gm-assistant"],
     position: {
-      width: 520,
-      height: "auto",
+      width: 580,
+      height: 680,
     },
     window: {
       title: "CATTHULHU.GM.Title",
@@ -30,6 +32,7 @@ export class CatthulhuGMAssistant extends HandlebarsApplicationMixin(Application
       rollBipedos: this._onRollBipedos,
       rollPercepcion: this._onRollPercepcion,
       ringTheBell: this._onRingTheBell,
+      rollFortress: this._onRollFortress,
       giveChuche: this._onGiveChuche,
       openCat: this._onOpenCat,
       resetSession: this._onResetSession,
@@ -60,25 +63,39 @@ export class CatthulhuGMAssistant extends HandlebarsApplicationMixin(Application
   async _prepareContext(options) {
     const context = await super._prepareContext(options);
     const cats = game.actors
-      .filter((a) => a.type === "gato")
+      .filter((a) => a.isPlayableCharacter)
       .sort((a, b) => a.name.localeCompare(b.name))
       .map((a) => ({
         id: a.id,
         name: a.name,
         img: a.img,
+        type: a.type,
+        typeLabel: game.i18n.localize(`TYPES.Actor.${a.type}`),
         arquetipo: a.arquetipo?.name ?? "—",
         actuaPrimero: Boolean(a.arquetipo?.system?.actuaPrimero),
         chuches: a.system.chuches.value,
         chuchesMax: a.system.chuches.max,
         heridas: a.system.heridas.value,
         estadoHerida: game.i18n.localize(a.system.estadoHeridaLabel),
-        vidas: a.system.vidas.value,
+        hasLives: a.hasSevenLives,
+        vidas: a.hasSevenLives ? a.system.vidas.value : null,
+        isFuria: a.type === "furia",
+        furiaStatus: a.type === "furia" ? `${a.system.estatus} · ${game.i18n.localize(a.system.estatusLabel)}` : "",
         muerto: a.system.sinVidas,
       }));
 
     return {
       ...context,
       cats,
+      scuffleMatrix: CATTHULHU.TABLA_GATERIOS_TAMANO.map((row) => ({
+        size: game.i18n.localize(row.sizeKey),
+        catVsTarget: game.i18n.localize(row.catVsTarget),
+        targetVsCat: game.i18n.localize(row.targetVsCat),
+      })),
+      reglasDeZarpa: CATTHULHU.REGLAS_DE_ZARPA.map((r) => ({
+        title: game.i18n.localize(r.title),
+        desc: game.i18n.localize(r.desc),
+      })),
       icons: CATTHULHU.ICONS,
     };
   }
@@ -130,6 +147,45 @@ export class CatthulhuGMAssistant extends HandlebarsApplicationMixin(Application
     });
   }
 
+  /** Lanza el Generador de Fortalezas de La Edda de Hierro (Libro III, págs. 67-68). */
+  static async _onRollFortress() {
+    const pack = game.packs.get(`${CATTHULHU.SYSTEM_ID}.tablas-mundos`);
+    if (!pack) {
+      ui.notifications?.warn(game.i18n.localize("CATTHULHU.GM.FortressPackMissing"));
+      return;
+    }
+    const tables = await pack.getDocuments();
+    const table = tables.find((t) => t.id === "catTblEddaFort01");
+    if (!table) {
+      ui.notifications?.warn(game.i18n.localize("CATTHULHU.GM.FortressPackMissing"));
+      return;
+    }
+
+    const pool = [...table.results.contents];
+    const picked = [];
+    const seenCats = new Set();
+    while (picked.length < 4 && pool.length > 0) {
+      const idx = Math.floor(Math.random() * pool.length);
+      const [item] = pool.splice(idx, 1);
+      const text = item.text || item.description || "";
+      const catMatch = text.match(/<strong>(.*?)<\/strong>/);
+      const cat = catMatch ? catMatch[1] : String(picked.length);
+      if (seenCats.has(cat) && pool.length >= 4 - picked.length) continue;
+      seenCats.add(cat);
+      picked.push(text);
+    }
+
+    const listHtml = picked.map((t) => `<li>${t}</li>`).join("");
+    await CatthulhuChat.postEventCard({
+      cssClass: "event-fortress",
+      icon: CATTHULHU.ICONS.fortress,
+      title: game.i18n.localize("CATTHULHU.GM.FortressCardTitle"),
+      subtitle: game.i18n.localize("CATTHULHU.GM.FortressCardSubtitle"),
+      body: `<ol class="cat-fortress-list">${listHtml}</ol>`,
+      footer: game.i18n.localize("CATTHULHU.GM.FortressCardFooter"),
+    });
+  }
+
   static async _onGiveChuche(_event, target) {
     const actor = game.actors.get(target.dataset.actorId);
     if (!actor) return;
@@ -138,7 +194,7 @@ export class CatthulhuGMAssistant extends HandlebarsApplicationMixin(Application
       await CatthulhuChat.postEventCard({
         actor,
         cssClass: "event-chuche-award",
-        icon: CATTHULHU.ICONS.chuche,
+        icon: actor.type === "perro" ? CATTHULHU.ICONS.bone : CATTHULHU.ICONS.chuche,
         title: game.i18n.localize("CATTHULHU.GM.AwardChucheTitle"),
         subtitle: actor.name,
         body: game.i18n.format("CATTHULHU.GM.AwardChucheBody", { name: actor.name }),
@@ -153,23 +209,23 @@ export class CatthulhuGMAssistant extends HandlebarsApplicationMixin(Application
   }
 
   static async _onResetSession() {
-    const cats = game.actors.filter((a) => a.type === "gato" && !a.system.sinVidas);
-    for (const cat of cats) {
-      await cat.reiniciarSesion({ curarHeridas: false });
+    const pcs = game.actors.filter((a) => a.isPlayableCharacter && !a.system.sinVidas);
+    for (const pc of pcs) {
+      await pc.reiniciarSesion({ curarHeridas: false });
     }
     ui.notifications?.info(
-      game.i18n.format("CATTHULHU.GM.ResetDone", { count: cats.length })
+      game.i18n.format("CATTHULHU.GM.ResetDone", { count: pcs.length })
     );
     this.render();
   }
 
   static async _onResetSessionHeal() {
-    const cats = game.actors.filter((a) => a.type === "gato" && !a.system.sinVidas);
-    for (const cat of cats) {
-      await cat.reiniciarSesion({ curarHeridas: true });
+    const pcs = game.actors.filter((a) => a.isPlayableCharacter && !a.system.sinVidas);
+    for (const pc of pcs) {
+      await pc.reiniciarSesion({ curarHeridas: true });
     }
     ui.notifications?.info(
-      game.i18n.format("CATTHULHU.GM.ResetHealDone", { count: cats.length })
+      game.i18n.format("CATTHULHU.GM.ResetHealDone", { count: pcs.length })
     );
     this.render();
   }

@@ -11,10 +11,14 @@
       "belicoso": false,
       "inmuneAturdir": false,
       "resumen": "Presa escurridiza (1dG). Al ser herida muere; al ser agarrada queda a merced del gato.",
-      "heridas": { "value": 0, "max": 3 },
+      "heridas": {
+        "value": 0,
+        "max": 3
+      },
       "descripcion": "<p>Pequeñas alimañas para las que los gatos cazadores han evolucionado. En Gateríos se consideran <strong>Presas</strong> y tiran un solo dado de Gato (1dG). Aturdir a un ratón lo hace volar, dejándolo semiinconsciente; herirlo lo mata al instante.</p>",
       "notas": "<p>Recuerda: como No-Gato, solo consigue éxito con 1–2 (Gatito Triste).</p>"
-    }
+    },
+    "folderKey": "base"
   },
   {
     "_id": "catCrit000000002",
@@ -28,10 +32,14 @@
       "belicoso": false,
       "inmuneAturdir": false,
       "resumen": "Presa diminuta (1dG) o espía menor del dios Insecto.",
-      "heridas": { "value": 0, "max": 3 },
+      "heridas": {
+        "value": 0,
+        "max": 3
+      },
       "descripcion": "<p>Cualquier insecto común —o un pequeño heraldo del dios Insecto— que se atreva a arrastrarse o volar al alcance de las zarpas de un gato. Tira 1dG en Gateríos y muere si sufre el efecto Herir.</p>",
       "notas": ""
-    }
+    },
+    "folderKey": "base"
   },
   {
     "_id": "catCrit000000003",
@@ -45,10 +53,14 @@
       "belicoso": true,
       "inmuneAturdir": false,
       "resumen": "Roedor agresivo con dientes afilados (2dG + 1 éxito automático).",
-      "heridas": { "value": 0, "max": 3 },
+      "heridas": {
+        "value": 0,
+        "max": 3
+      },
       "descripcion": "<p>Las ratas de alcantarilla y los siervos aguerridos del dios Rata no son simples presas indefensas: muerden con saña y luchan acorraladas. Cuenta con dientes afilados (éxito automático en Gateríos).</p>",
       "notas": "<p>Un Gatillo puede atrapar una rata de ciudad adulta con suerte.</p>"
-    }
+    },
+    "folderKey": "base"
   },
   {
     "_id": "catCrit000000004",
@@ -62,10 +74,14 @@
       "belicoso": false,
       "inmuneAturdir": false,
       "resumen": "Felino territorial dispuesto a bufar y disputar el callejón (2dG).",
-      "heridas": { "value": 0, "max": 3 },
+      "heridas": {
+        "value": 0,
+        "max": 3
+      },
       "descripcion": "<p>Un gato rival que defiende su territorio o un cubo de basura prometedor. Recuerda que <strong>Aturdir</strong> a otro gato cuenta como ganar la pelea sin derramar sangre; <strong>Herir</strong> es algo muy serio y provoca una herida real.</p>",
       "notas": "<p>Activa 'Belicoso' si este rival es un Gatillo veterano.</p>"
-    }
+    },
+    "folderKey": "base"
   },
   {
     "_id": "catCrit000000005",
@@ -79,10 +95,14 @@
       "belicoso": true,
       "inmuneAturdir": false,
       "resumen": "Rival grande y feroz con fauces peligrosas (2dG + 1 éxito automático).",
-      "heridas": { "value": 0, "max": 3 },
+      "heridas": {
+        "value": 0,
+        "max": 3
+      },
       "descripcion": "<p>Un perro grande y territorial. Se le puede aturdir bufándole, arqueando la espalda y erizando la cola para hacerle frenar temporalmente. Si agarra a un gato con sus fauces, podrá lanzarlo por los aires en el siguiente asalto que gane.</p>",
       "notas": "<p>Las heridas causadas por un gato apenas le hacen daño real debido a su tamaño.</p>"
-    }
+    },
+    "folderKey": "base"
   },
   {
     "_id": "catCrit000000006",
@@ -96,10 +116,14 @@
       "belicoso": false,
       "inmuneAturdir": false,
       "resumen": "Bípedo distraído (Simples Bípedos: necesita 2 éxitos para entender al gato).",
-      "heridas": { "value": 0, "max": 3 },
+      "heridas": {
+        "value": 0,
+        "max": 3
+      },
       "descripcion": "<p>Un humano corriente —mayordomo, vecino, guardián o propietario— que vive en la feliz ignorancia de la Gran Lucha. Entender incluso las necesidades más básicas de un gato es un <strong>Desafío Difícil</strong> para él (usa el botón <em>Simples Bípedos</em>). Influenciar su mente requiere contacto sereno y un Desafío Difícil (el Profeta Tigre es GATET).</p>",
       "notas": ""
-    }
+    },
+    "folderKey": "base"
   },
   {
     "_id": "catCrit000000007",
@@ -113,10 +137,14 @@
       "belicoso": true,
       "inmuneAturdir": false,
       "resumen": "Bípedo fanático al servicio de oscuras cábalas y rituales impíos (2dG + belicoso).",
-      "heridas": { "value": 0, "max": 3 },
+      "heridas": {
+        "value": 0,
+        "max": 3
+      },
       "descripcion": "<p>Miembro de una siniestra conspiración dedicada a recrear patrones físicos perfectos e invocar presencias de otras dimensiones. Puede ir armado con escobas, cuchillos rituales o redes para gatos.</p>",
       "notas": "<p>Si agarra a un gato con las manos, puede arrojarlo en el siguiente asalto.</p>"
-    }
+    },
+    "folderKey": "base"
   },
   {
     "_id": "catCrit000000008",
@@ -130,9 +158,643 @@
       "belicoso": true,
       "inmuneAturdir": true,
       "resumen": "Entidad sobrenatural enorme con demasiados ojos y tentáculos (usa Muerte Súbita).",
-      "heridas": { "value": 0, "max": 3 },
+      "heridas": {
+        "value": 0,
+        "max": 3
+      },
       "descripcion": "<p>Un monstruoso sirviente traído a través de una fisura dimensional como la de Purr-Niggupuaj. Demasiado grande y alienígena para notar los intentos normales de Aturdir o Herir; frenarlo requiere valor extremo, ingenio o un Gaterío a <strong>Muerte Súbita</strong>.</p>",
       "notas": "<p>El Director de Gatos puede permitir que afecte a múltiples combatientes a la vez.</p>"
+    },
+    "folderKey": "base"
+  },
+  {
+    "_id": "catCritMon000001",
+    "name": "Chuchgoth (Libro II)",
+    "type": "criatura",
+    "folderKey": "monstruos",
+    "img": "systems/cats-of-catthulhu/assets/icons/criatura.svg",
+    "system": {
+      "naturaleza": "noGato",
+      "tamano": "monstruoso",
+      "esPresa": false,
+      "belicoso": true,
+      "inmuneAturdir": true,
+      "resumen": "Bola de pelo colosal y ácida; provoca Herida + Presa simultáneamente con cada victoria.",
+      "heridas": {
+        "value": 0,
+        "max": 3
+      },
+      "descripcion": "<p>El terror dimensional más común: una inmensa bola de pelo regurgitada por Purr-Niggupuaj capaz de envolver un coche o una casa, exudando ácidos estomacales corrosivos. Ningún ataque felino ordinario llama su atención ni lo retrasa.</p>",
+      "notas": "<p><strong>Gateríos:</strong> Cada victoria inflige simultáneamente Herida y Presa. Detenerlo exige aplastarlo, explotarlo o quemarlo con gran fuerza.</p>"
+    }
+  },
+  {
+    "_id": "catCritMon000002",
+    "name": "Monstruo Animal (Ritual Mayor)",
+    "type": "criatura",
+    "folderKey": "monstruos",
+    "img": "systems/cats-of-catthulhu/assets/icons/criatura.svg",
+    "system": {
+      "naturaleza": "noGato",
+      "tamano": "monstruoso",
+      "esPresa": false,
+      "belicoso": true,
+      "inmuneAturdir": false,
+      "resumen": "Bestia gigantesca y demoníaca; invulnerable a heridas felinas, pero puede ser Aturdida.",
+      "heridas": {
+        "value": 0,
+        "max": 3
+      },
+      "descripcion": "<p>Invocado mediante un ritual mayor, adopta la forma titánica y demoníaca de un animal común que ataca en frenesí mecánico.</p>",
+      "notas": "<p><strong>Gateríos:</strong> Un gato no puede herirlo, pero un ataque triunfante sí puede aturdirlo. Solo un aquelarre de Fftar-Axlan con su Nombre Secreto puede desterrarlo si lo atraen al círculo ceremonial.</p>"
+    }
+  },
+  {
+    "_id": "catCritMon000003",
+    "name": "El Catnip que Cayó del Cielo",
+    "type": "criatura",
+    "folderKey": "monstruos",
+    "img": "systems/cats-of-catthulhu/assets/icons/criatura.svg",
+    "system": {
+      "naturaleza": "noGato",
+      "tamano": "monstruoso",
+      "esPresa": false,
+      "belicoso": false,
+      "inmuneAturdir": true,
+      "resumen": "Plaga cósmica gaseosa que corrompe y absorbe las mentes felinas a través del Sueño.",
+      "heridas": {
+        "value": 0,
+        "max": 3
+      },
+      "descripcion": "<p>Llega como un meteorito helado que se deshace en una nube luminosa. Los gatos de la zona pierden el control hasta marchar al centro para que sus mentes sean absorbidas.</p>",
+      "notas": "<p><strong>Contramedida:</strong> Se detecta primero en el Sueño como zarcillos aromáticos tentadores; vencerlo exige evacuar a los gatos o desplegar una contramedida soñada.</p>"
+    }
+  },
+  {
+    "_id": "catCritMon000004",
+    "name": "Los Miau-Go (de Yuckuth)",
+    "type": "criatura",
+    "folderKey": "monstruos",
+    "img": "systems/cats-of-catthulhu/assets/icons/criatura.svg",
+    "system": {
+      "naturaleza": "noGato",
+      "tamano": "monstruoso",
+      "esPresa": false,
+      "belicoso": true,
+      "inmuneAturdir": true,
+      "resumen": "Gatos fúngicos alienígenas parcialmente inmateriales que cosechan cerebros en burbujas metálicas.",
+      "heridas": {
+        "value": 0,
+        "max": 3
+      },
+      "descripcion": "<p>Criaturas de cabeza felina, pelaje de tiras fúngicas y tentáculos afilados como escalpelos de diamante. Se desmaterializan en ángulos imposibles para viajar a su helado planeta Yuckuth.</p>",
+      "notas": "<p><strong>Gateríos:</strong> No se les puede combatir con Gateríos normales por su solidez variable. Capturan gatos enteros o cerebros humanos en burbujas dimensionales.</p>"
+    }
+  },
+  {
+    "_id": "catCritMon000005",
+    "name": "Bípedo con Pistola (Peligro)",
+    "type": "criatura",
+    "folderKey": "monstruos",
+    "img": "systems/cats-of-catthulhu/assets/icons/criatura.svg",
+    "system": {
+      "naturaleza": "noGato",
+      "tamano": "grande",
+      "esPresa": false,
+      "belicoso": true,
+      "inmuneAturdir": false,
+      "resumen": "Arma letal a distancia; si acierta causa Herida (o muerte instantánea si el gato se interpone).",
+      "heridas": {
+        "value": 0,
+        "max": 3
+      },
+      "descripcion": "<p>Un humano armado con una pistola. Si el tirador está lejos, lo más sensato es Esquivar o distraerlo para que no dispare de nuevo.</p>",
+      "notas": "<p><strong>Gateríos:</strong> Si el tirador gana, causa 1 Herida. Intentar un Agarre para interceptar el disparo dirigido a otro puede provocar muerte instantánea.</p>"
+    }
+  },
+  {
+    "_id": "catCritMon000006",
+    "name": "Coche en Marcha (Peligro)",
+    "type": "criatura",
+    "folderKey": "monstruos",
+    "img": "systems/cats-of-catthulhu/assets/icons/criatura.svg",
+    "system": {
+      "naturaleza": "noGato",
+      "tamano": "monstruoso",
+      "esPresa": false,
+      "belicoso": true,
+      "inmuneAturdir": true,
+      "resumen": "Imposible de herir o aturdir; esquivar con éxito permite intentar un Empujón que desvíe al conductor.",
+      "heridas": {
+        "value": 0,
+        "max": 3
+      },
+      "descripcion": "<p>Un vehículo conducido con intención de atropellar es tan letal como una pistola. Entrar por una ventanilla abierta supone un desafío Extremo incluso para un Gatillo o Gatóbata.</p>",
+      "notas": "<p><strong>Gateríos:</strong> Si el gato logra Esquivar con éxito, en el asalto siguiente puede intentar un Empujón para que el conductor dé un volantazo.</p>"
+    }
+  },
+  {
+    "_id": "catCritBip000001",
+    "name": "Infante (Bípedo)",
+    "type": "criatura",
+    "folderKey": "bipedos",
+    "img": "systems/cats-of-catthulhu/assets/icons/criatura.svg",
+    "system": {
+      "naturaleza": "noGato",
+      "tamano": "gato",
+      "esPresa": false,
+      "belicoso": false,
+      "inmuneAturdir": false,
+      "resumen": "Cría humana ruidosa, torpe y de agarre peligroso sin malicia.",
+      "heridas": {
+        "value": 0,
+        "max": 3
+      },
+      "descripcion": "<p>Humanos diminutos que tiran de la cola y aprietan demasiado fuerte porque todavía no comprenden cómo tratar a un gato.</p>",
+      "notas": ""
+    }
+  },
+  {
+    "_id": "catCritBip000002",
+    "name": "Grandullón (Bípedo)",
+    "type": "criatura",
+    "folderKey": "bipedos",
+    "img": "systems/cats-of-catthulhu/assets/icons/criatura.svg",
+    "system": {
+      "naturaleza": "noGato",
+      "tamano": "grande",
+      "esPresa": false,
+      "belicoso": false,
+      "inmuneAturdir": false,
+      "resumen": "Humano corpulento, lento pero difícil de mover o distraer.",
+      "heridas": {
+        "value": 0,
+        "max": 3
+      },
+      "descripcion": "<p>Bípedo de gran tamaño; sus pisadas retumban y cuesta mucho empujarlo, pero suele ser predecible.</p>",
+      "notas": ""
+    }
+  },
+  {
+    "_id": "catCritBip000003",
+    "name": "Gente Buena (Bípedo)",
+    "type": "criatura",
+    "folderKey": "bipedos",
+    "img": "systems/cats-of-catthulhu/assets/icons/criatura.svg",
+    "system": {
+      "naturaleza": "noGato",
+      "tamano": "grande",
+      "esPresa": false,
+      "belicoso": false,
+      "inmuneAturdir": false,
+      "resumen": "Aliado humano que abre latas, acaricia y acude a los maullidos.",
+      "heridas": {
+        "value": 0,
+        "max": 3
+      },
+      "descripcion": "<p>Bípedos bien entrenados por la Gran Idea: dejan cuencos de leche, abren puertas y ofrecen caricias ideales para recuperar Chuches.</p>",
+      "notas": ""
+    }
+  },
+  {
+    "_id": "catCritBip000004",
+    "name": "Lanzador (Gente Mala)",
+    "type": "criatura",
+    "folderKey": "bipedos",
+    "img": "systems/cats-of-catthulhu/assets/icons/criatura.svg",
+    "system": {
+      "naturaleza": "noGato",
+      "tamano": "grande",
+      "esPresa": false,
+      "belicoso": true,
+      "inmuneAturdir": false,
+      "resumen": "Humano hostil que arroja zapatos, cubos de agua o piedras a los gatos.",
+      "heridas": {
+        "value": 0,
+        "max": 3
+      },
+      "descripcion": "<p>Odia a los felinos y ataca a distancia arrojando lo primero que encuentra. Mantiene a los gatos alejados de ventanas y tapias.</p>",
+      "notas": ""
+    }
+  },
+  {
+    "_id": "catCritBip000005",
+    "name": "Cortador (Gente Mala)",
+    "type": "criatura",
+    "folderKey": "bipedos",
+    "img": "systems/cats-of-catthulhu/assets/icons/criatura.svg",
+    "system": {
+      "naturaleza": "noGato",
+      "tamano": "grande",
+      "esPresa": false,
+      "belicoso": true,
+      "inmuneAturdir": false,
+      "resumen": "Veterinario o trampero temido con redes, jaulas y agujas.",
+      "heridas": {
+        "value": 0,
+        "max": 3
+      },
+      "descripcion": "<p>Humano armado con jaulas, guantes gruesos o instrumentos cortantes que busca atrapar, encerrar o pinchar a los gatos.</p>",
+      "notas": ""
+    }
+  },
+  {
+    "_id": "catCritBip000006",
+    "name": "Cascarrabias (Gente Mala)",
+    "type": "criatura",
+    "folderKey": "bipedos",
+    "img": "systems/cats-of-catthulhu/assets/icons/criatura.svg",
+    "system": {
+      "naturaleza": "noGato",
+      "tamano": "grande",
+      "esPresa": false,
+      "belicoso": true,
+      "inmuneAturdir": false,
+      "resumen": "Vecino malhumorado con escoba que patrulla su propiedad.",
+      "heridas": {
+        "value": 0,
+        "max": 3
+      },
+      "descripcion": "<p>Refunfuñón implacable que espanta a escobazos a cualquier gato que pise su jardín o maúlle bajo su ventana.</p>",
+      "notas": ""
+    }
+  },
+  {
+    "_id": "catCritBip000007",
+    "name": "Loco de los Pájaros / Bichos",
+    "type": "criatura",
+    "folderKey": "bipedos",
+    "img": "systems/cats-of-catthulhu/assets/icons/criatura.svg",
+    "system": {
+      "naturaleza": "noGato",
+      "tamano": "grande",
+      "esPresa": false,
+      "belicoso": false,
+      "inmuneAturdir": false,
+      "resumen": "Humano obsesionado con aves o insectos (posible peón de cultos rivales).",
+      "heridas": {
+        "value": 0,
+        "max": 3
+      },
+      "descripcion": "<p>Bípedo excéntrico que alimenta bandadas de pájaros o colecciona insectos, a menudo bajo la influencia inconsciente de cultos enemigos de los gatos.</p>",
+      "notas": ""
+    }
+  },
+  {
+    "_id": "catCritCan000001",
+    "name": "Astracopth el Perrero",
+    "type": "criatura",
+    "folderKey": "canino",
+    "img": "systems/cats-of-catthulhu/assets/icons/criatura.svg",
+    "system": {
+      "naturaleza": "noGato",
+      "tamano": "monstruoso",
+      "esPresa": false,
+      "belicoso": true,
+      "inmuneAturdir": true,
+      "resumen": "Entidad perrera de piel púrpura nudosa con un cinturón de collares de perro.",
+      "heridas": {
+        "value": 0,
+        "max": 3
+      },
+      "descripcion": "<p>Se aparece como un humano gigantesco normal para los bípedos, pero los perros ven su piel púrpura nudosa y su cinturón de collares. Acecha a canes solitarios para encerrarlos en su perrera interdimensional.</p>",
+      "notas": ""
+    }
+  },
+  {
+    "_id": "catCritCan000002",
+    "name": "Pseudocán",
+    "type": "criatura",
+    "folderKey": "canino",
+    "img": "systems/cats-of-catthulhu/assets/icons/criatura.svg",
+    "system": {
+      "naturaleza": "noGato",
+      "tamano": "grande",
+      "esPresa": false,
+      "belicoso": true,
+      "inmuneAturdir": false,
+      "resumen": "Metamorfo ácido que imita cachorrillos silenciosos y crece al devorar presas.",
+      "heridas": {
+        "value": 0,
+        "max": 3
+      },
+      "descripcion": "<p>En su forma real es un pegote informe que quema como ácido al contacto. Se infiltra en protectoras imitando cachorros silenciosos y vacía las jaulas durante la noche.</p>",
+      "notas": ""
+    }
+  },
+  {
+    "_id": "catCritCan000003",
+    "name": "Habitante de la Gran Estirpe de Yipp",
+    "type": "criatura",
+    "folderKey": "canino",
+    "img": "systems/cats-of-catthulhu/assets/icons/criatura.svg",
+    "system": {
+      "naturaleza": "noGato",
+      "tamano": "grande",
+      "esPresa": false,
+      "belicoso": true,
+      "inmuneAturdir": false,
+      "resumen": "Intercambia su mente a través de eones con cuerpos de perros.",
+      "heridas": {
+        "value": 0,
+        "max": 3
+      },
+      "descripcion": "<p>De piel desnuda amarilla, ojos negros saltones, patas tentaculares y lengua pegajosa, transfiere su conciencia a cuerpos caninos del presente mientras encierra la mente del perro en la ciudad futurista de Yipp.</p>",
+      "notas": ""
+    }
+  },
+  {
+    "_id": "catCritCan000004",
+    "name": "Juguete Chillón del Espacio Exterior",
+    "type": "criatura",
+    "folderKey": "canino",
+    "img": "systems/cats-of-catthulhu/assets/icons/criatura.svg",
+    "system": {
+      "naturaleza": "noGato",
+      "tamano": "gato",
+      "esPresa": false,
+      "belicoso": true,
+      "inmuneAturdir": false,
+      "resumen": "Parásito interdimensional camuflado de juguete que provoca accidentes y chilla al romperse.",
+      "heridas": {
+        "value": 0,
+        "max": 3
+      },
+      "descripcion": "<p>Se alimenta del sufrimiento humano colocándose donde cause tropiezos. Si se rompe su caparazón colorido, revela un cuerpo gelatinoso iridiscente y ataca con un alarido atroz.</p>",
+      "notas": ""
+    }
+  },
+  {
+    "_id": "catCritCan000005",
+    "name": "Puggens (Cazador Espiritual)",
+    "type": "criatura",
+    "folderKey": "canino",
+    "img": "systems/cats-of-catthulhu/assets/icons/criatura.svg",
+    "system": {
+      "naturaleza": "noGato",
+      "tamano": "monstruoso",
+      "esPresa": false,
+      "belicoso": true,
+      "inmuneAturdir": true,
+      "resumen": "Carlino colosal de ojos infernales y lenguas de fuego, señor de los Retrievers Nocturnos.",
+      "heridas": {
+        "value": 0,
+        "max": 3
+      },
+      "descripcion": "<p>Antiguo alfa primitivo del mundo espiritual que se deleita abatiendo grandes presas y poniendo a prueba a las manadas dignas.</p>",
+      "notas": ""
+    }
+  },
+  {
+    "_id": "catCritCan000006",
+    "name": "Retriever Nocturno",
+    "type": "criatura",
+    "folderKey": "canino",
+    "img": "systems/cats-of-catthulhu/assets/icons/criatura.svg",
+    "system": {
+      "naturaleza": "noGato",
+      "tamano": "grande",
+      "esPresa": false,
+      "belicoso": true,
+      "inmuneAturdir": false,
+      "resumen": "Labrador alado completamente silencioso al servicio de Puggens.",
+      "heridas": {
+        "value": 0,
+        "max": 3
+      },
+      "descripcion": "<p>Vuela sin emitir el menor sonido para rastrear presas o acudir en ayuda de siervos de Chuch’Thra.</p>",
+      "notas": ""
+    }
+  },
+  {
+    "_id": "catCritCan000007",
+    "name": "Lobo / Coyote de Manada Salvaje",
+    "type": "criatura",
+    "folderKey": "canino",
+    "img": "systems/cats-of-catthulhu/assets/icons/criatura.svg",
+    "system": {
+      "naturaleza": "noGato",
+      "tamano": "grande",
+      "esPresa": false,
+      "belicoso": true,
+      "inmuneAturdir": false,
+      "resumen": "Cánido salvaje que ha dado la espalda a la Gran Promesa y caza mascotas.",
+      "heridas": {
+        "value": 0,
+        "max": 3
+      },
+      "descripcion": "<p>Veneran lo Salvaje y son susceptibles a los avatares lupinos de Grrrlathotep.</p>",
+      "notas": ""
+    }
+  },
+  {
+    "_id": "catCritCan000008",
+    "name": "Mapache (Hermandad de la Gloria Argéntea)",
+    "type": "criatura",
+    "folderKey": "canino",
+    "img": "systems/cats-of-catthulhu/assets/icons/criatura.svg",
+    "system": {
+      "naturaleza": "noGato",
+      "tamano": "gato",
+      "esPresa": false,
+      "belicoso": true,
+      "inmuneAturdir": false,
+      "resumen": "Bandido enmascarado astuto de patas diestras que saquea basura y secretos.",
+      "heridas": {
+        "value": 0,
+        "max": 3
+      },
+      "descripcion": "<p>Miembro de la astuta Hermandad de la Gloria Argéntea, capaz de abrir pestillos y tender emboscadas nocturnas.</p>",
+      "notas": ""
+    }
+  },
+  {
+    "_id": "catCritCan000009",
+    "name": "Zarimüerto (Zarigüeya)",
+    "type": "criatura",
+    "folderKey": "canino",
+    "img": "systems/cats-of-catthulhu/assets/icons/criatura.svg",
+    "system": {
+      "naturaleza": "noGato",
+      "tamano": "gato",
+      "esPresa": false,
+      "belicoso": false,
+      "inmuneAturdir": false,
+      "resumen": "Siniestra zarigüeya que finge la muerte con inquietante convicción.",
+      "heridas": {
+        "value": 0,
+        "max": 3
+      },
+      "descripcion": "<p>Criatura nocturna de mirada vidriosa y dientes afilados que desorienta a perros y gatos fingiendo caer fulminada.</p>",
+      "notas": ""
+    }
+  },
+  {
+    "_id": "catCritMun000001",
+    "name": "Demonio de la Puerta (Furia)",
+    "type": "criatura",
+    "folderKey": "mundos",
+    "img": "systems/cats-of-catthulhu/assets/icons/furia.svg",
+    "system": {
+      "naturaleza": "noGato",
+      "tamano": "monstruoso",
+      "esPresa": false,
+      "belicoso": true,
+      "inmuneAturdir": true,
+      "resumen": "Guardián colosal que escupe fuego y exige música horrible o negociación para abrir una Puerta.",
+      "heridas": {
+        "value": 0,
+        "max": 3
+      },
+      "descripcion": "<p>Custodia las Puertas entre Furia y otros mundos. Solo permite el paso mediante el ritual <em>Llamar al cambio</em> o amenazado con el tomo <em>Espejo ardiente</em>.</p>",
+      "notas": ""
+    }
+  },
+  {
+    "_id": "catCritMun000002",
+    "name": "Perro de Montar / Liebre de Montar (Furia)",
+    "type": "criatura",
+    "folderKey": "mundos",
+    "img": "systems/cats-of-catthulhu/assets/icons/perro.svg",
+    "system": {
+      "naturaleza": "noGato",
+      "tamano": "grande",
+      "esPresa": false,
+      "belicoso": true,
+      "inmuneAturdir": false,
+      "resumen": "Montura de la División de Caballería y exploradores de las Cortes de Furia.",
+      "heridas": {
+        "value": 0,
+        "max": 3
+      },
+      "descripcion": "<p>Bestia ensillada y a veces acorazada que lleva a los Caballeros de Furia al campo de batalla.</p>",
+      "notas": ""
+    }
+  },
+  {
+    "_id": "catCritMun000003",
+    "name": "Lobo de Fenrir (La Edda de Hierro)",
+    "type": "criatura",
+    "folderKey": "mundos",
+    "img": "systems/cats-of-catthulhu/assets/icons/criatura.svg",
+    "system": {
+      "naturaleza": "noGato",
+      "tamano": "grande",
+      "esPresa": false,
+      "belicoso": true,
+      "inmuneAturdir": false,
+      "resumen": "Seguidor de Fenrir que busca apagar las hogueras y devorar el sol en el Gatnarok.",
+      "heridas": {
+        "value": 0,
+        "max": 3
+      },
+      "descripcion": "<p>Echan tierra o agua sobre las antorchas y acechan los alrededores de las fortalezas de Midgard.</p>",
+      "notas": ""
+    }
+  },
+  {
+    "_id": "catCritMun000004",
+    "name": "Serpiente de Jormungandr (La Edda de Hierro)",
+    "type": "criatura",
+    "folderKey": "mundos",
+    "img": "systems/cats-of-catthulhu/assets/icons/criatura.svg",
+    "system": {
+      "naturaleza": "noGato",
+      "tamano": "gato",
+      "esPresa": false,
+      "belicoso": true,
+      "inmuneAturdir": false,
+      "resumen": "Sierpe maquinadora de planes inescrutables; enemiga jurada de los Gatóbatas.",
+      "heridas": {
+        "value": 0,
+        "max": 3
+      },
+      "descripcion": "<p>Cuando una serpiente de la prole de Jormungandr entra en una fortaleza, los malos presagios no tardan en cumplirse.</p>",
+      "notas": ""
+    }
+  },
+  {
+    "_id": "catCritMun000005",
+    "name": "Ardilla de Ratatosk (La Edda de Hierro)",
+    "type": "criatura",
+    "folderKey": "mundos",
+    "img": "systems/cats-of-catthulhu/assets/icons/criatura.svg",
+    "system": {
+      "naturaleza": "noGato",
+      "tamano": "presa",
+      "esPresa": true,
+      "belicoso": false,
+      "inmuneAturdir": false,
+      "resumen": "Espía y mensajera de calumnias al servicio del Susurrador (1dG).",
+      "heridas": {
+        "value": 0,
+        "max": 3
+      },
+      "descripcion": "<p>Salta de tejado en tejado sembrando rumores destructivos y discordia entre los gatos y bípedos del fuerte.</p>",
+      "notas": ""
+    }
+  },
+  {
+    "_id": "catCritMun000006",
+    "name": "Robo-gato (Guerreros de las Galaxias)",
+    "type": "criatura",
+    "folderKey": "mundos",
+    "img": "systems/cats-of-catthulhu/assets/icons/criatura.svg",
+    "system": {
+      "naturaleza": "noGato",
+      "tamano": "gato",
+      "esPresa": false,
+      "belicoso": true,
+      "inmuneAturdir": true,
+      "resumen": "Autómata felino imperial creado en las fábricas de Gatooine.",
+      "heridas": {
+        "value": 0,
+        "max": 3
+      },
+      "descripcion": "<p>La peor abominación imaginable para un gato espacial: silencioso, metálico e inmune al miedo, vinculado a la señal de la fábrica de Proyecto.</p>",
+      "notas": ""
+    }
+  },
+  {
+    "_id": "catCritMun000007",
+    "name": "Perro Soldado Imperial (Guerreros de las Galaxias)",
+    "type": "criatura",
+    "folderKey": "mundos",
+    "img": "systems/cats-of-catthulhu/assets/icons/perro.svg",
+    "system": {
+      "naturaleza": "noGato",
+      "tamano": "grande",
+      "esPresa": false,
+      "belicoso": true,
+      "inmuneAturdir": false,
+      "resumen": "Infantería canina del Empurrador Cymric en el planeta Gatooine.",
+      "heridas": {
+        "value": 0,
+        "max": 3
+      },
+      "descripcion": "<p>Patrulla las dunas y las instalaciones imperiales siguiendo el rastro de gatos rebeldes.</p>",
+      "notas": ""
+    }
+  },
+  {
+    "_id": "catCritMun000008",
+    "name": "El Perro Negro (Sirviente Mayor de lo Salvaje)",
+    "type": "criatura",
+    "folderKey": "mundos",
+    "img": "systems/cats-of-catthulhu/assets/icons/criatura.svg",
+    "system": {
+      "naturaleza": "noGato",
+      "tamano": "monstruoso",
+      "esPresa": false,
+      "belicoso": true,
+      "inmuneAturdir": true,
+      "resumen": "Cánido monstruoso cuyo mordisco extiende la maldición de la licantropía.",
+      "heridas": {
+        "value": 0,
+        "max": 3
+      },
+      "descripcion": "<p>Sirviente Mayor de lo Salvaje (Libro II, pág. 95) decidido a transformar a la humanidad en lobos bajo la luna llena.</p>",
+      "notas": ""
     }
   }
 ]

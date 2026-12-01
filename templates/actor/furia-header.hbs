@@ -1,0 +1,139 @@
+<header class="cat-sheet-header {{#if system.sinVidas}}is-deceased{{/if}}">
+  <div class="cat-header-top">
+    <div class="cat-portrait-frame" data-action="onEditImage" data-field="img" data-tooltip="{{localize 'CATTHULHU.Sheet.ChangePortrait'}}">
+      <img class="cat-portrait-img" src="{{actor.img}}" alt="{{actor.name}}" />
+      <span class="cat-portrait-overlay"><i class="fas fa-camera"></i></span>
+    </div>
+
+    <div class="cat-header-identity">
+      <div class="cat-name-row">
+        <input
+          class="cat-name-input"
+          type="text"
+          name="name"
+          value="{{actor.name}}"
+          placeholder="{{localize 'CATTHULHU.Furia.NamePlaceholder'}}"
+        />
+        {{#if arquetipo}}
+        <span class="cat-arch-pill" data-action="openItem" data-item-id="{{arquetipo.id}}" data-tooltip="{{arquetipo.system.siempre}}">
+          <img src="{{arquetipo.img}}" alt="" />
+          <span>{{arquetipo.name}}</span>
+        </span>
+        {{/if}}
+      </div>
+
+      {{!-- Franja cortesana rápida: Estatus, Corte y Fama --}}
+      <div class="cat-furia-status-strip">
+        <span class="cat-tag tag-gold" data-tooltip="{{estatusDesc}}">
+          <img src="{{icons.crown}}" alt="" class="cat-inline-xs" /> {{localize "CATTHULHU.Furia.StatusLabel"}} {{system.estatus}} · {{estatusLabel}}
+        </span>
+        <span class="cat-tag tag-teal">{{corteLabel}}</span>
+        <span class="cat-tag tag-subtle">{{localize "CATTHULHU.Furia.FameLabel"}}: {{famaLabel}}</span>
+        {{#if system.desterrado}}
+        <span class="cat-tag tag-plum"><i class="fas fa-ban"></i> {{localize "CATTHULHU.Furia.Exiled"}}</span>
+        {{/if}}
+      </div>
+
+      {{#if system.sinVidas}}
+      <div class="cat-deceased-banner">
+        <span><i class="fas fa-star"></i> {{localize "CATTHULHU.Lives.DeceasedBanner"}}</span>
+        <button type="button" class="cat-btn-mini" data-action="reviveCat">
+          <i class="fas fa-undo"></i> {{localize "CATTHULHU.Lives.Revive"}}
+        </button>
+      </div>
+      {{/if}}
+
+      <div class="cat-action-bar">
+        <button type="button" class="cat-btn cat-btn-primary" data-action="rollChallenge" data-difficulty="normal" {{#if system.sinVidas}}disabled{{/if}}>
+          <img src="{{icons.dieHappy}}" alt="" class="cat-btn-die" />
+          <span>{{localize "CATTHULHU.Actions.Challenge"}}</span>
+        </button>
+        <button type="button" class="cat-btn cat-btn-scuffle" data-action="rollScuffle" {{#if system.sinVidas}}disabled{{/if}}>
+          <i class="fas fa-bolt"></i>
+          <span>{{localize "CATTHULHU.Actions.Scuffle"}}</span>
+        </button>
+        <button type="button" class="cat-btn cat-btn-subtle" data-action="rollPerception" data-tooltip="{{localize 'CATTHULHU.Actions.PerceptionHint'}}" {{#if system.sinVidas}}disabled{{/if}}>
+          <i class="fas fa-eye"></i>
+          <span>{{localize "CATTHULHU.Actions.Perception"}}</span>
+        </button>
+        <button type="button" class="cat-btn cat-btn-plum" data-action="rollDeathsDoor" data-tooltip="{{localize 'CATTHULHU.DeathsDoor.Desc'}}" {{#if (or system.sinVidas system.enUltimaVida)}}disabled{{/if}}>
+          <i class="fas fa-skull"></i>
+          <span>{{localize "CATTHULHU.Actions.DeathsDoor"}}</span>
+        </button>
+      </div>
+    </div>
+  </div>
+
+  {{!-- Franja de recursos: Chuches, Heridas y 7 Vidas --}}
+  <div class="cat-resources-strip">
+    <div class="cat-resource-box box-chuches">
+      <div class="cat-resource-head">
+        <span class="cat-resource-title">{{localize "CATTHULHU.Resources.Chuches"}}</span>
+        {{#if canPettingCure}}
+        <button type="button" class="cat-pill-action" data-action="pettingCure" data-tooltip="{{localize 'CATTHULHU.PettingCure.Tooltip'}}">
+          <i class="fas fa-hand-sparkles"></i> {{localize "CATTHULHU.PettingCure.Button"}}
+        </button>
+        {{else}}
+        <span class="cat-resource-hint">{{localize "CATTHULHU.Resources.ChuchesHint"}}</span>
+        {{/if}}
+      </div>
+      <div class="cat-token-row">
+        {{#each chucheSlots}}
+        <button type="button" class="cat-token-btn {{#if filled}}is-active{{else}}is-empty{{/if}}" data-action="setChuche" data-index="{{index}}">
+          <img src="{{../icons.chuche}}" alt="Chuche" />
+        </button>
+        {{/each}}
+      </div>
+    </div>
+
+    <div class="cat-resource-box box-heridas state-{{system.estadoHerida}}">
+      <div class="cat-resource-head">
+        <span class="cat-resource-title">{{localize "CATTHULHU.Resources.Wounds"}}</span>
+        <span class="cat-wound-status" data-tooltip="{{woundStateDesc}}">{{woundStateLabel}}</span>
+      </div>
+      <div class="cat-token-row">
+        {{#each heridaSlots}}
+        <button type="button" class="cat-token-btn cat-wound-btn {{#if filled}}is-active{{else}}is-empty{{/if}}" data-action="setHerida" data-index="{{index}}">
+          {{#if filled}}
+          <img src="{{../icons.wound}}" alt="Herida" />
+          {{else}}
+          <img src="{{../icons.woundEmpty}}" alt="Sin herida" />
+          {{/if}}
+        </button>
+        {{/each}}
+        {{#if (gt system.heridas.value 0)}}
+        <div class="cat-heal-actions">
+          {{#if (gt system.vidas.value 1)}}
+          <button type="button" class="cat-btn-mini" data-action="healWithLife" data-tooltip="{{localize 'CATTHULHU.Recovery.LifeTooltip'}}">
+            <i class="fas fa-eye"></i> -1
+          </button>
+          {{/if}}
+          {{#if (gt system.chuches.value 0)}}
+          <button type="button" class="cat-btn-mini" data-action="healWithChuche" data-tooltip="{{localize 'CATTHULHU.Recovery.ChucheTooltip'}}">
+            <i class="fas fa-fish"></i> -1
+          </button>
+          {{/if}}
+        </div>
+        {{/if}}
+      </div>
+    </div>
+
+    <div class="cat-resource-box box-vidas {{#if system.enUltimaVida}}is-last-life{{/if}}">
+      <div class="cat-resource-head">
+        <span class="cat-resource-title">{{localize "CATTHULHU.Resources.Lives"}}</span>
+        <span class="cat-life-label">{{vidaEstadoLabel}}</span>
+      </div>
+      <div class="cat-token-row cat-lives-row">
+        {{#each vidaSlots}}
+        <button type="button" class="cat-token-btn cat-life-btn {{#if filled}}is-active{{else}}is-empty{{/if}}" data-action="setVida" data-index="{{index}}">
+          {{#if filled}}
+          <img src="{{../icons.lifeActive}}" alt="Vida" />
+          {{else}}
+          <img src="{{../icons.lifeSpent}}" alt="Vida gastada" />
+          {{/if}}
+        </button>
+        {{/each}}
+      </div>
+    </div>
+  </div>
+</header>

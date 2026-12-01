@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
+  <defs>
+    <radialGradient id="furiaBg" cx="50%" cy="42%" r="58%">
+      <stop offset="0%" stop-color="#4e233b"/>
+      <stop offset="60%" stop-color="#17333b"/>
+      <stop offset="100%" stop-color="#0b1316"/>
+    </radialGradient>
+  </defs>
+  <rect width="128" height="128" rx="18" fill="url(#furiaBg)" stroke="#eee564" stroke-width="4"/>
+  <!-- Fae wings behind cat -->
+  <path d="M64 62 C44 38 16 32 14 54 C12 72 34 78 52 74 Z" fill="#1d5c64" fill-opacity="0.7" stroke="#eee564" stroke-width="2.5"/>
+  <path d="M64 62 C84 38 112 32 114 54 C116 72 94 78 76 74 Z" fill="#1d5c64" fill-opacity="0.7" stroke="#eee564" stroke-width="2.5"/>
+  <!-- Cat head with pointed ears -->
+  <path d="M44 48 L39 24 L57 38 C61 37 67 37 71 38 L89 24 L84 48 C90 56 92 67 88 78 C84 89 75 96 64 96 C53 96 44 89 40 78 C36 67 38 56 44 48 Z" fill="#0f1d22" stroke="#eee564" stroke-width="3" stroke-linejoin="round"/>
+  <!-- Masquerade domino mask -->
+  <path d="M39 58 Q51 50 64 58 Q77 50 89 58 Q86 71 74 71 Q67 71 64 65 Q61 71 54 71 Q42 71 39 58 Z" fill="#6b2546" stroke="#eee564" stroke-width="2.2"/>
+  <!-- Glowing eyes -->
+  <ellipse cx="52" cy="61" rx="5.5" ry="3.2" fill="#eee564"/>
+  <ellipse cx="76" cy="61" rx="5.5" ry="3.2" fill="#eee564"/>
+  <ellipse cx="52" cy="61" rx="1.6" ry="3" fill="#0d1315"/>
+  <ellipse cx="76" cy="61" rx="1.6" ry="3" fill="#0d1315"/>
+  <!-- Crown above ears -->
+  <path d="M51 28 L55 16 L64 23 L73 16 L77 28 Z" fill="#eee564" stroke="#0d1315" stroke-width="1.8" stroke-linejoin="round"/>
+  <!-- Nose -->
+  <polygon points="60,74 68,74 64,79" fill="#df819f"/>
+  <path d="M57 83 Q64 87 71 83" fill="none" stroke="#eee564" stroke-width="2" stroke-linecap="round"/>
+</svg>

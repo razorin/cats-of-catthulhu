@@ -1,0 +1,173 @@
+<section class="tab cat-tab-panel {{tab.cssClass}}" data-group="primary" data-tab="ficha">
+  <div class="cat-ficha-grid">
+    {{!-- COLUMNA IZQUIERDA: Personalidad de Furia --}}
+    <div class="cat-index-card">
+      <div class="cat-index-card-header">
+        <span class="cat-index-title">-- {{localize "CATTHULHU.Furia.IndexCardTitle"}} --</span>
+      </div>
+
+      <div class="cat-index-body">
+        <div class="cat-ruled-row-2">
+          <div class="cat-ruled-field">
+            <label>{{localize "CATTHULHU.Furia.Title"}}</label>
+            <input type="text" name="system.titulo" value="{{system.titulo}}" placeholder="{{localize 'CATTHULHU.Furia.TitlePlaceholder'}}" />
+          </div>
+          <div class="cat-ruled-field">
+            <label>{{localize "CATTHULHU.Furia.CourtLabel"}}</label>
+            <select name="system.corte">
+              {{selectOptions corteOptions selected=system.corte}}
+            </select>
+          </div>
+        </div>
+
+        <div class="cat-ruled-row-2">
+          <div class="cat-ruled-field">
+            <label>{{localize "CATTHULHU.Furia.Patron"}}</label>
+            <input type="text" name="system.mecenas" value="{{system.mecenas}}" list="furia-mecenas-list" placeholder="Arlequín, Kolumbín, Dottor..." />
+            <datalist id="furia-mecenas-list">
+              {{#each mecenasList}}
+              <option value="{{this}}"></option>
+              {{/each}}
+            </datalist>
+          </div>
+          <div class="cat-ruled-field">
+            <label>{{localize "CATTHULHU.Furia.HiddenIdentity"}}</label>
+            <input type="text" name="system.identidadOculta" value="{{system.identidadOculta}}" placeholder="{{localize 'CATTHULHU.Furia.HiddenIdentityPlaceholder'}}" />
+          </div>
+        </div>
+
+        <div class="cat-index-divider">
+          <span>{{localize "CATTHULHU.Furia.AppearanceAndAttire"}}</span>
+        </div>
+
+        <div class="cat-ruled-row-2">
+          <div class="cat-ruled-field">
+            <label>{{localize "CATTHULHU.Sheet.FurColor"}}</label>
+            <input type="text" name="system.descripcion.colorPelaje" value="{{system.descripcion.colorPelaje}}" placeholder="{{localize 'CATTHULHU.Sheet.FurColorPlaceholder'}}" />
+          </div>
+          <div class="cat-ruled-field">
+            <label>{{localize "CATTHULHU.Sheet.FurLength"}}</label>
+            <select name="system.descripcion.longitudPelo">
+              {{selectOptions longitudPeloOptions selected=system.descripcion.longitudPelo}}
+            </select>
+          </div>
+        </div>
+
+        <div class="cat-ruled-row-2">
+          <div class="cat-ruled-field">
+            <label>{{localize "CATTHULHU.Furia.WingsLabel"}}</label>
+            <select name="system.descripcion.alas">
+              {{selectOptions alasOptions selected=system.descripcion.alas}}
+            </select>
+          </div>
+          <div class="cat-ruled-field">
+            <label>{{localize "CATTHULHU.Sheet.EyeColor"}}</label>
+            <input type="text" name="system.descripcion.colorOjos" value="{{system.descripcion.colorOjos}}" placeholder="{{localize 'CATTHULHU.Sheet.EyeColorPlaceholder'}}" />
+          </div>
+        </div>
+
+        <div class="cat-ruled-field">
+          <label>{{localize "CATTHULHU.Furia.MaskAndCloak"}}</label>
+          <input type="text" name="system.descripcion.mascara" value="{{system.descripcion.mascara}}" placeholder="{{localize 'CATTHULHU.Furia.MaskPlaceholder'}}" />
+        </div>
+
+        <div class="cat-ruled-row-2">
+          <div class="cat-ruled-field">
+            <label>{{localize "CATTHULHU.Sheet.Voice"}}</label>
+            <input type="text" name="system.descripcion.voz" value="{{system.descripcion.voz}}" placeholder="{{localize 'CATTHULHU.Sheet.VoicePlaceholder'}}" />
+          </div>
+          <div class="cat-ruled-field">
+            <label>{{localize "CATTHULHU.Sheet.Sex"}}</label>
+            <input type="text" name="system.descripcion.sexo" value="{{system.descripcion.sexo}}" placeholder="{{localize 'CATTHULHU.Sheet.SexPlaceholder'}}" />
+          </div>
+        </div>
+
+        <div class="cat-ruled-field">
+          <label>{{localize "CATTHULHU.Sheet.Marks"}}</label>
+          <input type="text" name="system.descripcion.rasgos" value="{{system.descripcion.rasgos}}" placeholder="{{localize 'CATTHULHU.Sheet.MarksPlaceholder'}}" />
+        </div>
+      </div>
+
+      <div class="cat-index-card-footer">
+        <span>{{localize "CATTHULHU.Furia.Motto"}}</span>
+      </div>
+    </div>
+
+    {{!-- COLUMNA DERECHA: Arquetipo de Furia --}}
+    <div class="cat-cards-column">
+      <div class="cat-panel-card cat-archetype-card">
+        <div class="cat-panel-head">
+          <h3><img src="{{icons.crown}}" alt="" class="cat-inline-icon" /> {{localize "CATTHULHU.Furia.Archetype"}}</h3>
+          <div class="cat-panel-tools">
+            <button type="button" class="cat-btn-mini" data-action="pickArchetype" data-tooltip="{{localize 'CATTHULHU.Furia.PickArchetypeTitle'}}">
+              <i class="fas fa-book-open"></i> {{localize "CATTHULHU.Sheet.FromCompendium"}}
+            </button>
+            {{#if arquetipo}}
+            <button type="button" class="cat-icon-btn" data-action="postItemToChat" data-item-id="{{arquetipo.id}}" data-tooltip="{{localize 'CATTHULHU.Sheet.SendToChat'}}">
+              <i class="fas fa-comment-alt"></i>
+            </button>
+            <button type="button" class="cat-icon-btn" data-action="openItem" data-item-id="{{arquetipo.id}}" data-tooltip="{{localize 'CATTHULHU.Sheet.EditItem'}}">
+              <i class="fas fa-edit"></i>
+            </button>
+            <button type="button" class="cat-icon-btn danger" data-action="deleteItem" data-item-id="{{arquetipo.id}}" data-tooltip="{{localize 'CATTHULHU.Sheet.RemoveItem'}}">
+              <i class="fas fa-trash"></i>
+            </button>
+            {{else}}
+            <button type="button" class="cat-btn-mini" data-action="createItem" data-type="arquetipo">
+              <i class="fas fa-plus"></i> {{localize "CATTHULHU.Sheet.CreateCustom"}}
+            </button>
+            {{/if}}
+          </div>
+        </div>
+
+        {{#if arquetipo}}
+        <div class="cat-arch-content">
+          <div class="cat-arch-title-row">
+            <img src="{{arquetipo.img}}" alt="{{arquetipo.name}}" class="cat-item-thumb" />
+            <div>
+              <h4 class="cat-item-title">{{arquetipo.name}}</h4>
+              {{#if arquetipo.system.apodo}}
+              <span class="cat-item-sub">({{arquetipo.system.apodo}})</span>
+              {{/if}}
+            </div>
+          </div>
+
+          {{#if arquetipo.system.siempre}}
+          <div class="cat-arch-always">
+            <i class="fas fa-star"></i>
+            <span>{{arquetipo.system.siempre}}</span>
+          </div>
+          {{/if}}
+
+          {{#if arquetipoFacilidad.length}}
+          <div class="cat-arch-list">
+            <strong>{{localize "CATTHULHU.Archetype.EasyTasks"}}</strong>
+            <ul>
+              {{#each arquetipoFacilidad}}
+              <li>{{this}}</li>
+              {{/each}}
+            </ul>
+          </div>
+          {{/if}}
+
+          {{#if arquetipoSuerte.length}}
+          <div class="cat-arch-list">
+            <strong>{{localize "CATTHULHU.Archetype.LuckyTasks"}}</strong>
+            <ul>
+              {{#each arquetipoSuerte}}
+              <li>{{this}}</li>
+              {{/each}}
+            </ul>
+          </div>
+          {{/if}}
+        </div>
+        {{else}}
+        <div class="cat-drop-empty">
+          <i class="fas fa-crown"></i>
+          <p>{{localize "CATTHULHU.Furia.DropArchetype"}}</p>
+        </div>
+        {{/if}}
+      </div>
+    </div>
+  </div>
+</section>

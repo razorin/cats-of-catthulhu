@@ -2,12 +2,15 @@
   "TYPES": {
     "Actor": {
       "gato": "Cat Character",
-      "criatura": "Creature / Non-Cat"
+      "criatura": "Creature / Non-Cat",
+      "perro": "Dog Character",
+      "furia": "Cat of Furia"
     },
     "Item": {
       "arquetipo": "Role / Archetype",
       "trasfondo": "Cat Background",
-      "experiencia": "Experience"
+      "experiencia": "Experience",
+      "glamour": "Glamour (Furia)"
     }
   },
   "CATTHULHU": {
@@ -68,7 +71,9 @@
       "History": "Cat's Story",
       "Notes": "Campaign Notes",
       "Description": "Description",
-      "NoDescription": "No additional description."
+      "NoDescription": "No additional description.",
+      "Perro": "Dog Character Sheet (The Book of Dogs)",
+      "Furia": "Cat of Furia Sheet (The Cats of Furia)"
     },
     "Actions": {
       "Challenge": "Challenge",
@@ -163,7 +168,26 @@
       "Gatobata": "Catcrobat",
       "Mimiado": "Puss",
       "ProfetaTigre": "Tigerdreamer",
-      "Personalizado": "Custom"
+      "Personalizado": "Custom",
+      "PerroGuardian": "Guard Dog (Dog)",
+      "Achucho": "Cuddlebug (Dog)",
+      "MejorAmigo": "Best Friend (Dog)",
+      "CorazonSalvaje": "Wild Heart (Dog)",
+      "Perrigri": "Pedigree (Dog)",
+      "Acrobata": "Acrobat (Furia)",
+      "Changeling": "Changeling (Furia)",
+      "Cortesano": "Courtier (Furia)",
+      "Caballero": "Cavalier (Furia)",
+      "Hechicero": "Sorcerer (Furia)",
+      "Golfo": "Urchin (Gaslamps)",
+      "Artificiero": "Tinker (Gaslamps)",
+      "Ratonero": "Mouser (Gaslamps)",
+      "Diletante": "Dilettante (Gaslamps)",
+      "Suertudo": "Lucky (Gaslamps)",
+      "Maton": "Bruiser (Gaslamps)",
+      "Enterado": "Know-it-all (Gaslamps)",
+      "Cerebrito": "Brainiac (Gaslamps)",
+      "GatoGrande": "Big Cat (Wild Species)"
     },
     "Archetype": {
       "Key": "Base Role",
@@ -324,7 +348,9 @@
       "SuddenDeathHelp": "Win or lose, each Sad Cat grants the foe a simultaneous distinct effect against you.",
       "PreyToggle": "Prey (rolls only 1dC)",
       "RollScuffle": "Roll Scuffle",
-      "Cancel": "Cancel"
+      "Cancel": "Cancel",
+      "CurseToggle": "Cult Curse / Pull the Tablecloth (force un-rerollable 1)",
+      "CurseHelp": "Book II (p. 11) / Book III (p. 33): turns one die into a 1 that cannot be rerolled with Treats."
     },
     "DeathsDoor": {
       "Title": "Death's Door",
@@ -353,7 +379,9 @@
       "ApplyWounds": "Apply injuries",
       "SuddenDeathEffects": "Sudden Death — Effects inflicted by the foe from your failures",
       "ChooseScuffleEffect": "If you win the round, choose a Scuffle effect:",
-      "ChucheUsed": "Treat spent to reroll a die"
+      "ChucheUsed": "Treat spent to reroll a die",
+      "CursedBadge": "Cursed (Forced 1)",
+      "CursedDieHint": "Cursed die (forced 1; cannot be rerolled with Treats)"
     },
     "GM": {
       "Title": "Cat Herder Assistant",
@@ -385,7 +413,13 @@
       "AwardChucheBody": "The Cat Herder rewards <strong>{name}</strong>'s cleverness with a tasty Treat.",
       "NoCats": "No Cat Characters exist in this world yet.",
       "ResetDone": "Session reset for {count} cat(s): Treats set to 1 and Cat Histories refreshed.",
-      "ResetHealDone": "New session ready for {count} cat(s): Treats set to 1 and all injuries healed."
+      "ResetHealDone": "New session ready for {count} cat(s): Treats set to 1 and all injuries healed.",
+      "RollFortress": "Generate Holdfast (Iron Edda)",
+      "FortressTooltip": "Draws 4 distinct prompts from the Iron Edda Holdfast Generator (Book III, pp. 67-68).",
+      "FortressPackMissing": "Could not find the Iron Edda Holdfast Generator RollTable in Generation Tables.",
+      "FortressCardTitle": "Midgard Holdfast — Iron Edda",
+      "FortressCardSubtitle": "Claws of Metal and Bone (4 starting situations)",
+      "FortressCardFooter": "Answer the questions together and sketch each situation onto your holdfast map."
     },
     "Reference": {
       "ChallengeTables": "Challenge Tables",
@@ -446,7 +480,8 @@
     "Defaults": {
       "NewArchetype": "New Role",
       "NewBackground": "New Cat History",
-      "NewExperience": "New Experience"
+      "NewExperience": "New Experience",
+      "NewGlamour": "New Glamour"
     },
     "Info": {
       "ItemAssigned": "{item} assigned to {actor}.",
@@ -457,7 +492,8 @@
       "BackgroundTitle": "Pick a Cat History (Background)",
       "FilterByArchetype": "Filter by Role",
       "AllArchetypes": "All Roles (30 histories)",
-      "NoArchetypeHint": "Pick a Role first for instant auto-matching, or choose any Cat History below."
+      "NoArchetypeHint": "Pick a Role first for instant auto-matching, or choose any Cat History below.",
+      "AllSettings": "All settings"
     },
     "Warnings": {
       "NoChuches": "You have no Treats left to spend.",
@@ -468,7 +504,248 @@
       "NoChucheExtreme": "Remember! Treats cannot be used on Extreme Challenges or Death's Door.",
       "NotOwner": "You do not have permission to edit this cat.",
       "GMOnly": "Only the Cat Herder (GM) can open this assistant.",
-      "MoribundDeath": "{name} was Dying and suffered additional harm! The cat dies instantly."
+      "MoribundDeath": "{name} was Dying and suffered additional harm! The cat dies instantly.",
+      "CursedDieLocked": "This die was forced to 1 by a Curse or Pull the Tablecloth and cannot be rerolled with Treats."
+    },
+    "Setting": {
+      "Label": "Setting",
+      "Nekonomicon": "The Nekonomikon (Core)",
+      "Perros": "The Book of Dogs (Book II)",
+      "Furia": "The Cats of Furia (Book III)",
+      "Lamparas": "Gaslamps & Gearboxes (Book III)",
+      "GatosGrandes": "Big Cats (Book III)",
+      "Catsby": "The Great Catsby (Book III)",
+      "Codigo": "The Catthulhu Code (Book III)",
+      "Personalizado": "Custom"
+    },
+    "Catsby": {
+      "OwnerBroke": "Broke Owner",
+      "OwnerRespected": "Respected Owner",
+      "OwnerProminent": "Prominent Owner"
+    },
+    "ClawRules": {
+      "Title": "The 5 Claw Rules for the Cat Herder (Book II, p. 44)",
+      "PlanoCongeladoTitle": "1. Freeze Frame",
+      "PlanoCongeladoDesc": "Cut away right when tension peaks or a player pitches a brilliant move.",
+      "NingunaMascotaTitle": "2. No Pet NPCs",
+      "NingunaMascotaDesc": "Never let an NPC steal the spotlight or solve the mystery for the PCs.",
+      "NingunaEscenaTitle": "3. No Filler Scenes",
+      "NingunaEscenaDesc": "Jump straight to moments with interesting choices, peril, or feline humor.",
+      "NingunMonologoTitle": "4. No Monologues",
+      "NingunMonologoDesc": "Cats read emotions and actions, not speeches: make villains act.",
+      "SuspenseTitle": "5. Suspense",
+      "SuspenseDesc": "Always leave strange noises, open questions, and threats lurking nearby."
+    },
+    "ScuffleMatrix": {
+      "Title": "Scuffle Outcomes by Relative Size (Book II, p. 43)",
+      "SizeCol": "Opponent Size",
+      "CatVsCol": "Cat vs. Opponent",
+      "VsCatCol": "Opponent vs. Cat",
+      "Smaller": "Smaller (Prey)",
+      "CatVsSmaller": "Hurt kills; Stun sends flying; Grab pins down.",
+      "SmallerVsCat": "Rolls 1dC; rarely deals real wounds except poison or swarms.",
+      "Equal": "Similar Size (Cat)",
+      "CatVsEqual": "All effects apply normally (Stun usually settles a cat fight).",
+      "EqualVsCat": "All effects apply normally.",
+      "Larger": "Larger (Dog / Human)",
+      "CatVsLarger": "Hurt barely scratches; Stun pauses briefly; Dodge and Shove shine.",
+      "LargerVsCat": "Grab lets them toss the cat next round; Hurt is serious.",
+      "Monstrous": "Monstrous",
+      "CatVsMonstrous": "Immune to normal Hurts and often Stun; needs cleverness or Sudden Death.",
+      "MonstrousVsCat": "Can affect multiple cats at once or inflict Hurt + Grab together."
+    },
+    "Dog": {
+      "NamePlaceholder": "Dog name...",
+      "IndexCardTitle": "Dog Character Card — The Book of Dogs",
+      "OtherNamesPlaceholder": "Nicknames, pack name...",
+      "PackRole": "Pack Role",
+      "PackRolePlaceholder": "Alpha, scout, lookout...",
+      "BreedPlaceholder": "German Shepherd, Beagle, Mutt...",
+      "ScroungingLabel": "Scrounging",
+      "HumanSpeech": "Human Speech (keywords)",
+      "HumanSpeechPlaceholder": "V-E-T, P-A-R-K, good boy, leash...",
+      "FurColorPlaceholder": "Tan, black & tan, spotted...",
+      "CoatType": "Coat Type",
+      "BarkVoice": "Bark / Voice",
+      "BarkPlaceholder": "Deep & booming, yappy, howler...",
+      "Motto": "Loyal to the Great Promise of Chuch’Thra",
+      "Archetype": "Dog Archetype",
+      "PickArchetypeTitle": "Choose Dog Archetype (Book II)",
+      "DropArchetype": "Click 'From Compendium' or drop a Dog Archetype here.",
+      "DropBackground": "Create or drop a background for this dog (optional).",
+      "Treats": "Treats",
+      "MarkDeceased": "Deceased",
+      "SingleLifeTooltip": "Unlike cats, dogs only have a single life.",
+      "DeceasedBanner": "This dog has crossed to the endless meadow (single life).",
+      "PettingBody": "{name} gets belly rubs and ear scratches, recovering 1 Treat!",
+      "ExtremeNote": "No TRCFM or Treats; each fail inflicts 1 Wound. Dogs have only one life.",
+      "WorldRulesTitle": "A Dog’s World (Book II)",
+      "RuleSensesTitle": "Scent & Hearing",
+      "RuleSensesDesc": "Detect toxins, illness, human moods, and eldritch threats (like Meow-Go), though whistles hurt their ears.",
+      "RuleSpeechTitle": "Human Speech",
+      "RuleSpeechDesc": "Unlike cats, dogs recognize key human words tied to actions and feelings (V-E-T, P-A-R-K, leash).",
+      "RulePackTitle": "Pack Dynamics",
+      "RulePackDesc": "Dogs don't run democracies: they follow the leader who blends strength and trustworthy diplomacy.",
+      "RulePromiseTitle": "The Great Promise",
+      "RulePromiseDesc": "Oath between Chuch’Thra and the First Human: eternal loyalty in exchange for never being replaced by another pet.",
+      "Lifestyle": {
+        "Casero": "House Dog",
+        "CaseroHint": "Lives with its human family; loyal home guardian.",
+        "Concurso": "Show Dog",
+        "ConcursoHint": "Groomed, prized, and closely watched by proud owners.",
+        "Salvaje": "Stray / Feral Dog",
+        "SalvajeHint": "Street-smart or running free with a wild pack."
+      },
+      "BreedType": {
+        "Chucho": "Mutt",
+        "ChuchoHint": "Tough and scrappy (cannot take the Pedigree archetype).",
+        "PuraRaza": "Purebred",
+        "PuraRazaHint": "Recognized lineage; eligible for the Pedigree archetype."
+      },
+      "Fur": {
+        "MuyCorto": "Very Short",
+        "MuyCortoHint": "Sleek and fast, sensitive to cold.",
+        "Aspero": "Wiry / Rough",
+        "AsperoHint": "Tough against brambles, mud, and bad weather.",
+        "MelenaTupida": "Thick Mane",
+        "MelenaTupidaHint": "Warm heavy coat built for winter."
+      },
+      "Scrounging": {
+        "Supervivencia": "Survival",
+        "Diversion": "For Fun",
+        "Capricho": "Treats & Spoils",
+        "Glotonia": "Pure Gluttony",
+        "Dignidad": "Too Dignified"
+      }
+    },
+    "Furia": {
+      "NamePlaceholder": "Cat of Furia name...",
+      "IndexCardTitle": "Court Persona — The Cats of Furia",
+      "Title": "Court Title",
+      "TitlePlaceholder": "Sir, Lady, Master, Duke...",
+      "CourtLabel": "Court",
+      "Patron": "Patron",
+      "HiddenIdentity": "Hidden Identity / Domino",
+      "HiddenIdentityPlaceholder": "Disguise or secret persona...",
+      "AppearanceAndAttire": "Appearance, Wings & Attire",
+      "WingsLabel": "Wings",
+      "MaskAndCloak": "Mask & Cloak",
+      "MaskPlaceholder": "Gilded raptor mask, short crimson cloak...",
+      "Motto": "Status, flair, and audacity before the Queen",
+      "Archetype": "Furia Archetype",
+      "PickArchetypeTitle": "Choose a Cats of Furia Archetype",
+      "DropArchetype": "Click 'From Compendium' or drop a Furia Archetype here.",
+      "Tabs": {
+        "Corte": "Court & Portfolio",
+        "Glamour": "Glamour & Adventures"
+      },
+      "StatusAndFame": "Status, Fame & Session Valences",
+      "StatusLabel": "Status",
+      "FameLabel": "Fame",
+      "WealthLabel": "Fortune",
+      "Exiled": "Exiled",
+      "PositiveValences": "Valences {+}",
+      "NegativeValences": "Valences {-}",
+      "SessionStreak": "Streak (sessions)",
+      "ValenceRuleHint": "3 {+} in a session → Rising fame (3 Rising sessions = quest to raise Status). 3 {-} → Falling fame (3 sessions = risk of loss or Exile).",
+      "FameRisingNotify": "{name} earned three positive valences and is now Rising!",
+      "FameFallingNotify": "{name} suffered three negative valences and is now Falling.",
+      "Portfolio": "Portfolio (Emblems of Status)",
+      "Paraphernalia": "Paraphernalia",
+      "ParaphernaliaPlaceholder": "Cloaks, masks, carriages, estates, lab...",
+      "Servants": "Servants (Nulls in domino masks)",
+      "ServantsPlaceholder": "Number and duties of servants...",
+      "Retinue": "Retinue",
+      "RetinuePlaceholder": "Companions, apprentices, bodyguards...",
+      "Favors": "Favors Owed & Held",
+      "FavorsPlaceholder": "Social debts and favors with other Named cats...",
+      "Phylactery": "Phylactery (Changeling)",
+      "PhylacteryPlaceholder": "Keepsake from your birth world...",
+      "MilitaryCareer": "Military Career (Cavaliers & Officers)",
+      "MilitaryRank": "Rank & Branch",
+      "MilitaryRankPlaceholder": "Infantry Sergeant, Aviator, Captain...",
+      "BattleExperience": "Battle Experience",
+      "CharismaticWounds": "Charismatic Wounds & Trophies",
+      "CharismaticWoundsPlaceholder": "Heroic scars, medals, duel keepsakes...",
+      "GlamourList": "Glamour (Invocations, Rituals & Tomes)",
+      "StatusScaleTitle": "Status Scale & Disputes (Book III)",
+      "StatusLevelCol": "Level",
+      "StatusRankCol": "Status",
+      "StatusPortfolioCol": "Rank & Typical Portfolio",
+      "DisputeRuleSummary": "Status Dispute: in an opposed roll between two cats of the same archetype, ONLY the higher-Status cat counts as TRCFM.",
+      "DisputeShortHint": "In Status Disputes of the same archetype, the Superior is TRCFM.",
+      "Court": {
+        "Seelie": "Seelie Court (Queen Catania)",
+        "Unseelie": "Unseelie Court (Queen Meowb)",
+        "Independiente": "Courtless / Exiled"
+      },
+      "Status": {
+        "Nulo": "Null",
+        "NuloDesc": "Anonymous servants in plain domino masks; never speak in public.",
+        "Trivial": "Trivial",
+        "TrivialDesc": "Starting PC rank among the Named; protégés of a Patron.",
+        "Aceptable": "Acceptable",
+        "AceptableDesc": "Established persona with private quarters and first servants.",
+        "Notable": "Notable",
+        "NotableDesc": "Recognized noble attracting a retinue of Trivials and Acceptables.",
+        "Grande": "Grand",
+        "GrandeDesc": "Great lord or duke with estates, guards, and vast influence.",
+        "Alto": "High",
+        "AltoDesc": "Apex of the court (only about eight in the entire realm).",
+        "Supremo": "Supreme",
+        "SupremoDesc": "The Queen; immune to direct attack from anyone below Grand."
+      },
+      "Fame": {
+        "EnAlza": "Rising",
+        "Estable": "Steady",
+        "EnDeclive": "Falling",
+        "Nuevo": "New (immune to valences)"
+      },
+      "Wealth": {
+        "Riqueza": "Wealthy (easier to stay Rising)",
+        "Normal": "Suited to Status",
+        "Pobreza": "Impoverished (cannot be Rising)"
+      },
+      "Wings": {
+        "Ninguna": "Wingless",
+        "Emplumadas": "Feathered wings",
+        "Mariposa": "Butterfly wings",
+        "Libelula": "Dragonfly wings",
+        "Murcielago": "Bat wings"
+      },
+      "BattleExp": {
+        "Ninguna": "No military experience",
+        "Inferior": "Inferior",
+        "Igual": "Equal",
+        "Superior": "Superior"
+      }
+    },
+    "Glamour": {
+      "TypeLabel": "Glamour Type",
+      "Difficulty": "Difficulty / Roll",
+      "GatetArchetype": "TRCFM Archetype",
+      "Cost": "Cost / Requirements",
+      "CostPlaceholder": "1 Treat, Bits, single use...",
+      "Summary": "Quick Summary",
+      "SummaryPlaceholder": "One-line effect...",
+      "RequiresTrocitos": "Requires Bits from target",
+      "Consumed": "Used (Tome expended)",
+      "AllTypes": "All Glamour types",
+      "PickTitle": "Add Glamour from Compendium",
+      "AddCustom": "Create Glamour",
+      "Cast": "Cast",
+      "CastTooltip": "Posts this Glamour to chat and opens the Challenge dialog if a roll is needed.",
+      "EmptyHint": "Drag Invocations, Rituals, or Tomes from the Furia Glamour compendium or click 'From Compendium'.",
+      "Type": {
+        "Invocacion": "Invocation",
+        "Ritual": "Ritual",
+        "Tomo": "Ritual Tome",
+        "Reliquia": "Relic / Paraphernalia"
+      },
+      "Diff": {
+        "Ninguna": "None (automatic)",
+        "Enfrentada": "Opposed roll"
+      }
     }
   }
 }

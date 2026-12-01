@@ -38,7 +38,9 @@ test("system.json es válido y sus rutas principales existen", async () => {
   const manifest = JSON.parse(await fs.readFile(path.join(ROOT, "system.json"), "utf8"));
   assert.equal(manifest.id, "cats-of-catthulhu");
   assert.equal(manifest.compatibility.verified, "14");
-  assert.equal(manifest.packs.length, 6);
+  assert.equal(manifest.packs.length, 9);
+  assert.deepEqual(Object.keys(manifest.documentTypes.Actor), ["gato", "perro", "furia", "criatura"]);
+  assert.deepEqual(Object.keys(manifest.documentTypes.Item), ["arquetipo", "trasfondo", "experiencia", "glamour"]);
 
   for (const mod of manifest.esmodules) {
     await fs.access(path.join(ROOT, mod));
@@ -102,24 +104,41 @@ test("cobertura 100% de claves i18n en lang/es.json y lang/en.json", async () =>
 });
 
 test("Dados de Gato: Desafíos Fácil, Normal, Difícil y GATET", () => {
-  // Fácil: 1 éxito basta
   assert.equal(evaluateCatDice([3, 1], { dificultad: "facil" }).outcome, "exito");
   assert.equal(evaluateCatDice([1, 2], { dificultad: "facil" }).outcome, "fracaso");
 
-  // Normal: 0 fracaso, 1 parcial, 2 éxito
   assert.equal(evaluateCatDice([1, 2], { dificultad: "normal" }).outcome, "fracaso");
   assert.equal(evaluateCatDice([4, 2], { dificultad: "normal" }).outcome, "parcial");
   assert.equal(evaluateCatDice([4, 5], { dificultad: "normal" }).outcome, "exito");
 
-  // Difícil: requiere 2 éxitos
   assert.equal(evaluateCatDice([4, 2], { dificultad: "dificil" }).outcome, "fracaso");
   assert.equal(evaluateCatDice([3, 6], { dificultad: "dificil" }).outcome, "exito");
 
-  // GATET otorga 1 éxito automático en Fácil/Normal/Difícil
   assert.equal(evaluateCatDice([1, 2], { dificultad: "facil", esGatet: true }).outcome, "exito");
   assert.equal(evaluateCatDice([1, 2], { dificultad: "normal", esGatet: true }).outcome, "parcial");
   assert.equal(evaluateCatDice([5, 2], { dificultad: "dificil", esGatet: true }).outcome, "exito");
   assert.equal(evaluateCatDice([1, 2], { dificultad: "dificil", esGatet: true }).outcome, "fracaso");
+});
+
+test("Maldición de Culto / Tirar del mantel: fuerza dado a 1 irrefutable", () => {
+  const cursed = evaluateCatDice([5, 6], { dificultad: "normal", malditoIndices: [0] });
+  assert.equal(cursed.values[0], 1);
+  assert.equal(cursed.values[1], 6);
+  assert.equal(cursed.dice[0].maldito, true);
+  assert.equal(cursed.dice[1].maldito, false);
+  assert.equal(cursed.tieneMaldicion, true);
+  assert.equal(cursed.outcome, "parcial");
+
+  // Con GATET, si hay otro dado fallido no maldito, GATET mejora ese primero
+  const cursedWithGatet = evaluateCatDice([5, 2], {
+    dificultad: "normal",
+    esGatet: true,
+    malditoIndices: [0],
+  });
+  assert.equal(cursedWithGatet.dice[0].maldito, true);
+  assert.equal(cursedWithGatet.dice[0].autoUpgraded, false);
+  assert.equal(cursedWithGatet.dice[1].autoUpgraded, true);
+  assert.equal(cursedWithGatet.outcome, "parcial");
 });
 
 test("Regla de los Dobles: Gatillazo, Éxito bochornoso y Medianoche", () => {
@@ -140,7 +159,6 @@ test("Regla de los Dobles: Gatillazo, Éxito bochornoso y Medianoche", () => {
 });
 
 test("Desafíos Extremos, Gloria (3dG) y Regla del Silencio (MFDMTYCLC)", () => {
-  // Extremo 2dG: GATET NO da éxito automático, sin Chuches, cada fallo = 1 herida
   const extOk = evaluateCatDice([4, 5], { dificultad: "extremo", esGatet: true });
   assert.equal(extOk.outcome, "exito");
   assert.equal(extOk.heridasSugeridas, 0);
@@ -154,7 +172,6 @@ test("Desafíos Extremos, Gloria (3dG) y Regla del Silencio (MFDMTYCLC)", () => 
   assert.equal(extTwoFails.outcome, "fracaso");
   assert.equal(extTwoFails.heridasSugeridas, 2);
 
-  // Gloria 3dG
   const gloria3 = evaluateCatDice([3, 4, 5], { dificultad: "extremo", esGatet: true, esGloria: true });
   assert.equal(gloria3.outcome, "exito");
   assert.equal(gloria3.heridasSugeridas, 0);
@@ -189,7 +206,6 @@ test("Encuentro con la muerte (3dG)", () => {
 });
 
 test("Gateríos: lógica invertida para No-Gatos, Presa y Muerte Súbita", () => {
-  // No-Gato: 1-2 es éxito enemigo, 3-6 es fallo enemigo (bueno para gatos)
   const dogGoodForDog = evaluateCatDice([1, 2], { mode: "gaterio", esNoGato: true });
   assert.equal(dogGoodForDog.effectiveSuccesses, 2);
   assert.equal(dogGoodForDog.puedeChuche, false);
@@ -197,11 +213,9 @@ test("Gateríos: lógica invertida para No-Gatos, Presa y Muerte Súbita", () =>
   const dogBadForDog = evaluateCatDice([4, 6], { mode: "gaterio", esNoGato: true });
   assert.equal(dogBadForDog.effectiveSuccesses, 0);
 
-  // Presa 1dG
   const mouse = evaluateCatDice([2], { mode: "gaterio", esNoGato: true });
   assert.equal(mouse.effectiveSuccesses, 1);
 
-  // Muerte súbita para Gato: cada fallo da 1 efecto al rival
   const sudden = evaluateCatDice([5, 1], { mode: "gaterio", esMuerteSubita: true });
   assert.equal(sudden.efectosRivalMuerteSubita, 1);
   assert.equal(sudden.puedeChuche, true);
@@ -217,14 +231,17 @@ test("Tiradas del Director de Gatos: Suerte y Simples Bípedos", () => {
   assert.equal(evaluateCatDice([5, 2], { mode: "bipedos" }).outcome, "fracaso");
 });
 
-test("Compendios fuente completos y con IDs válidos de 16 caracteres", async () => {
+test("Compendios fuente completos (Libros I-III) y con IDs válidos de 16 caracteres", async () => {
   const expected = {
-    "arquetipos.json": 5,
-    "historias-gatunas.json": 30,
-    "experiencias.json": 7,
-    "reglas-nekonomicon.json": 1,
-    "criaturas.json": 8,
-    "macros.json": 6,
+    "arquetipos.json": 33,
+    "historias-gatunas.json": 76,
+    "experiencias.json": 12,
+    "glamour-furia.json": 24,
+    "reglas-nekonomicon.json": 6,
+    "criaturas.json": 38,
+    "gatoaventuras.json": 11,
+    "tablas-mundos.json": 2,
+    "macros.json": 8,
   };
 
   for (const [file, count] of Object.entries(expected)) {
@@ -239,21 +256,35 @@ test("Compendios fuente completos y con IDs válidos de 16 caracteres", async ()
         const local = entry.img.replace(/^systems\/cats-of-catthulhu\//, "");
         await fs.access(path.join(ROOT, local));
       }
+      if (Array.isArray(entry.pages)) {
+        const pIds = new Set();
+        for (const p of entry.pages) {
+          assert.equal(p._id.length, 16, `Page ID inválido en ${file}: ${p._id}`);
+          assert.ok(!pIds.has(p._id), `Page ID duplicado en ${file}: ${p._id}`);
+          pIds.add(p._id);
+        }
+      }
+      if (Array.isArray(entry.results)) {
+        const rIds = new Set();
+        for (const r of entry.results) {
+          assert.equal(r._id.length, 16, `Result ID inválido en ${file}: ${r._id}`);
+          assert.ok(!rIds.has(r._id), `Result ID duplicado en ${file}: ${r._id}`);
+          rIds.add(r._id);
+        }
+      }
     }
   }
 
-  const journal = JSON.parse(
-    await fs.readFile(path.join(ROOT, "src", "packs", "reglas-nekonomicon.json"), "utf8")
-  );
-  assert.equal(journal[0].pages.length, 6);
-
-  // Verificar que los 6 compendios LevelDB compilados existen en packs/
+  // Verificar que los 9 compendios LevelDB compilados existen en packs/
   const packNames = [
     "arquetipos",
     "historias-gatunas",
     "experiencias",
+    "glamour-furia",
     "reglas-nekonomicon",
     "criaturas",
+    "gatoaventuras",
+    "tablas-mundos",
     "macros",
   ];
   for (const name of packNames) {

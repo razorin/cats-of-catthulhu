@@ -1,0 +1,386 @@
+[
+  {
+    "_id": "catGlamInv000001",
+    "name": "Tornafortuna",
+    "type": "glamour",
+    "img": "systems/cats-of-catthulhu/assets/icons/glamour-invocacion.svg",
+    "system": {
+      "tipo": "invocacion",
+      "dificultad": "ninguna",
+      "gatetArquetipo": "Hechicero",
+      "coste": "Renunciar al próximo éxito automático de GATET",
+      "requiereTrocitos": false,
+      "consumido": false,
+      "resumen": "Consigues 1 Chuche inmediata a cambio de tu próximo éxito automático como GATET.",
+      "descripcion": "<p>Es el primer truco que aprende cualquier Hechicero y no necesita tirada. El gato roba un trozo de buena suerte del futuro cercano y la usa en el momento. El jugador consigue una <strong>Chuche</strong> que debe usar inmediatamente a cambio de renunciar a su éxito automático en la siguiente tirada en la que el gato fuera el GATET. Todos los PG Hechiceros conocen <em>Tornafortuna</em> al principio de la partida.</p>"
+    }
+  },
+  {
+    "_id": "catGlamInv000002",
+    "name": "Tirar del mantel",
+    "type": "glamour",
+    "img": "systems/cats-of-catthulhu/assets/icons/glamour-invocacion.svg",
+    "system": {
+      "tipo": "invocacion",
+      "dificultad": "ninguna",
+      "gatetArquetipo": "Hechicero",
+      "coste": "1 Chuche (inmediatamente tras la tirada de la víctima)",
+      "requiereTrocitos": false,
+      "consumido": false,
+      "resumen": "Cambia un dado recién tirado por otra víctima a un 1 irrefutable.",
+      "descripcion": "<p>Insultándolo en un idioma oscuro, el Hechicero tira del mantel de la fortuna sobre el que se sustenta otro gato. Debe usarse inmediatamente después de que la víctima haga una tirada. El Hechicero elige un dado y cambia el resultado a <strong>1</strong>. El jugador debe gastar <strong>1 Chuche</strong> para que la invocación funcione. Suele ser una de las primeras invocaciones que aprende un Hechicero.</p>"
+    }
+  },
+  {
+    "_id": "catGlamInv000003",
+    "name": "Enredamentes",
+    "type": "glamour",
+    "img": "systems/cats-of-catthulhu/assets/icons/glamour-invocacion.svg",
+    "system": {
+      "tipo": "invocacion",
+      "dificultad": "enfrentada",
+      "gatetArquetipo": "Hechicero",
+      "coste": "Tirada enfrentada (otro Hechicero sería GATET)",
+      "requiereTrocitos": false,
+      "consumido": false,
+      "resumen": "La víctima olvida por un segundo sus pensamientos o decisiones inmediatas.",
+      "descripcion": "<p>Se necesita una tirada enfrentada para que esta invocación funcione. Si el objetivo fuera otro Hechicero, sería el GATET. Si el invocador gana la tirada, la víctima olvida por un segundo sus pensamientos o decisiones inmediatos, dando al Hechicero un valioso margen para actuar.</p>"
+    }
+  },
+  {
+    "_id": "catGlamInv000004",
+    "name": "Día a noche / Noche a día",
+    "type": "glamour",
+    "img": "systems/cats-of-catthulhu/assets/icons/glamour-invocacion.svg",
+    "system": {
+      "tipo": "invocacion",
+      "dificultad": "normal",
+      "gatetArquetipo": "Hechicero",
+      "coste": "Instantáneo (inmune a su propio efecto)",
+      "requiereTrocitos": false,
+      "consumido": false,
+      "resumen": "Crea oscuridad súbita o un estallido cegador de luz capaz de prender llamas.",
+      "descripcion": "<p>Crea una zona de luz u oscuridad de unos cuantos gatometros alrededor del Hechicero. A discreción del jugador, se traga la luz de antorchas, lámparas o velas cercanas, o crea un estallido de luz y calor capaz de prender algo inflamable, chamuscar bigotes y cegar a las criaturas cercanas. La oscuridad mágica se dispersa en segundos; el Hechicero es inmune a ambos efectos.</p>"
+    }
+  },
+  {
+    "_id": "catGlamInv000005",
+    "name": "Bufido demoníaco",
+    "type": "glamour",
+    "img": "systems/cats-of-catthulhu/assets/icons/glamour-invocacion.svg",
+    "system": {
+      "tipo": "invocacion",
+      "dificultad": "normal",
+      "gatetArquetipo": "Hechicero",
+      "coste": "Pitido molesto en los oídos del lanzador",
+      "requiereTrocitos": false,
+      "consumido": false,
+      "resumen": "Alarido sobrenatural que silencia todo, aterroriza y paraliza a quien lo oye.",
+      "descripcion": "<p>El Hechicero lanza un alarido más estruendoso de lo que cualquier garganta mortal pueda emitir. Durante un breve instante silencia cualquier otro sonido, daña los sensibles oídos felinos y aterroriza o paraliza a cualquier criatura que lo oiga, pudiendo aturdir a un enemigo o retener a un contrincante monstruoso.</p>"
+    }
+  },
+  {
+    "_id": "catGlamInv000006",
+    "name": "Desgarravelos",
+    "type": "glamour",
+    "img": "systems/cats-of-catthulhu/assets/icons/glamour-invocacion.svg",
+    "system": {
+      "tipo": "invocacion",
+      "dificultad": "enfrentada",
+      "gatetArquetipo": "Cortesano",
+      "coste": "Enfrentada (sin tirada en objetivo voluntario o propio)",
+      "requiereTrocitos": false,
+      "consumido": false,
+      "resumen": "Altera la expresión y actitud visible de un objetivo para parecer culpable, inocente, burlón, etc.",
+      "descripcion": "<p>Si el Hechicero gana una tirada enfrentada (para la que un Cortesano sería el GATET), el comportamiento de su contrincante cambia para adaptarse a cualquier emoción o aspecto que el invocador quiera conferirle: culpabilidad a un inocente, inocencia a un pillo, burla al amable, pasión al frío. Sin tirada si el objetivo es voluntario o el propio Hechicero.</p>"
+    }
+  },
+  {
+    "_id": "catGlamInv000007",
+    "name": "Contoneo",
+    "type": "glamour",
+    "img": "systems/cats-of-catthulhu/assets/icons/glamour-invocacion.svg",
+    "system": {
+      "tipo": "invocacion",
+      "dificultad": "enfrentada",
+      "gatetArquetipo": "Acróbata",
+      "coste": "Tirada enfrentada",
+      "requiereTrocitos": false,
+      "consumido": false,
+      "resumen": "Hace tambalear una parte del cuerpo del objetivo para provocar tropiezos o caídas.",
+      "descripcion": "<p>Ganando una tirada enfrentada para la que el GATET sería un Acróbata, el Hechicero hace que una parte del cuerpo de su contrincante se tambalee lo suficiente como para hacerle perder pie, fallar un salto, caer por unas escaleras, tirar un jarrón o convertir una caricia en un bofetón.</p>"
+    }
+  },
+  {
+    "_id": "catGlamInv000008",
+    "name": "Garra vespertina",
+    "type": "glamour",
+    "img": "systems/cats-of-catthulhu/assets/icons/glamour-invocacion.svg",
+    "system": {
+      "tipo": "invocacion",
+      "dificultad": "normal",
+      "gatetArquetipo": "Hechicero",
+      "coste": "Ligero gesto (alcance: un par de gatometros)",
+      "requiereTrocitos": false,
+      "consumido": false,
+      "resumen": "Empuja o derriba objetos ligeros a distancia sin ser visto.",
+      "descripcion": "<p>Con un ligero gesto, el Hechicero puede mover objetos a una distancia de un par de gatometros. No sirve para agarrar con precisión delicada, pero es ideal para derribar objetos, empujar adornos o tocar una orejilla sin ser visto.</p>"
+    }
+  },
+  {
+    "_id": "catGlamRit000001",
+    "name": "Primer Glamour",
+    "type": "glamour",
+    "img": "systems/cats-of-catthulhu/assets/icons/glamour-ritual.svg",
+    "system": {
+      "tipo": "ritual",
+      "dificultad": "dificil",
+      "gatetArquetipo": "Hechicero / Cortesano",
+      "coste": "Trocitos del gato a imitar",
+      "requiereTrocitos": true,
+      "consumido": false,
+      "resumen": "Altera la apariencia de un gato para imitar a otro.",
+      "descripcion": "<p>Uno de los rituales más comunes. Altera la apariencia de un gato para parecerse a otro. Requiere <strong>Trocitos</strong> del gato a imitar, pero no del que lleva el disfraz. Los efectos se desvanecen gradualmente según la calidad de los Trocitos. Si el impostor se encuentra con el original, mantener la ilusión requiere desafíos Difíciles (un Cortesano es GATET).</p>"
+    }
+  },
+  {
+    "_id": "catGlamRit000002",
+    "name": "Afinar las orejas",
+    "type": "glamour",
+    "img": "systems/cats-of-catthulhu/assets/icons/glamour-ritual.svg",
+    "system": {
+      "tipo": "ritual",
+      "dificultad": "dificil",
+      "gatetArquetipo": "Hechicero / Caballero",
+      "coste": "Enfrentada si es involuntario (Caballero GATET)",
+      "requiereTrocitos": true,
+      "consumido": false,
+      "resumen": "Cambia temporalmente el arquetipo psíquico de un gato (o le da apariencia de Nulo).",
+      "descripcion": "<p>Ajusta la psique de un gato para que se asemeje a otro arquetipo a efectos de mecánicas sociales y GATET, emborronando sus conocimientos previos. También puede dar a un Nominario la apariencia de un gato Nulo, como un dominó. El sujeto puede deshacerse de la ilusión en cualquier momento.</p>"
+    }
+  },
+  {
+    "_id": "catGlamRit000003",
+    "name": "Olvido",
+    "type": "glamour",
+    "img": "systems/cats-of-catthulhu/assets/icons/glamour-ritual.svg",
+    "system": {
+      "tipo": "ritual",
+      "dificultad": "dificil",
+      "gatetArquetipo": "Hechicero",
+      "coste": "Tocar al objetivo o sujetar Trocitos 1 minuto de charla",
+      "requiereTrocitos": true,
+      "consumido": false,
+      "resumen": "Altera o difumina la memoria reciente u opinión del objetivo sobre un hecho.",
+      "descripcion": "<p>Tras tocar al objetivo o sujetar algunos Trocitos durante un minuto de charla, este rápido Glamour cambia la opinión del gato sobre algo que sepa o haya presenciado. Un hecho menor puede olvidarse indefinidamente salvo recordatorio; una sorpresa reciente dura lo bastante para dar margen al Hechicero.</p>"
+    }
+  },
+  {
+    "_id": "catGlamRit000004",
+    "name": "Pica del alma",
+    "type": "glamour",
+    "img": "systems/cats-of-catthulhu/assets/icons/glamour-ritual.svg",
+    "system": {
+      "tipo": "ritual",
+      "dificultad": "dificil",
+      "gatetArquetipo": "Hechicero",
+      "coste": "Múltiples sesiones de charla y Trocitos",
+      "requiereTrocitos": true,
+      "consumido": false,
+      "resumen": "Fortalece o borra el recuerdo de una vida pasada.",
+      "descripcion": "<p>Un oscuro ritual largo y costoso que requiere múltiples sesiones regulares de conversación intensa usando Trocitos para recuperar o entorpecer la memoria de vidas pasadas. Cualquier interrupción repetida en la frecuencia de las sesiones puede deshacer el efecto y exponer al Hechicero.</p>"
+    }
+  },
+  {
+    "_id": "catGlamRit000005",
+    "name": "Símbolo de unión",
+    "type": "glamour",
+    "img": "systems/cats-of-catthulhu/assets/icons/glamour-ritual.svg",
+    "system": {
+      "tipo": "ritual",
+      "dificultad": "dificil",
+      "gatetArquetipo": "Hechicero",
+      "coste": "Trocitos del propio Hechicero + aceptación voluntaria",
+      "requiereTrocitos": true,
+      "consumido": false,
+      "resumen": "Convierte en permanente el próximo ritual sobre quien acepte un adorno regalado.",
+      "descripcion": "<p>Vincula Trocitos del propio Hechicero a un adorno. Cuando otro gato acepta voluntariamente el objeto, los efectos del próximo ritual sobre él se vuelven permanentes hasta que destruya el amuleto o lo traspase voluntariamente a otro gato. Mientras esté activo, el Hechicero no puede crear otro Símbolo de unión ni volver a usar ese mismo ritual.</p>"
+    }
+  },
+  {
+    "_id": "catGlamRit000006",
+    "name": "Cruzar los ojos",
+    "type": "glamour",
+    "img": "systems/cats-of-catthulhu/assets/icons/glamour-ritual.svg",
+    "system": {
+      "tipo": "ritual",
+      "dificultad": "dificil",
+      "gatetArquetipo": "Hechicero",
+      "coste": "Trocitos de tres gatos diferentes",
+      "requiereTrocitos": true,
+      "consumido": false,
+      "resumen": "Invierte amor y odio en los sentimientos de un gato hacia otros dos.",
+      "descripcion": "<p>Necesita Trocitos de tres gatos diferentes: dos que se verán afectados a ojos del tercero. Altera los sentimientos del objetivo hacia los otros dos de modo que el odio se convierte en amor y viceversa. El Hechicero puede ser uno de los tres implicados.</p>"
+    }
+  },
+  {
+    "_id": "catGlamRit000007",
+    "name": "Manto de vergüenza / Manto de gloria",
+    "type": "glamour",
+    "img": "systems/cats-of-catthulhu/assets/icons/glamour-ritual.svg",
+    "system": {
+      "tipo": "ritual",
+      "dificultad": "dificil",
+      "gatetArquetipo": "Hechicero",
+      "coste": "Robo y destrucción de parafernalia del estatus a imitar",
+      "requiereTrocitos": true,
+      "consumido": false,
+      "resumen": "Empapa el aura de un gato con el olor social de un estatus superior o inferior.",
+      "descripcion": "<p>Afecta al estatus percibido de un Nominario. Requiere robar (nunca comprar ni recibir voluntariamente) parafernalia del estatus a imitar y destruirla respetuosamente (gloria) o de forma humillante (vergüenza). A diferencia de <em>Primer Glamour</em>, la víctima no puede deshacerse de este sortilegio por voluntad propia.</p>"
+    }
+  },
+  {
+    "_id": "catGlamRit000008",
+    "name": "Llamar al cambio (Ritual de la Puerta)",
+    "type": "glamour",
+    "img": "systems/cats-of-catthulhu/assets/icons/glamour-ritual.svg",
+    "system": {
+      "tipo": "ritual",
+      "dificultad": "dificil",
+      "gatetArquetipo": "Hechicero",
+      "coste": "Cerca de una Puerta + aquelarre e instrumentos discordantes",
+      "requiereTrocitos": false,
+      "consumido": false,
+      "resumen": "Entona música horrenda para persuadir a un Demonio de la Puerta de abrir el paso entre mundos.",
+      "descripcion": "<p>Debe lanzarse cerca de una Puerta guardada por un demonio usando campanas, cuernos, molinetes y el maullar discordante de un grupo de gatos (preferiblemente un aquelarre de 13). Si la música complace —o resulta insoportablemente dolorosa— para el Demonio de la Puerta, permitirá cruzar entre mundos.</p>"
+    }
+  },
+  {
+    "_id": "catGlamTom000001",
+    "name": "Aliento de la tumba",
+    "type": "glamour",
+    "img": "systems/cats-of-catthulhu/assets/icons/glamour-tomo.svg",
+    "system": {
+      "tipo": "tomo",
+      "dificultad": "ninguna",
+      "gatetArquetipo": "Hechicero",
+      "coste": "Estudio previo · Un solo uso por Hechicero",
+      "requiereTrocitos": true,
+      "consumido": false,
+      "resumen": "Envuelve al conjurador en una nube púrpura de hedor sepulcral que espanta a toda criatura.",
+      "descripcion": "<p><strong>Tomo ritual (siempre funciona, un solo uso por Hechicero).</strong> Una voluta de humo púrpura envuelve al conjurador en el hedor de la muerte. Todos los gatos, perros y criaturas sanas en un amplio radio huyen despavoridos; nadie puede acercarse a distancia de toque y las plantas se marchitan hasta que una tormenta o magia de limpieza disperse el miasma.</p>"
+    }
+  },
+  {
+    "_id": "catGlamTom000002",
+    "name": "Anclar a la mortaja",
+    "type": "glamour",
+    "img": "systems/cats-of-catthulhu/assets/icons/glamour-tomo.svg",
+    "system": {
+      "tipo": "tomo",
+      "dificultad": "ninguna",
+      "gatetArquetipo": "Hechicero",
+      "coste": "Una noche de preparación · Un solo uso",
+      "requiereTrocitos": true,
+      "consumido": false,
+      "resumen": "Ancla el alma de un gato a su cuerpo impidiéndole morir mientras no salga del área.",
+      "descripcion": "<p><strong>Tomo ritual (siempre funciona, un solo uso).</strong> Ancla permanentemente el alma del objetivo a su cuerpo mortal, impidiéndole morir ni pasar a su siguiente vida mientras permanezca en el área del hechizo. Las funciones corporales cesan, pero el gato sigue sintiendo, susurrando y moviéndose lentamente.</p>"
+    }
+  },
+  {
+    "_id": "catGlamTom000003",
+    "name": "Yelmo del escarabeo",
+    "type": "glamour",
+    "img": "systems/cats-of-catthulhu/assets/icons/glamour-tomo.svg",
+    "system": {
+      "tipo": "tomo",
+      "dificultad": "ninguna",
+      "gatetArquetipo": "Hechicero",
+      "coste": "Incienso ardiendo en el lugar de lanzamiento · Un solo uso",
+      "requiereTrocitos": true,
+      "consumido": false,
+      "resumen": "Un enjambre de escarabajos luminosos absorbe toda magia hostil dirigida al portador.",
+      "descripcion": "<p><strong>Tomo ritual (siempre funciona, un solo uso).</strong> Una esfera de brillantes escarabajos rodea la cabeza del gato objetivo e intercepta cualquier magia hostil en su lugar, sacrificando insectos según el poder del hechizo. Persiste mientras el incienso siga ardiendo en el lugar del ritual.</p>"
+    }
+  },
+  {
+    "_id": "catGlamTom000004",
+    "name": "Siete maldiciones",
+    "type": "glamour",
+    "img": "systems/cats-of-catthulhu/assets/icons/glamour-tomo.svg",
+    "system": {
+      "tipo": "tomo",
+      "dificultad": "ninguna",
+      "gatetArquetipo": "Hechicero",
+      "coste": "7 noches consecutivas y muchos Trocitos · Un solo uso",
+      "requiereTrocitos": true,
+      "consumido": false,
+      "resumen": "Encadena siete accidentes crecientes que culminan en una ruina pública de fama o estatus.",
+      "descripcion": "<p><strong>Tomo ritual (siempre funciona, un solo uso).</strong> Lanzado durante siete noches consecutivas, cada maldición causa una pifia mayor que la anterior hasta culminar en un colosal accidente público capaz de dañar gravemente la fama o el estatus de la víctima. Solo afecta a gatos por debajo del estatus inmediatamente superior al del Hechicero.</p>"
+    }
+  },
+  {
+    "_id": "catGlamTom000005",
+    "name": "Romper el molde",
+    "type": "glamour",
+    "img": "systems/cats-of-catthulhu/assets/icons/glamour-tomo.svg",
+    "system": {
+      "tipo": "tomo",
+      "dificultad": "ninguna",
+      "gatetArquetipo": "Hechicero",
+      "coste": "Transformación dolorosa nocturna · Un solo uso",
+      "requiereTrocitos": true,
+      "consumido": false,
+      "resumen": "Rejuvenece y transforma al azar todo el cuerpo físico del objetivo (1 en 6 de ganar alas).",
+      "descripcion": "<p><strong>Tomo ritual (siempre funciona, un solo uso).</strong> Transforma dolorosamente el cuerpo del gato durante la noche en uno joven de pelaje, color, voz y rasgos completamente aleatorios (1 posibilidad entre 6 de obtener alas). Sirve tanto para burlar la vejez con testigos como para borrar la identidad de un enemigo.</p>"
+    }
+  },
+  {
+    "_id": "catGlamTom000006",
+    "name": "La omnipotente purga de Tiberto",
+    "type": "glamour",
+    "img": "systems/cats-of-catthulhu/assets/icons/glamour-tomo.svg",
+    "system": {
+      "tipo": "tomo",
+      "dificultad": "ninguna",
+      "gatetArquetipo": "Hechicero",
+      "coste": "1 hora; el tomo se consume en luz cegadora",
+      "requiereTrocitos": false,
+      "consumido": false,
+      "resumen": "Disipa toda magia, disfraz, dominó e Identidad Oculta en un área proporcional al estatus.",
+      "descripcion": "<p><strong>Tomo ritual (siempre funciona, destruye el tomo).</strong> Un fulgor cegador desvanece toda magia, disfraz, maldición, sortilegio, dominó e Identidad Oculta en su radio: un salón entero para un Trivial, un palacio o ejército para un Grande, o el reino entero para un Alto Hechicero.</p>"
+    }
+  },
+  {
+    "_id": "catGlamTom000007",
+    "name": "Rastro del alma",
+    "type": "glamour",
+    "img": "systems/cats-of-catthulhu/assets/icons/glamour-tomo.svg",
+    "system": {
+      "tipo": "tomo",
+      "dificultad": "ninguna",
+      "gatetArquetipo": "Hechicero",
+      "coste": "La víctima debe morir en la hora siguiente · Un solo uso",
+      "requiereTrocitos": true,
+      "consumido": false,
+      "resumen": "Rastrea el alma de un gato recién fallecido hasta la matriz de su siguiente vida.",
+      "descripcion": "<p><strong>Tomo ritual (siempre funciona si la víctima muere en la hora siguiente).</strong> Observando el humo arcoíris de fuegos especiales, el Hechicero localiza exactamente dónde renacerá el alma en su siguiente vida y puede marcar a la cría para siempre (o seguir su rastro hasta la salida de Furia si agotó su séptima vida).</p>"
+    }
+  },
+  {
+    "_id": "catGlamTom000008",
+    "name": "Espejo ardiente (Tomo de la Puerta)",
+    "type": "glamour",
+    "img": "systems/cats-of-catthulhu/assets/icons/glamour-tomo.svg",
+    "system": {
+      "tipo": "tomo",
+      "dificultad": "ninguna",
+      "gatetArquetipo": "Hechicero",
+      "coste": "Cerca de un Demonio de la Puerta · Reutilizable",
+      "requiereTrocitos": false,
+      "consumido": false,
+      "resumen": "Muestra a un Demonio de la Puerta una visión de su doble opuesto para intimidarlo o negociar.",
+      "descripcion": "<p><strong>Tomo ritual de la Puerta (no pierde poder al usarse).</strong> Muestra al demonio una visión cada vez más nítida de su otro yo completamente opuesto, cuyo encuentro significaría su aniquilación. El demonio rara vez se arriesgará y exigirá la destrucción del libro, abriendo una peligrosa negociación.</p>"
+    }
+  }
+]

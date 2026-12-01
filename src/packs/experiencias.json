@@ -38,7 +38,7 @@
     "type": "experiencia",
     "img": "systems/cats-of-catthulhu/assets/icons/experiencia.svg",
     "system": {
-      "origen": "Ejemplo temático del Nekonomicón",
+      "origen": "El Nekonomicón",
       "contextoGatet": "Sabotear altares, braseros y patrones rituales humanos.",
       "descripcion": "<p>Has visto de cerca cómo un solo zarpazo bien dirigido a un incensario o a una línea de tiza arruina semanas de cánticos siniestros.</p>"
     }
@@ -49,7 +49,7 @@
     "type": "experiencia",
     "img": "systems/cats-of-catthulhu/assets/icons/experiencia.svg",
     "system": {
-      "origen": "Ejemplo temático del Nekonomicón",
+      "origen": "El Nekonomicón",
       "contextoGatet": "Escapar de perros grandes aprovechando huecos, vallas y obstáculos.",
       "descripcion": "<p>Conoces de sobra la torpeza de los siervos del dios Perro cuando intentan seguirte por una rendija o un buzón donde tú cabes sobrado.</p>"
     }
@@ -60,7 +60,7 @@
     "type": "experiencia",
     "img": "systems/cats-of-catthulhu/assets/icons/experiencia.svg",
     "system": {
-      "origen": "Ejemplo temático del Nekonomicón",
+      "origen": "Unaussprechlichen Katzen (Libro II)",
       "contextoGatet": "Resistir distracciones tecnológicas, láseres y luces engañosas.",
       "descripcion": "<p>Tras demasiadas persecuciones contra la pared, has aprendido a ignorar el punto rojo burlón y mirar directamente a la mano humana que lo controla.</p>"
     }
@@ -71,9 +71,64 @@
     "type": "experiencia",
     "img": "systems/cats-of-catthulhu/assets/icons/experiencia.svg",
     "system": {
-      "origen": "Ejemplo temático del Nekonomicón",
-      "contextoGatet": "Detectar la presencia de sirvientes anfibios o humedad antinatural en sótanos y alcantarillas.",
-      "descripcion": "<p>Tu nariz felina reconoce de inmediato el hedor húmedo y viscoso que precede al esponjoso avanzar de criaturas que no deberían andar por la ciudad.</p>"
+      "origen": "Unaussprechlichen Katzen (Libro II)",
+      "contextoGatet": "Detectar la presencia de sirvientes de Ran’agghordagg o Perron en sótanos y muelles.",
+      "descripcion": "<p>Tu nariz reconoce de inmediato el hedor húmedo y viscoso que precede a los anfibios y a las quimeras escamadas.</p>"
+    }
+  },
+  {
+    "_id": "catExp0000000008",
+    "name": "Las Burbujas de los Miau-Go Huelen a Ozono Frío",
+    "type": "experiencia",
+    "img": "systems/cats-of-catthulhu/assets/icons/experiencia.svg",
+    "system": {
+      "origen": "Unaussprechlichen Katzen (Libro II)",
+      "contextoGatet": "Anticipar emboscadas de los Miau-Go y reconocer sus cápsulas dimensionales.",
+      "descripcion": "<p>Has sobrevivido a la cercanía de los visitantes fúngicos de Yuckuth y sabes reconocer el zumbido metálico de sus burbujas antes de que se materialicen.</p>"
+    }
+  },
+  {
+    "_id": "catExp0000000009",
+    "name": "Bajo un Dominó Puede Ocultarse un Duque",
+    "type": "experiencia",
+    "img": "systems/cats-of-catthulhu/assets/icons/furia.svg",
+    "system": {
+      "origen": "Los Gatos de Furia (Libro III)",
+      "contextoGatet": "Calar Identidades Ocultas y leer el protocolo de las cortes Seelie y Unseelie.",
+      "descripcion": "<p>Un gesto demasiado altivo de un supuesto sirviente o una reverencia ligeramente tardía te bastan para sospechar una mascarada en palacio.</p>"
+    }
+  },
+  {
+    "_id": "catExp0000000010",
+    "name": "Símbolo de la Curandera de Nogales",
+    "type": "experiencia",
+    "img": "systems/cats-of-catthulhu/assets/icons/experiencia.svg",
+    "system": {
+      "origen": "Gatos de los Muertos (Libro III)",
+      "contextoGatet": "Amuleto fronterizo: 1 vez por sesión puedes sacrificar este símbolo en lugar de perder una vida.",
+      "descripcion": "<p>Una pluma atada o talismán místico escondido por la Curandera en el Mercado de Elías que desvía el zarpazo fatal de la muerte una vez por sesión.</p>"
+    }
+  },
+  {
+    "_id": "catExp0000000011",
+    "name": "Los Robo-Gatos Tienen Un Punto Ciego Detrás del Rotor",
+    "type": "experiencia",
+    "img": "systems/cats-of-catthulhu/assets/icons/experiencia.svg",
+    "system": {
+      "origen": "Guerreros de las Galaxias contra los Robo-gatos (Libro III)",
+      "contextoGatet": "Esquivar, sabotear o confundir a Robo-gatos y maquinaria imperial.",
+      "descripcion": "<p>Sus sensores zumban antes de girar y sus patas metálicas resbalan en cables sueltos o aceite de motor.</p>"
+    }
+  },
+  {
+    "_id": "catExp0000000012",
+    "name": "Rastro del Jardín en los Símbolos Herméticos",
+    "type": "experiencia",
+    "img": "systems/cats-of-catthulhu/assets/icons/experiencia.svg",
+    "system": {
+      "origen": "El Código Catthulhu (Libro III)",
+      "contextoGatet": "Descifrar pistas de las Gatábalas, códigos ocultos y marcas de otras órdenes secretas.",
+      "descripcion": "<p>Reconoces los rasguños discretos en las puertas, los versos cifrados de los Miaulogistas y las marcas de los Hisshissin.</p>"
     }
   }
 ]

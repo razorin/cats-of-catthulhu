@@ -4,7 +4,7 @@ import { evaluateCatDice } from "./evaluator.mjs";
 import { CatthulhuChat } from "./chat.mjs";
 
 /**
- * Motor de tiradas de Cats of Catthulhu.
+ * Motor de tiradas de Cats of Catthulhu (Gatos, Perros, Gatos de Furia y Criaturas).
  */
 export class CatthulhuRoller {
   /**
@@ -18,12 +18,13 @@ export class CatthulhuRoller {
     esGloria = false,
     esMuerteSubita = false,
     esPresa = false,
+    esMaldito = false,
     exitoAuto = false,
     motivo = "",
     secret = false,
     gastarVidaAuto = false,
   } = {}) {
-    if (actor?.type === "gato" && actor.system.sinVidas) {
+    if (actor?.isPlayableCharacter && actor.system.sinVidas) {
       ui.notifications?.warn(game.i18n.localize("CATTHULHU.Warnings.CatDeceased"));
       return null;
     }
@@ -38,7 +39,7 @@ export class CatthulhuRoller {
     else if (mode === "desafio" && dificultad === "extremo" && esGloria) diceCount = 3;
     else if (mode === "gaterio" && esPresa) diceCount = 1;
 
-    if (gastarVidaAuto && actor?.type === "gato") {
+    if (gastarVidaAuto && actor?.hasSevenLives) {
       const ok = await actor.gastarVida(1);
       if (!ok) return null;
     }
@@ -48,6 +49,7 @@ export class CatthulhuRoller {
     await roll.evaluate();
 
     const values = roll.dice[0]?.results?.map((r) => r.result) ?? [];
+    const malditoIndices = esMaldito && values.length > 0 ? [0] : [];
 
     const evaluation = evaluateCatDice(values, {
       mode,
@@ -57,6 +59,7 @@ export class CatthulhuRoller {
       esMuerteSubita,
       esNoGato,
       exitoAuto,
+      malditoIndices,
       ruleDoubles,
       ruleSilence,
     });
@@ -83,8 +86,14 @@ export class CatthulhuRoller {
       return null;
     }
 
+    const malditoIndices = flag.options?.malditoIndices ?? flag.evaluation?.malditoIndices ?? [];
+    if (malditoIndices.includes(dieIndex)) {
+      ui.notifications?.warn(game.i18n.localize("CATTHULHU.Warnings.CursedDieLocked"));
+      return null;
+    }
+
     const actor = flag.actorUuid ? await fromUuid(flag.actorUuid) : null;
-    if (!actor || actor.type !== "gato") return null;
+    if (!actor || !actor.isPlayableCharacter) return null;
 
     if (!actor.isOwner && !game.user.isGM) {
       ui.notifications?.warn(game.i18n.localize("CATTHULHU.Warnings.NotOwner"));
@@ -119,6 +128,7 @@ export class CatthulhuRoller {
       esMuerteSubita: flag.options.esMuerteSubita,
       esNoGato: flag.options.esNoGato,
       exitoAuto: flag.options.exitoAuto,
+      malditoIndices,
       ruleDoubles: getSetting("ruleDoubles", true),
       ruleSilence: getSetting("ruleSilence", true),
     });
@@ -129,7 +139,7 @@ export class CatthulhuRoller {
       motivo: flag.motivo,
       rerolledIndices,
       rerollHistory,
-      options: flag.options,
+      options: { ...flag.options, malditoIndices },
     });
 
     return evaluation;
@@ -140,7 +150,7 @@ export class CatthulhuRoller {
    * el gato sacrifica todas sus vidas restantes y muere heroicamente.
    */
   static async blazeOfGlory(actor, motivo = "") {
-    if (!actor || actor.type !== "gato") return null;
+    if (!actor || !actor.hasSevenLives) return null;
     if (actor.system.sinVidas) {
       ui.notifications?.warn(game.i18n.localize("CATTHULHU.Warnings.CatDeceased"));
       return null;

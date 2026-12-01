@@ -9,7 +9,7 @@
   },
   {
     "_id": "catMacr000000002",
-    "name": "Desafío Rápido (Gato seleccionado)",
+    "name": "Desafío Rápido (Personaje seleccionado)",
     "type": "script",
     "img": "systems/cats-of-catthulhu/assets/dice/cat-happy.svg",
     "scope": "global",
@@ -41,10 +41,26 @@
   },
   {
     "_id": "catMacr000000006",
-    "name": "Nueva Sesión (Chuches a 1)",
+    "name": "Nueva Sesión (Chuches a 1 para todos los PJ)",
     "type": "script",
     "img": "systems/cats-of-catthulhu/assets/icons/chuche-gold.svg",
     "scope": "global",
-    "command": "if (!game.user.isGM) return ui.notifications.warn(game.i18n.localize('CATTHULHU.Warnings.GMOnly'));\nconst cats = game.actors.filter(a => a.type === 'gato' && !a.system.sinVidas);\nfor (const cat of cats) await cat.reiniciarSesion({ curarHeridas: false });\nui.notifications.info(game.i18n.format('CATTHULHU.GM.ResetDone', { count: cats.length }));"
+    "command": "if (!game.user.isGM) return ui.notifications.warn(game.i18n.localize('CATTHULHU.Warnings.GMOnly'));\nconst pcs = game.actors.filter(a => a.isPlayableCharacter && !a.system.sinVidas);\nfor (const pc of pcs) await pc.reiniciarSesion({ curarHeridas: false });\nui.notifications.info(game.i18n.format('CATTHULHU.GM.ResetDone', { count: pcs.length }));"
+  },
+  {
+    "_id": "catMacr000000007",
+    "name": "Generar Fortaleza (La Edda de Hierro)",
+    "type": "script",
+    "img": "systems/cats-of-catthulhu/assets/icons/fortress.svg",
+    "scope": "global",
+    "command": "game.catthulhu.CatthulhuGMAssistant._onRollFortress();"
+  },
+  {
+    "_id": "catMacr000000008",
+    "name": "Mecenas Aleatorio (Los Gatos de Furia)",
+    "type": "script",
+    "img": "systems/cats-of-catthulhu/assets/icons/furia.svg",
+    "scope": "global",
+    "command": "const pack = game.packs.get('cats-of-catthulhu.tablas-mundos');\nconst tbl = (await pack?.getDocuments())?.find(t => t.id === 'catTblFuriaMec02');\nif (tbl) await tbl.draw();"
   }
 ]

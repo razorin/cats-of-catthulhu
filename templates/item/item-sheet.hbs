@@ -18,15 +18,22 @@
     <div class="cat-panel-card">
       <div class="cat-two-col">
         <div class="cat-form-group">
+          <label>{{localize "CATTHULHU.Setting.Label"}}</label>
+          <select name="system.ambientacion">
+            {{selectOptions ambientacionOptions selected=system.ambientacion}}
+          </select>
+        </div>
+        <div class="cat-form-group">
           <label>{{localize "CATTHULHU.Archetype.Key"}}</label>
           <select name="system.clave">
             {{selectOptions arquetipoClaveOptions selected=system.clave}}
           </select>
         </div>
-        <div class="cat-form-group">
-          <label>{{localize "CATTHULHU.Archetype.Nickname"}}</label>
-          <input type="text" name="system.apodo" value="{{system.apodo}}" placeholder="{{localize 'CATTHULHU.Archetype.NicknamePlaceholder'}}" />
-        </div>
+      </div>
+
+      <div class="cat-form-group">
+        <label>{{localize "CATTHULHU.Archetype.Nickname"}}</label>
+        <input type="text" name="system.apodo" value="{{system.apodo}}" placeholder="{{localize 'CATTHULHU.Archetype.NicknamePlaceholder'}}" />
       </div>
 
       <div class="cat-form-group">
@@ -69,6 +76,19 @@
     <div class="cat-panel-card">
       <div class="cat-two-col">
         <div class="cat-form-group">
+          <label>{{localize "CATTHULHU.Setting.Label"}}</label>
+          <select name="system.ambientacion">
+            {{selectOptions ambientacionOptions selected=system.ambientacion}}
+          </select>
+        </div>
+        <div class="cat-form-group">
+          <label>{{localize "CATTHULHU.Background.SuggestedArchetype"}}</label>
+          <input type="text" name="system.arquetipoSugerido" value="{{system.arquetipoSugerido}}" placeholder="Gatóbata, Mimiado, Gatillo..." />
+        </div>
+      </div>
+
+      <div class="cat-two-col">
+        <div class="cat-form-group">
           <label>{{localize "CATTHULHU.Background.SuggestedLifestyle"}}</label>
           <select name="system.estiloVida">
             {{selectOptions estiloVidaOptions selected=system.estiloVida}}
@@ -82,15 +102,9 @@
         </div>
       </div>
 
-      <div class="cat-two-col">
-        <div class="cat-form-group">
-          <label>{{localize "CATTHULHU.Background.SuggestedArchetype"}}</label>
-          <input type="text" name="system.arquetipoSugerido" value="{{system.arquetipoSugerido}}" placeholder="Gatóbata, Mimiado, Gatillo..." />
-        </div>
-        <div class="cat-form-group">
-          <label>{{localize "CATTHULHU.Background.Hook"}}</label>
-          <input type="text" name="system.ventaja" value="{{system.ventaja}}" placeholder="{{localize 'CATTHULHU.Background.HookPlaceholder'}}" />
-        </div>
+      <div class="cat-form-group">
+        <label>{{localize "CATTHULHU.Background.Hook"}}</label>
+        <input type="text" name="system.ventaja" value="{{system.ventaja}}" placeholder="{{localize 'CATTHULHU.Background.HookPlaceholder'}}" />
       </div>
 
       <label class="cat-check-row">
@@ -109,6 +123,52 @@
       <div class="cat-form-group">
         <label>{{localize "CATTHULHU.Experience.GatetContext"}}</label>
         <input type="text" name="system.contextoGatet" value="{{system.contextoGatet}}" placeholder="{{localize 'CATTHULHU.Experience.GatetPlaceholder'}}" />
+      </div>
+    </div>
+    {{/if}}
+
+    {{#if (eq item.type "glamour")}}
+    <div class="cat-panel-card">
+      <div class="cat-two-col">
+        <div class="cat-form-group">
+          <label>{{localize "CATTHULHU.Glamour.TypeLabel"}}</label>
+          <select name="system.tipo">
+            {{selectOptions glamourTipoOptions selected=system.tipo}}
+          </select>
+        </div>
+        <div class="cat-form-group">
+          <label>{{localize "CATTHULHU.Glamour.Difficulty"}}</label>
+          <select name="system.dificultad">
+            {{selectOptions glamourDiffOptions selected=system.dificultad}}
+          </select>
+        </div>
+      </div>
+
+      <div class="cat-two-col">
+        <div class="cat-form-group">
+          <label>{{localize "CATTHULHU.Glamour.GatetArchetype"}}</label>
+          <input type="text" name="system.gatetArquetipo" value="{{system.gatetArquetipo}}" placeholder="Hechicero, Cortesano, Acróbata..." />
+        </div>
+        <div class="cat-form-group">
+          <label>{{localize "CATTHULHU.Glamour.Cost"}}</label>
+          <input type="text" name="system.coste" value="{{system.coste}}" placeholder="{{localize 'CATTHULHU.Glamour.CostPlaceholder'}}" />
+        </div>
+      </div>
+
+      <div class="cat-form-group">
+        <label>{{localize "CATTHULHU.Glamour.Summary"}}</label>
+        <input type="text" name="system.resumen" value="{{system.resumen}}" placeholder="{{localize 'CATTHULHU.Glamour.SummaryPlaceholder'}}" />
+      </div>
+
+      <div class="cat-creature-traits">
+        <label class="cat-check-row">
+          <input type="checkbox" name="system.requiereTrocitos" {{checked system.requiereTrocitos}} />
+          <span>{{localize "CATTHULHU.Glamour.RequiresTrocitos"}}</span>
+        </label>
+        <label class="cat-check-row">
+          <input type="checkbox" name="system.consumido" {{checked system.consumido}} />
+          <span>{{localize "CATTHULHU.Glamour.Consumed"}}</span>
+        </label>
       </div>
     </div>
     {{/if}}

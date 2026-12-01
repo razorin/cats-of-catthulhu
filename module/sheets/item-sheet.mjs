@@ -4,14 +4,14 @@ const { api, sheets } = foundry.applications;
 const { TextEditor } = foundry.applications.ux;
 
 /**
- * Hoja unificada ApplicationV2 para Arquetipos, Historias Gatunas y Experiencias.
+ * Hoja unificada ApplicationV2 para Arquetipos, Historias Gatunas, Experiencias y Glamour.
  */
 export class CatthulhuItemSheet extends api.HandlebarsApplicationMixin(sheets.ItemSheetV2) {
   static DEFAULT_OPTIONS = {
     classes: ["catthulhu", "sheet", "item"],
     position: {
       width: 580,
-      height: 580,
+      height: 600,
     },
     window: {
       resizable: true,
@@ -50,21 +50,27 @@ export class CatthulhuItemSheet extends api.HandlebarsApplicationMixin(sheets.It
       editable: this.isEditable,
       typeLabel: game.i18n.localize(`TYPES.Item.${item.type}`),
       descripcionHTML,
+      ambientacionOptions: Object.fromEntries(
+        Object.entries(CATTHULHU.AMBIENTACIONES).map(([k, v]) => [k, game.i18n.localize(v)])
+      ),
       arquetipoClaveOptions: Object.fromEntries(
         Object.entries(CATTHULHU.ARQUETIPOS_CLAVE).map(([k, v]) => [k, game.i18n.localize(v)])
       ),
-      estiloVidaOptions: {
-        cualquiera: game.i18n.localize("CATTHULHU.Any"),
-        ...Object.fromEntries(
-          Object.entries(CATTHULHU.ESTILOS_VIDA).map(([k, v]) => [k, game.i18n.localize(v.label)])
-        ),
-      },
+      estiloVidaOptions: Object.fromEntries(
+        Object.entries(CATTHULHU.ESTILOS_VIDA_TRASFONDO).map(([k, v]) => [k, game.i18n.localize(v)])
+      ),
       tipoRazaOptions: {
         cualquiera: game.i18n.localize("CATTHULHU.Any"),
         ...Object.fromEntries(
           Object.entries(CATTHULHU.TIPOS_RAZA).map(([k, v]) => [k, game.i18n.localize(v.label)])
         ),
       },
+      glamourTipoOptions: Object.fromEntries(
+        Object.entries(CATTHULHU.GLAMOUR_TIPOS).map(([k, v]) => [k, game.i18n.localize(v)])
+      ),
+      glamourDiffOptions: Object.fromEntries(
+        Object.entries(CATTHULHU.GLAMOUR_DIFICULTADES).map(([k, v]) => [k, game.i18n.localize(v)])
+      ),
       icons: CATTHULHU.ICONS,
     };
   }

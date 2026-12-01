@@ -1,0 +1,124 @@
+[
+  {
+    "_id": "catTblEddaFort01",
+    "name": "La Edda de Hierro — Generador de Fortalezas (Garras de Metal y Hueso)",
+    "img": "systems/cats-of-catthulhu/assets/icons/fortress.svg",
+    "description": "<p>Tabla colaborativa oficial de <em>La Edda de Hierro: Garras de Metal y Hueso</em> (Libro III, págs. 67–68). Cada jugador tira para añadir una situación al mapa de la fortaleza (hasta reunir 4 o 5 situaciones).</p>",
+    "formula": "1d18",
+    "replacement": false,
+    "displayRoll": true,
+    "results": [
+      {
+        "_id": "catResEdda000001",
+        "range": [1, 1],
+        "text": "<strong>Eventos peliagudos (1–2):</strong> Ha aparecido un montón de comida en vuestra fortaleza, pero no parece que sean los bípedos los que la estén trayendo. ¿Quién está dejando aquí todo este botín? ¿Os podéis fiar de él o ella? ¿Por qué? ¿Por qué no?"
+      },
+      {
+        "_id": "catResEdda000002",
+        "range": [2, 2],
+        "text": "<strong>Eventos peliagudos (3–4):</strong> ¡Mangard! ¡Un Ojo ha llegado a vuestro fuerte! Se dice que este gato ha viajado por todo el mundo, ¡incluso a otros fuertes! ¿Qué ha traído a Mangard al vuestro? ¿Por qué debería preocuparos?"
+      },
+      {
+        "_id": "catResEdda000003",
+        "range": [3, 3],
+        "text": "<strong>Eventos peliagudos (5–6):</strong> ¡Cuerda! Un mercader bípedo ha venido a vuestra fortaleza con un cargamento de maravillosa cuerda. ¿Cómo están reaccionando los gatos locales? ¿Hay alguien que trate de mantenerla segura y a salvo? ¿Hay alguien que trate de reclamarla?"
+      },
+      {
+        "_id": "catResEdda000004",
+        "range": [4, 4],
+        "text": "<strong>Guerreros impurrsivos (1–2):</strong> Se han visto lobos fuera de la fortaleza. ¿Por qué se están acercando tanto? ¿Cómo se están organizando los gatos locales para combatir esta amenaza?"
+      },
+      {
+        "_id": "catResEdda000005",
+        "range": [5, 5],
+        "text": "<strong>Guerreros impurrsivos (3–4):</strong> Pequeñas y escurridizas ardillas de Ratatosk han empezado a moverse por vuestra fortaleza, propagando rumores y mentiras. ¿Qué devastador rumor ha llegado a vuestros oídos? ¿Cómo demostraréis que es mentira?"
+      },
+      {
+        "_id": "catResEdda000006",
+        "range": [6, 6],
+        "text": "<strong>Guerreros impurrsivos (5–6):</strong> Las serpientes de Jormungandr han reptado dentro de vuestro fuerte. Parecen dirigirse a otro sitio, pero su presencia es perturbadora. ¿A dónde se dirigen? ¿Por qué necesitan atravesar vuestra fortaleza?"
+      },
+      {
+        "_id": "catResEdda000007",
+        "range": [7, 7],
+        "text": "<strong>Colas místicas (1–2):</strong> Un Profeta Tigre ha tenido una visión de abundancia y exceso. ¿De qué se trata? ¿Qué podéis hacer para que ocurra? ¿Quién trata de frenaros?"
+      },
+      {
+        "_id": "catResEdda000008",
+        "range": [8, 8],
+        "text": "<strong>Colas místicas (3–4):</strong> Un augurio predice que pronto los bípedos entrarán en guerra. ¿Contra qué luchan? ¿Cómo podríais ayudarles para conservar vuestro estilo de vida?"
+      },
+      {
+        "_id": "catResEdda000009",
+        "range": [9, 9],
+        "text": "<strong>Colas místicas (5–6):</strong> No solo los Profetas Tigre sino el resto de los gatos están teniendo visiones en el fuego. ¿Cuál es la fuente? ¿Qué podrían significar para vosotros y vuestro fuerte?"
+      },
+      {
+        "_id": "catResEdda000010",
+        "range": [10, 10],
+        "text": "<strong>Proezas imposibles (1–2):</strong> Un Tramposo asegura que no solo puede usar los cachivaches de los humanos, sino construir nuevos aparatos. ¿Qué nuevas invenciones os ha presentado? ¿Por qué preocupa a los gatos locales?"
+      },
+      {
+        "_id": "catResEdda000011",
+        "range": [11, 11],
+        "text": "<strong>Proezas imposibles (3–4):</strong> ¿Un gato con armadura? ¡Imposible! Y, sin embargo, se ha visto al viejo Flick traquetear por la fortaleza. ¿Quién le hizo la armadura? ¿Por qué la lleva?"
+      },
+      {
+        "_id": "catResEdda000012",
+        "range": [12, 12],
+        "text": "<strong>Proezas imposibles (5–6):</strong> Un gato del bosque ha estado correteando por las murallas. ¿Qué ha atraído a este gato fuera de los bosques? ¿Por qué os parece tan familiar?"
+      },
+      {
+        "_id": "catResEdda000013",
+        "range": [13, 13],
+        "text": "<strong>Gatástrofe (1–2):</strong> ¿No hay fuegos? Los bípedos han dejado de encender hogueras en sus cabañas, privándoos del calor de las ascuas. ¿Por qué? ¿Cómo podéis recobrar vuestros sitios calentitos?"
+      },
+      {
+        "_id": "catResEdda000014",
+        "range": [14, 14],
+        "text": "<strong>Gatástrofe (3–4):</strong> Todos los peces que los humanos sacan del río están podridos. ¿Qué ha arruinado vuestra fuente de alimento favorita? ¿Cómo podríais conseguir ricos y deliciosos peces?"
+      },
+      {
+        "_id": "catResEdda000015",
+        "range": [15, 15],
+        "text": "<strong>Gatástrofe (5–6):</strong> Un catnip de mala calidad ha estado circulando por vuestra fortaleza causando alucinaciones y visiones en vez de euforia. ¿Quién es el responsable? ¿Cómo podéis pararlo?"
+      },
+      {
+        "_id": "catResEdda000016",
+        "range": [16, 16],
+        "text": "<strong>La oportunidad purrfecta (1–2):</strong> Todos los bípedos quieren de repente tener un gato en sus hogares. ¿Por qué? ¿Qué piensan de esto los gatos más salvajes e independientes?"
+      },
+      {
+        "_id": "catResEdda000017",
+        "range": [17, 17],
+        "text": "<strong>La oportunidad purrfecta (3–4):</strong> ¡Habéis tenido una gran victoria contra las fuerzas que acechaban vuestro fuerte! ¿A qué enemigo habéis vencido? ¿Por qué no deberíais celebrarlo tan pronto?"
+      },
+      {
+        "_id": "catResEdda000018",
+        "range": [18, 18],
+        "text": "<strong>La oportunidad purrfecta (5–6):</strong> La mayoría de los bípedos se ha marchado. Todavía quedan suficientes manos que os acaricien y alimenten, pero ahora tenéis más espacio para vosotros. ¿Por qué se han ido los bípedos? ¿Por qué están preocupados algunos gatos?"
+      }
+    ]
+  },
+  {
+    "_id": "catTblFuriaMec02",
+    "name": "Los Gatos de Furia — Mecenas Aleatorio de la Corte",
+    "img": "systems/cats-of-catthulhu/assets/icons/furia.svg",
+    "description": "<p>Asigna al azar uno de los 10 Mecenas oficiales de la corte de la reina Gatania (<em>Los Gatos de Furia</em>, Libro III, págs. 43–46).</p>",
+    "formula": "1d10",
+    "replacement": true,
+    "displayRoll": true,
+    "results": [
+      { "_id": "catResMec0000001", "range": [1, 1], "text": "<strong>Arlequín</strong> — Acróbata carismático, impredecible y maestro del espectáculo; exige estilo y audacia." },
+      { "_id": "catResMec0000002", "range": [2, 2], "text": "<strong>Dottor</strong> — Erudito pomposo y sabio cortesano, obsesionado con tratados, protocolo y rumores académicos." },
+      { "_id": "catResMec0000003", "range": [3, 3], "text": "<strong>Flavín y Flamín</strong> — Pareja de amantes cortesanos dramáticos que arrastran a sus protegidos a intrigas románticas." },
+      { "_id": "catResMec0000004", "range": [4, 4], "text": "<strong>Kapitán</strong> — Caballero fanfarrón pero valiente; busca hazañas marciales, duelos y gloria militar." },
+      { "_id": "catResMec0000005", "range": [5, 5], "text": "<strong>Kolumbín</strong> — Cortesana astuta e ingeniosa que mueve los hilos tras bambalinas con favores y secretos." },
+      { "_id": "catResMec0000006", "range": [6, 6], "text": "<strong>Komeek</strong> — Bufón mordaz de lengua afilada; protege a quienes sepan hacer reír a la corte sin perder estatus." },
+      { "_id": "catResMec0000007", "range": [7, 7], "text": "<strong>Pagli</strong> — Melancólico soñador y Changeling de sensibilidad artística, atento a las Puertas y lo etéreo." },
+      { "_id": "catResMec0000008", "range": [8, 8], "text": "<strong>Pantalón</strong> — Noble acaudalado, avaro y posesivo con su porfolio; siempre preocupado por apariencias y deudas." },
+      { "_id": "catResMec0000009", "range": [9, 9], "text": "<strong>Pulki</strong> — Astuto intrigante de modales pícaros, experto en maniobras grises y alianzas inesperadas." },
+      { "_id": "catResMec0000010", "range": [10, 10], "text": "<strong>Zann</strong> — Enigmático hechicero o consejero sombrío, interesado en Trocitos, reliquias y secretos arcanos." }
+    ]
+  }
+]

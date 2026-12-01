@@ -1,7 +1,7 @@
 import { CATTHULHU } from "../config.mjs";
 
 /**
- * Documento Actor personalizado para Cats of Catthulhu (Gato y Criatura/No-Gato).
+ * Documento Actor personalizado para Cats of Catthulhu (Gato, Perro, Gato de Furia y Criatura/No-Gato).
  */
 export class CatthulhuActor extends Actor {
   /** @override */
@@ -13,7 +13,7 @@ export class CatthulhuActor extends Actor {
       updates.img = CATTHULHU.ICONS[this.type] ?? CATTHULHU.ICONS.gato;
     }
 
-    if (this.type === "gato") {
+    if (this.isPlayableCharacter) {
       updates.prototypeToken = foundry.utils.mergeObject(
         {
           actorLink: true,
@@ -43,24 +43,39 @@ export class CatthulhuActor extends Actor {
     }
   }
 
-  /** Arquetipo activo del Personaje Gato (primer ítem de tipo arquetipo). */
+  /** Indica si es un personaje jugador (Gato, Perro o Gato de Furia). */
+  get isPlayableCharacter() {
+    return ["gato", "perro", "furia"].includes(this.type);
+  }
+
+  /** Indica si el personaje dispone de la mecánica felina de las 7 Vidas. */
+  get hasSevenLives() {
+    return ["gato", "furia"].includes(this.type);
+  }
+
+  /** Arquetipo activo del personaje (primer ítem de tipo arquetipo). */
   get arquetipo() {
     return this.items.find((i) => i.type === "arquetipo") ?? null;
   }
 
-  /** Trasfondo / Historia Gatuna activa del Personaje Gato. */
+  /** Trasfondo / Historia Gatuna activa del personaje. */
   get trasfondo() {
     return this.items.find((i) => i.type === "trasfondo") ?? null;
   }
 
-  /** Experiencias ganadas por el Personaje Gato. */
+  /** Experiencias ganadas por el personaje. */
   get experiencias() {
     return this.items.filter((i) => i.type === "experiencia");
   }
 
+  /** Conjuros y Reliquias de Glamour (Los Gatos de Furia). */
+  get glamours() {
+    return this.items.filter((i) => i.type === "glamour");
+  }
+
   /** Gasta una Chuche (si dispone de ellas). */
   async gastarChuche(cantidad = 1) {
-    if (this.type !== "gato") return false;
+    if (!this.isPlayableCharacter) return false;
     const actual = this.system.chuches.value;
     if (actual < cantidad) {
       ui.notifications?.warn(game.i18n.localize("CATTHULHU.Warnings.NoChuches"));
@@ -72,7 +87,7 @@ export class CatthulhuActor extends Actor {
 
   /** Gana una Chuche hasta el máximo de 3. */
   async ganarChuche(cantidad = 1) {
-    if (this.type !== "gato") return false;
+    if (!this.isPlayableCharacter) return false;
     const { value, max } = this.system.chuches;
     if (value >= max) {
       ui.notifications?.info(game.i18n.localize("CATTHULHU.Warnings.MaxChuches"));
@@ -87,7 +102,7 @@ export class CatthulhuActor extends Actor {
    * La 7.ª vida es la última; sacrificarla definitivamente corresponde al Destello de Gloria.
    */
   async gastarVida(cantidad = 1, { permitirUltima = false } = {}) {
-    if (this.type !== "gato") return false;
+    if (!this.hasSevenLives) return false;
     const actual = this.system.vidas.value;
     if (actual <= 0 || this.system.sinVidas) {
       ui.notifications?.warn(game.i18n.localize("CATTHULHU.Warnings.CatDeceased"));
@@ -104,11 +119,11 @@ export class CatthulhuActor extends Actor {
     return true;
   }
 
-  /** Aplica heridas (0..3). Avisa si el gato ya estaba Moribundo. */
+  /** Aplica heridas (0..3). Avisa si el personaje ya estaba Moribundo. */
   async sufrirHerida(cantidad = 1) {
     const actual = this.system.heridas.value;
     const max = this.system.heridas.max ?? 3;
-    if (this.type === "gato" && actual >= max) {
+    if (this.isPlayableCharacter && actual >= max) {
       await this.update({ "system.muerto": true });
       ui.notifications?.error(
         game.i18n.format("CATTHULHU.Warnings.MoribundDeath", { name: this.name })
@@ -128,9 +143,9 @@ export class CatthulhuActor extends Actor {
     return true;
   }
 
-  /** Sacrifica todas las vidas en un Destello de Gloria. */
+  /** Sacrifica todas las vidas en un Destello de Gloria (solo felinos con 7 vidas). */
   async activarDestelloGloria() {
-    if (this.type !== "gato") return false;
+    if (!this.hasSevenLives) return false;
     await this.update({
       "system.vidas.value": 0,
       "system.muerto": true,
@@ -138,13 +153,19 @@ export class CatthulhuActor extends Actor {
     return true;
   }
 
-  /** Reinicia recursos de inicio de sesión para un Gato. */
+  /** Reinicia recursos de inicio de sesión para un personaje jugador. */
   async reiniciarSesion({ curarHeridas = false } = {}) {
-    if (this.type !== "gato") return;
+    if (!this.isPlayableCharacter) return;
     const updates = {
       "system.chuches.value": 1,
-      "system.marcado.glandulasVacias": false,
     };
+    if (this.type === "gato") {
+      updates["system.marcado.glandulasVacias"] = false;
+    }
+    if (this.type === "furia") {
+      updates["system.valenciasPos"] = 0;
+      updates["system.valenciasNeg"] = 0;
+    }
     if (curarHeridas) {
       updates["system.heridas.value"] = 0;
     }

@@ -2,12 +2,15 @@
   "TYPES": {
     "Actor": {
       "gato": "Personaje Gato",
-      "criatura": "Criatura / No-Gato"
+      "criatura": "Criatura / No-Gato",
+      "perro": "Personaje Perro",
+      "furia": "Gato de Furia"
     },
     "Item": {
       "arquetipo": "Arquetipo",
       "trasfondo": "Historia Gatuna",
-      "experiencia": "Experiencia"
+      "experiencia": "Experiencia",
+      "glamour": "Glamour (Furia)"
     }
   },
   "CATTHULHU": {
@@ -68,7 +71,9 @@
       "History": "Historia del gato",
       "Notes": "Notas de campaña",
       "Description": "Descripción",
-      "NoDescription": "Sin descripción adicional."
+      "NoDescription": "Sin descripción adicional.",
+      "Perro": "Ficha de Personaje Perro (El Libro de los Perros)",
+      "Furia": "Ficha de Gato de Furia (Los Gatos de Furia)"
     },
     "Actions": {
       "Challenge": "Desafío",
@@ -163,7 +168,26 @@
       "Gatobata": "Gatóbata",
       "Mimiado": "Mimiado",
       "ProfetaTigre": "Profeta Tigre",
-      "Personalizado": "Personalizado"
+      "Personalizado": "Personalizado",
+      "PerroGuardian": "Perro Guardián (Perro)",
+      "Achucho": "Achucho (Perro)",
+      "MejorAmigo": "Mejor Amigo (Perro)",
+      "CorazonSalvaje": "Corazón Salvaje (Perro)",
+      "Perrigri": "Perrigrí (Perro)",
+      "Acrobata": "Acróbata (Furia)",
+      "Changeling": "Changeling (Furia)",
+      "Cortesano": "Cortesano (Furia)",
+      "Caballero": "Caballero (Furia)",
+      "Hechicero": "Hechicero (Furia)",
+      "Golfo": "Golfo (Lámparas de Gas)",
+      "Artificiero": "Artificiero (Lámparas de Gas)",
+      "Ratonero": "Ratonero (Lámparas de Gas)",
+      "Diletante": "Diletante (Lámparas de Gas)",
+      "Suertudo": "Suertudo (Lámparas de Gas)",
+      "Maton": "Matón (Lámparas de Gas)",
+      "Enterado": "Enterado (Lámparas de Gas)",
+      "Cerebrito": "Cerebrito (Lámparas de Gas)",
+      "GatoGrande": "Gato Grande (Especie salvaje)"
     },
     "Archetype": {
       "Key": "Arquetipo base",
@@ -324,7 +348,9 @@
       "SuddenDeathHelp": "Ganes o pierdas, cada Gatito Triste permite al enemigo imponerte un efecto distinto simultáneo.",
       "PreyToggle": "Es Presa (tira solo 1dG)",
       "RollScuffle": "Tirar Gaterío",
-      "Cancel": "Cancelar"
+      "Cancel": "Cancelar",
+      "CurseToggle": "Maldición de Culto / Tirar del mantel (forzar un 1 irrefutable)",
+      "CurseHelp": "Libro II (pág. 11) / Libro III (pág. 33): convierte un dado en un 1 que no puede repetirse con Chuches."
     },
     "DeathsDoor": {
       "Title": "Encuentro con la muerte",
@@ -353,7 +379,9 @@
       "ApplyWounds": "Aplicar heridas",
       "SuddenDeathEffects": "Muerte súbita — Efectos que inflige el enemigo por tus fallos",
       "ChooseScuffleEffect": "Si ganas el asalto, elige un efecto de Gaterío:",
-      "ChucheUsed": "Chuche gastada para repetir dado"
+      "ChucheUsed": "Chuche gastada para repetir dado",
+      "CursedBadge": "Maldición (1 forzado)",
+      "CursedDieHint": "Dado maldito (1 irrefutable; no puede repetirse con Chuches)"
     },
     "GM": {
       "Title": "Asistente del Director de Gatos",
@@ -385,7 +413,13 @@
       "AwardChucheBody": "El Director de Gatos premia el ingenio de <strong>{name}</strong> con una deliciosa Chuche.",
       "NoCats": "No hay Personajes Gato creados todavía en este mundo.",
       "ResetDone": "Sesión reiniciada para {count} gato(s): Chuches a 1 e Historias Gatunas listas.",
-      "ResetHealDone": "Nueva sesión lista para {count} gato(s): Chuches a 1 y todas las heridas curadas."
+      "ResetHealDone": "Nueva sesión lista para {count} gato(s): Chuches a 1 y todas las heridas curadas.",
+      "RollFortress": "Generar Fortaleza (La Edda de Hierro)",
+      "FortressTooltip": "Saca 4 situaciones distintas del Generador de Fortalezas de La Edda de Hierro (Libro III, págs. 67-68).",
+      "FortressPackMissing": "No se encontró la tabla del Generador de Fortalezas en el compendio Tablas de Generación.",
+      "FortressCardTitle": "Fortaleza de Midgard — La Edda de Hierro",
+      "FortressCardSubtitle": "Garras de Metal y Hueso (4 situaciones iniciales)",
+      "FortressCardFooter": "Responded las preguntas en grupo y dibujad cada situación en el mapa de la fortaleza."
     },
     "Reference": {
       "ChallengeTables": "Tablas de Desafíos",
@@ -446,7 +480,8 @@
     "Defaults": {
       "NewArchetype": "Nuevo Arquetipo",
       "NewBackground": "Nueva Historia Gatuna",
-      "NewExperience": "Nueva Experiencia"
+      "NewExperience": "Nueva Experiencia",
+      "NewGlamour": "Nuevo Glamour"
     },
     "Info": {
       "ItemAssigned": "{item} asignado a {actor}.",
@@ -457,7 +492,8 @@
       "BackgroundTitle": "Elegir Historia Gatuna (Trasfondo)",
       "FilterByArchetype": "Filtrar por Arquetipo",
       "AllArchetypes": "Todos los Arquetipos (30 historias)",
-      "NoArchetypeHint": "Elige primero un Arquetipo para asignación directa o selecciona aquí cualquier Historia Gatuna."
+      "NoArchetypeHint": "Elige primero un Arquetipo para asignación directa o selecciona aquí cualquier Historia Gatuna.",
+      "AllSettings": "Todas las ambientaciones"
     },
     "Warnings": {
       "NoChuches": "No te quedan Chuches para gastar.",
@@ -468,7 +504,248 @@
       "NoChucheExtreme": "¡Recuerda! Las Chuches no funcionan en Desafíos Extremos ni Encuentros con la muerte.",
       "NotOwner": "No tienes permisos para modificar este gato.",
       "GMOnly": "Solo el Director de Gatos puede abrir este asistente.",
-      "MoribundDeath": "¡{name} estaba Moribundo y ha sufrido daño adicional! El gato muere instantáneamente."
+      "MoribundDeath": "¡{name} estaba Moribundo y ha sufrido daño adicional! El gato muere instantáneamente.",
+      "CursedDieLocked": "Este dado ha sido forzado a 1 por una Maldición o Tirar del mantel y no puede repetirse con Chuches."
+    },
+    "Setting": {
+      "Label": "Ambientación",
+      "Nekonomicon": "El Nekonomicón (Base)",
+      "Perros": "El Libro de los Perros (Libro II)",
+      "Furia": "Los Gatos de Furia (Libro III)",
+      "Lamparas": "Lámparas de Gas y Engranajes (Libro III)",
+      "GatosGrandes": "Gatos Grandes (Libro III)",
+      "Catsby": "El Gran Catsby (Libro III)",
+      "Codigo": "El Código Catthulhu (Libro III)",
+      "Personalizado": "Personalizado"
+    },
+    "Catsby": {
+      "OwnerBroke": "Dueño sin blanca",
+      "OwnerRespected": "Dueño respetado",
+      "OwnerProminent": "Dueño destacado"
+    },
+    "ClawRules": {
+      "Title": "Las 5 Reglas de Zarpa del Director (Libro II, pág. 44)",
+      "PlanoCongeladoTitle": "1. Plano congelado",
+      "PlanoCongeladoDesc": "Cambia de foco justo cuando una escena alcance tensión o un jugador proponga algo genial.",
+      "NingunaMascotaTitle": "2. Ninguna mascota",
+      "NingunaMascotaDesc": "Nunca dejes que un PNJ robe protagonismo ni resuelva el misterio por los PG.",
+      "NingunaEscenaTitle": "3. Ninguna escena superflua",
+      "NingunaEscenaDesc": "Salta directamente a los momentos con decisiones interesantes, peligro o humor felino.",
+      "NingunMonologoTitle": "4. Ningún monólogo",
+      "NingunMonologoDesc": "Los gatos perciben emociones y acciones, no discursos: haz que los villanos actúen.",
+      "SuspenseTitle": "5. Suspense",
+      "SuspenseDesc": "Mantén siempre sonidos extraños, preguntas abiertas y amenazas acechando tras la esquina."
+    },
+    "ScuffleMatrix": {
+      "Title": "Tabla de Gateríos por Tamaño Relativo (Libro II, pág. 43)",
+      "SizeCol": "Tamaño del rival",
+      "CatVsCol": "Gato contra rival",
+      "VsCatCol": "Rival contra gato",
+      "Smaller": "Más pequeño (Presa)",
+      "CatVsSmaller": "Herir mata; Aturdir lanza por los aires; Agarrar inmoviliza.",
+      "SmallerVsCat": "Tira 1dG; rara vez causa heridas reales salvo veneno o enjambres.",
+      "Equal": "Tamaño similar (Gato)",
+      "CatVsEqual": "Todos los efectos aplican normal (Aturdir suele zanjar la pelea).",
+      "EqualVsCat": "Todos los efectos aplican normal.",
+      "Larger": "Más grande (Perro / Humano)",
+      "CatVsLarger": "Herir apenas rasguña; Aturdir frena un instante; Esquivar y Empujar brillan.",
+      "LargerVsCat": "Agarrar permite lanzar al gato el siguiente asalto; Herir es grave.",
+      "Monstrous": "Monstruoso",
+      "CatVsMonstrous": "Inmune a heridas normales y a menudo a Aturdir; requiere ingenio o Muerte Súbita.",
+      "MonstrousVsCat": "Puede afectar a varios gatos o causar Herida + Presa simultáneas."
+    },
+    "Dog": {
+      "NamePlaceholder": "Nombre del perro...",
+      "IndexCardTitle": "Ficha de Personaje Perro — El Libro de los Perros",
+      "OtherNamesPlaceholder": "Apodos, mote de la manada...",
+      "PackRole": "Rol en la manada",
+      "PackRolePlaceholder": "Alfa, explorador, vigía...",
+      "BreedPlaceholder": "Pastor alemán, beagle, mestizo...",
+      "ScroungingLabel": "Gorronear",
+      "HumanSpeech": "Habla humana (palabras clave)",
+      "HumanSpeechPlaceholder": "V-E-T-E, P-A-R-Q-U-E, buen perro, correa...",
+      "FurColorPlaceholder": "Canela, negro y fuego, manchado...",
+      "CoatType": "Tipo de pelaje",
+      "BarkVoice": "Ladrido / Voz",
+      "BarkPlaceholder": "Grave y retumbante, agudo, aullador...",
+      "Motto": "Fieles a la Gran Promesa de Chuch’Thra",
+      "Archetype": "Arquetipo Canino",
+      "PickArchetypeTitle": "Elegir Arquetipo Canino (Libro II)",
+      "DropArchetype": "Pulsa «Desde compendio» o arrastra aquí un Arquetipo Canino.",
+      "DropBackground": "Crea o arrastra un trasfondo para este perro (opcional).",
+      "Treats": "Premios / Chuches",
+      "MarkDeceased": "Fallecido",
+      "SingleLifeTooltip": "A diferencia de los gatos, los perros solo tienen una vida.",
+      "DeceasedBanner": "Este perro ha partido hacia la pradera eterna (1 sola vida).",
+      "PettingBody": "¡{name} recibe mimos, rascaditas tras las orejas y recupera 1 Premio/Chuche!",
+      "ExtremeNote": "Sin GATET ni Chuches; cada fallo causa 1 Herida. Los perros solo tienen una vida.",
+      "WorldRulesTitle": "El Mundo para un Perro (Libro II)",
+      "RuleSensesTitle": "Olfato y Oído",
+      "RuleSensesDesc": "Detectan toxinas, enfermedades, emociones humanas y presencias monstruosas (como los Miau-Go), pero temen los silbatos agudos.",
+      "RuleSpeechTitle": "Habla Humana",
+      "RuleSpeechDesc": "A diferencia de los gatos, los perros reconocen palabras clave asociadas a acciones y emociones (V-E-T-E, P-A-R-Q-U-E, correa).",
+      "RulePackTitle": "Dinámicas de Manada",
+      "RulePackDesc": "Los perros no practican la democracia: siguen al líder que combina fuerza y diplomacia dignas de confianza.",
+      "RulePromiseTitle": "La Gran Promesa",
+      "RulePromiseDesc": "Juramento entre Chuch’Thra y el Primogénito humano: lealtad eterna a cambio de nunca sustituirlos por otra mascota.",
+      "Lifestyle": {
+        "Casero": "Perro casero",
+        "CaseroHint": "Vive con su familia humana; leal guardián del hogar.",
+        "Concurso": "Perro de concurso",
+        "ConcursoHint": "Cepillado, premiado y vigilado por dueños exigentes.",
+        "Salvaje": "Perro salvaje",
+        "SalvajeHint": "Callejero o en manada libre, curtido en las calles."
+      },
+      "BreedType": {
+        "Chucho": "Chucho",
+        "ChuchoHint": "Resistente y callejero (no puede elegir el arquetipo Perrigrí).",
+        "PuraRaza": "Pura raza",
+        "PuraRazaHint": "Linaje reconocido; puede optar al arquetipo Perrigrí."
+      },
+      "Fur": {
+        "MuyCorto": "Muy corto",
+        "MuyCortoHint": "Ágil y fresco, sensible al frío.",
+        "Aspero": "Áspero",
+        "AsperoHint": "Resistente a zarzas, barro y climas duros.",
+        "MelenaTupida": "Melena tupida",
+        "MelenaTupidaHint": "Abrigo imponente contra el invierno."
+      },
+      "Scrounging": {
+        "Supervivencia": "Para sobrevivir",
+        "Diversion": "Por diversión",
+        "Capricho": "Por capricho",
+        "Glotonia": "Pura glotonería",
+        "Dignidad": "Demasiado digno"
+      }
+    },
+    "Furia": {
+      "NamePlaceholder": "Nombre del Gato de Furia...",
+      "IndexCardTitle": "Personalidad de la Corte — Los Gatos de Furia",
+      "Title": "Título cortesano",
+      "TitlePlaceholder": "Sir, Lady, Maese, Duque...",
+      "CourtLabel": "Corte",
+      "Patron": "Mecenas",
+      "HiddenIdentity": "Identidad oculta / Dominó",
+      "HiddenIdentityPlaceholder": "Disfraz o identidad secreta...",
+      "AppearanceAndAttire": "Apariencia, Alas y Atavíos",
+      "WingsLabel": "Alas",
+      "MaskAndCloak": "Máscara y Capa",
+      "MaskPlaceholder": "Máscara dorada de rapaz, capote corto carmesí...",
+      "Motto": "Estatus, estilo y audacia ante la Reina",
+      "Archetype": "Arquetipo de Furia",
+      "PickArchetypeTitle": "Elegir Arquetipo de Los Gatos de Furia",
+      "DropArchetype": "Pulsa «Desde compendio» o arrastra un Arquetipo de Furia.",
+      "Tabs": {
+        "Corte": "Corte y Porfolio",
+        "Glamour": "Glamour y Aventuras"
+      },
+      "StatusAndFame": "Estatus, Fama y Valencias de Sesión",
+      "StatusLabel": "Estatus",
+      "FameLabel": "Fama",
+      "WealthLabel": "Fortuna",
+      "Exiled": "Desterrado",
+      "PositiveValences": "Valencias {+}",
+      "NegativeValences": "Valencias {-}",
+      "SessionStreak": "Racha (sesiones)",
+      "ValenceRuleHint": "3 {+} en una sesión → Fama En alza (3 sesiones En alza = desafío para subir de Estatus). 3 {-} → Fama En declive (3 sesiones = riesgo de caída o Destierro).",
+      "FameRisingNotify": "¡{name} acumula tres valencias positivas y su fama pasa a En alza!",
+      "FameFallingNotify": "{name} acumula tres valencias negativas y su fama cae a En declive.",
+      "Portfolio": "Porfolio (Emblemas del Estatus)",
+      "Paraphernalia": "Parafernalia",
+      "ParaphernaliaPlaceholder": "Capas, máscaras, carruajes, haciendas, laboratorio...",
+      "Servants": "Sirvientes (Nulos con dominó)",
+      "ServantsPlaceholder": "Número y funciones de sirvientes...",
+      "Retinue": "Séquito",
+      "RetinuePlaceholder": "Acompañantes, aprendices, guardaespaldas...",
+      "Favors": "Favores debidos y ganados",
+      "FavorsPlaceholder": "Deudas sociales y favores con otros Nominarios...",
+      "Phylactery": "Filacteria (Changeling)",
+      "PhylacteryPlaceholder": "Recuerdo de tu mundo natal...",
+      "MilitaryCareer": "Servicio Militar (Caballeros y Oficiales)",
+      "MilitaryRank": "Rango y División",
+      "MilitaryRankPlaceholder": "Sargento de Infantería, Aviador, Capitán...",
+      "BattleExperience": "Experiencia en batalla",
+      "CharismaticWounds": "Heridas carismáticas y Trofeos",
+      "CharismaticWoundsPlaceholder": "Cicatrices heroicas, medallas, prendas ganadas en duelo...",
+      "GlamourList": "Glamour (Invocaciones, Rituales y Tomos)",
+      "StatusScaleTitle": "Escala de Estatus y Disputas (Libro III)",
+      "StatusLevelCol": "Nivel",
+      "StatusRankCol": "Estatus",
+      "StatusPortfolioCol": "Posición y Porfolio típico",
+      "DisputeRuleSummary": "Disputa de Estatus: en una tirada enfrentada entre dos gatos del mismo arquetipo, SOLO el gato de mayor Estatus cuenta como GATET.",
+      "DisputeShortHint": "En Disputas de Estatus del mismo arquetipo, el Superior es GATET.",
+      "Court": {
+        "Seelie": "Corte Seelie (Reina Gatania)",
+        "Unseelie": "Corte Unseelie (Reina Miaob)",
+        "Independiente": "Sin Corte / Desterrado"
+      },
+      "Status": {
+        "Nulo": "Nulo",
+        "NuloDesc": "Sirvientes anónimos con máscara dominó; nunca hablan en público.",
+        "Trivial": "Trivial",
+        "TrivialDesc": "Nivel inicial de los PG Nominarios; protegidos de un mecenas.",
+        "Aceptable": "Aceptable",
+        "AceptableDesc": "Personalidad asentada con aposentos propios y primeros sirvientes.",
+        "Notable": "Notable",
+        "NotableDesc": "Noble reconocido que atrae séquito propio de Triviales y Aceptables.",
+        "Grande": "Grande",
+        "GrandeDesc": "Gran señor o duque con haciendas, guardia y enorme influencia.",
+        "Alto": "Alto",
+        "AltoDesc": "Élite absoluta de la corte (solo unos ocho en todo el reino).",
+        "Supremo": "Supremo",
+        "SupremoDesc": "La Reina; inmune a ataques directos de cualquiera inferior a Grande."
+      },
+      "Fame": {
+        "EnAlza": "En alza",
+        "Estable": "Estable",
+        "EnDeclive": "En declive",
+        "Nuevo": "Nuevo (inmune a valencias)"
+      },
+      "Wealth": {
+        "Riqueza": "Rico (facilita En alza)",
+        "Normal": "Acorde al estatus",
+        "Pobreza": "Empobrecido (no puede estar En alza)"
+      },
+      "Wings": {
+        "Ninguna": "Sin alas",
+        "Emplumadas": "Alas emplumadas",
+        "Mariposa": "Alas de mariposa",
+        "Libelula": "Alas de libélula",
+        "Murcielago": "Alas de murciélago"
+      },
+      "BattleExp": {
+        "Ninguna": "Sin experiencia militar",
+        "Inferior": "Inferior",
+        "Igual": "Igual",
+        "Superior": "Superior"
+      }
+    },
+    "Glamour": {
+      "TypeLabel": "Tipo de Glamour",
+      "Difficulty": "Dificultad / Tirada",
+      "GatetArchetype": "Arquetipo GATET",
+      "Cost": "Coste / Requisitos",
+      "CostPlaceholder": "1 Chuche, Trocitos, 1 uso...",
+      "Summary": "Resumen rápido",
+      "SummaryPlaceholder": "Efecto en una línea...",
+      "RequiresTrocitos": "Requiere Trocitos del objetivo",
+      "Consumed": "Usado (Tomo consumido)",
+      "AllTypes": "Todos los tipos de Glamour",
+      "PickTitle": "Añadir Glamour desde Compendio",
+      "AddCustom": "Crear Glamour",
+      "Cast": "Lanzar",
+      "CastTooltip": "Publica el Glamour en el chat y abre el diálogo de tirada si requiere desafío.",
+      "EmptyHint": "Arrastra Invocaciones, Rituales o Tomos desde el compendio Glamour de Furia o pulsa «Desde compendio».",
+      "Type": {
+        "Invocacion": "Invocación",
+        "Ritual": "Ritual",
+        "Tomo": "Tomo ritual",
+        "Reliquia": "Reliquia / Parafernalia"
+      },
+      "Diff": {
+        "Ninguna": "Ninguna (automático)",
+        "Enfrentada": "Tirada enfrentada"
+      }
     }
   }
 }

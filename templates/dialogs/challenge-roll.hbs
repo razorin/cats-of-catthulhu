@@ -31,7 +31,13 @@
     </label>
     <p class="cat-dialog-help">{{localize "CATTHULHU.Dialog.GatetHelp"}}</p>
 
-    {{#if isCat}}
+    {{#if isFuria}}
+    <p class="cat-dialog-help is-furia-hint">
+      <i class="fas fa-crown"></i> <strong>{{furiaStatusText}}</strong> — {{localize "CATTHULHU.Furia.DisputeShortHint"}}
+    </p>
+    {{/if}}
+
+    {{#if isPlayable}}
     <div class="cat-gatet-summary">
       {{#if arquetipo}}
       <span class="cat-tag tag-gold"><i class="fas fa-paw"></i> {{arquetipo.name}}</span>
@@ -46,6 +52,15 @@
     {{/if}}
   </div>
 
+  {{!-- Maldición de Culto (Libro II) / Tirar del mantel (Libro III): fuerza un dado a 1 irrefutable --}}
+  <div class="cat-dialog-curse-box">
+    <label class="cat-check-row">
+      <input type="checkbox" name="esMaldito" />
+      <span><i class="fas fa-skull-crossbones"></i> {{localize "CATTHULHU.Dialog.CurseToggle"}}</span>
+    </label>
+    <p class="cat-dialog-help">{{localize "CATTHULHU.Dialog.CurseHelp"}}</p>
+  </div>
+
   <div class="cat-dialog-banner banner-plum" data-extreme-notice style="display:none;">
     <img src="{{icons.wound}}" alt="" class="cat-dialog-icon" />
     <div>
@@ -54,7 +69,7 @@
     </div>
   </div>
 
-  {{!-- Gloria: solo disponible en Desafíos Extremos. Un único checkbox que descuenta 1 Vida automáticamente. --}}
+  {{!-- Gloria: solo disponible en Desafíos Extremos para personajes con 7 Vidas --}}
   <div class="cat-gloria-box" data-gloria-row style="display:none;">
     {{#if puedeGastarVida}}
     <label class="cat-check-row strong">
@@ -69,7 +84,7 @@
     {{/if}}
   </div>
 
-  {{#if isCat}}
+  {{#if hasLives}}
   <p class="cat-blaze-note">
     <i class="fas fa-fire"></i> {{localize "CATTHULHU.Dialog.BlazeExplain"}}
   </p>
