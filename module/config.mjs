@@ -12,6 +12,8 @@ export const CATTHULHU = {
     experiencia: "systems/cats-of-catthulhu/assets/icons/experiencia.svg",
     dieHappy: "systems/cats-of-catthulhu/assets/dice/cat-happy.svg",
     dieSad: "systems/cats-of-catthulhu/assets/dice/cat-sad.svg",
+    dieOne: "systems/cats-of-catthulhu/assets/dice/cat-one.svg",
+    dieSix: "systems/cats-of-catthulhu/assets/dice/cat-six.svg",
     dieAuto: "systems/cats-of-catthulhu/assets/dice/cat-auto.svg",
     wound: "systems/cats-of-catthulhu/assets/icons/wound-cat.svg",
     woundEmpty: "systems/cats-of-catthulhu/assets/icons/wound-cat-empty.svg",

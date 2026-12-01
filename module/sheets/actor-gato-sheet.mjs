@@ -43,6 +43,9 @@ export class CatthulhuGatoSheet extends api.HandlebarsApplicationMixin(sheets.Ac
       openItem: this._onOpenItem,
       deleteItem: this._onDeleteItem,
       createItem: this._onCreateItem,
+      pickArchetype: this._onPickArchetype,
+      suggestBackground: this._onSuggestBackground,
+      pickBackground: this._onPickBackground,
       reviveCat: this._onReviveCat,
     },
   };
@@ -408,6 +411,222 @@ export class CatthulhuGatoSheet extends api.HandlebarsApplicationMixin(sheets.Ac
       },
     ]);
     created?.sheet?.render({ force: true });
+  }
+
+  /** Sustituye un ítem único (Arquetipo o Trasfondo) en el Actor a partir de un documento del compendio. */
+  async _assignUniqueCompendiumItem(itemDoc) {
+    const existing = this.actor.items.filter((i) => i.type === itemDoc.type);
+    if (existing.length > 0) {
+      await this.actor.deleteEmbeddedDocuments(
+        "Item",
+        existing.map((i) => i.id)
+      );
+    }
+    const itemData = itemDoc.toObject();
+    if (itemDoc.type === "trasfondo") {
+      itemData.system.usadoSesion = false;
+    }
+    await this.actor.createEmbeddedDocuments("Item", [itemData]);
+    ui.notifications?.info(
+      game.i18n.format("CATTHULHU.Info.ItemAssigned", {
+        item: itemDoc.name,
+        actor: this.actor.name,
+      })
+    );
+  }
+
+  static _archetypeNameFromActor(actor) {
+    const arch = actor.arquetipo;
+    if (!arch) return null;
+    const map = {
+      bipedologo: "Bipedólogo",
+      gatillo: "Gatillo",
+      gatobata: "Gatóbata",
+      mimiado: "Mimiado",
+      profetaTigre: "Profeta Tigre",
+    };
+    return map[arch.system?.clave] ?? arch.name;
+  }
+
+  static async _onPickArchetype() {
+    const pack = game.packs.get(`${CATTHULHU.SYSTEM_ID}.arquetipos`);
+    if (!pack) return;
+    const docs = await pack.getDocuments();
+    docs.sort((a, b) => a.name.localeCompare(b.name));
+
+    const currentName = this.actor.arquetipo?.name ?? "";
+    const rows = docs
+      .map(
+        (d) => `
+        <button type="button" class="cat-picker-row ${d.name === currentName ? "is-selected" : ""}" data-pick-id="${d.id}">
+          <img src="${d.img}" alt="" />
+          <div class="cat-picker-info">
+            <strong>${d.name}${d.system.apodo ? ` <em>(${d.system.apodo})</em>` : ""}</strong>
+            <span>${d.system.siempre ?? ""}</span>
+          </div>
+        </button>`
+      )
+      .join("");
+
+    const { DialogV2 } = foundry.applications.api;
+    await DialogV2.wait({
+      window: {
+        title: game.i18n.localize("CATTHULHU.Picker.ArchetypeTitle"),
+        icon: "fas fa-paw",
+      },
+      classes: ["catthulhu", "catthulhu-dialog"],
+      content: `<div class="cat-picker-list">${rows}</div>`,
+      render: (_event, dialog) => {
+        dialog.element.querySelectorAll("[data-pick-id]").forEach((btn) => {
+          btn.addEventListener("click", async () => {
+            const chosen = docs.find((d) => d.id === btn.dataset.pickId);
+            if (chosen) await this._assignUniqueCompendiumItem(chosen);
+            dialog.close();
+          });
+        });
+      },
+      buttons: [
+        {
+          action: "cancel",
+          label: game.i18n.localize("CATTHULHU.Dialog.Cancel"),
+          icon: "fas fa-times",
+        },
+      ],
+    });
+  }
+
+  static async _onSuggestBackground() {
+    const pack = game.packs.get(`${CATTHULHU.SYSTEM_ID}.historias-gatunas`);
+    if (!pack) return;
+    const docs = await pack.getDocuments();
+
+    const archName = CatthulhuGatoSheet._archetypeNameFromActor(this.actor);
+    const estilo = this.actor.system.estiloVida;
+    const linaje = this.actor.system.tipoRaza;
+
+    const exact = archName
+      ? docs.find(
+          (d) =>
+            d.system.arquetipoSugerido === archName &&
+            d.system.estiloVida === estilo &&
+            d.system.tipoRaza === linaje
+        )
+      : null;
+
+    if (exact) {
+      await this._assignUniqueCompendiumItem(exact);
+      return;
+    }
+
+    if (!archName) {
+      ui.notifications?.info(game.i18n.localize("CATTHULHU.Picker.NoArchetypeHint"));
+    }
+    await CatthulhuGatoSheet._onPickBackground.call(this);
+  }
+
+  static async _onPickBackground() {
+    const pack = game.packs.get(`${CATTHULHU.SYSTEM_ID}.historias-gatunas`);
+    if (!pack) return;
+    const docs = await pack.getDocuments();
+
+    const archName = CatthulhuGatoSheet._archetypeNameFromActor(this.actor);
+    const estilo = this.actor.system.estiloVida;
+    const linaje = this.actor.system.tipoRaza;
+
+    const estiloLabels = {
+      salvaje: game.i18n.localize("CATTHULHU.Lifestyle.Salvaje"),
+      casero: game.i18n.localize("CATTHULHU.Lifestyle.Casero"),
+      concurso: game.i18n.localize("CATTHULHU.Lifestyle.Concurso"),
+    };
+    const linajeLabels = {
+      mestizo: game.i18n.localize("CATTHULHU.BreedType.Mestizo"),
+      puraRaza: game.i18n.localize("CATTHULHU.BreedType.PuraRaza"),
+    };
+
+    const scoreDoc = (d) => {
+      let s = 0;
+      if (archName && d.system.arquetipoSugerido === archName) s += 4;
+      if (d.system.estiloVida === estilo) s += 2;
+      if (d.system.tipoRaza === linaje) s += 1;
+      return s;
+    };
+
+    const sorted = [...docs].sort((a, b) => {
+      const diff = scoreDoc(b) - scoreDoc(a);
+      return diff !== 0 ? diff : a.name.localeCompare(b.name);
+    });
+
+    const archList = ["", "Bipedólogo", "Gatillo", "Gatóbata", "Mimiado", "Profeta Tigre"];
+    const filterOptions = archList
+      .map(
+        (a) =>
+          `<option value="${a}" ${a === (archName ?? "") ? "selected" : ""}>${
+            a || game.i18n.localize("CATTHULHU.Picker.AllArchetypes")
+          }</option>`
+      )
+      .join("");
+
+    const rows = sorted
+      .map((d) => {
+        const isExact =
+          archName &&
+          d.system.arquetipoSugerido === archName &&
+          d.system.estiloVida === estilo &&
+          d.system.tipoRaza === linaje;
+        const meta = `${d.system.arquetipoSugerido || "—"} · ${estiloLabels[d.system.estiloVida] ?? ""} · ${linajeLabels[d.system.tipoRaza] ?? ""}`;
+        return `
+        <button type="button" class="cat-picker-row ${isExact ? "is-exact" : ""}" data-pick-id="${d.id}" data-arch="${d.system.arquetipoSugerido ?? ""}">
+          <img src="${d.img}" alt="" />
+          <div class="cat-picker-info">
+            <strong>${isExact ? "★ " : ""}${d.name}</strong>
+            <span>${meta}</span>
+          </div>
+        </button>`;
+      })
+      .join("");
+
+    const { DialogV2 } = foundry.applications.api;
+    await DialogV2.wait({
+      window: {
+        title: game.i18n.localize("CATTHULHU.Picker.BackgroundTitle"),
+        icon: "fas fa-scroll",
+      },
+      classes: ["catthulhu", "catthulhu-dialog"],
+      content: `
+        <div class="cat-picker-filter">
+          <label>${game.i18n.localize("CATTHULHU.Picker.FilterByArchetype")}</label>
+          <select data-arch-filter>${filterOptions}</select>
+        </div>
+        <div class="cat-picker-list">${rows}</div>
+      `,
+      render: (_event, dialog) => {
+        const el = dialog.element;
+        const select = el.querySelector("[data-arch-filter]");
+        const applyFilter = () => {
+          const val = select?.value ?? "";
+          el.querySelectorAll("[data-pick-id]").forEach((btn) => {
+            btn.style.display = !val || btn.dataset.arch === val ? "flex" : "none";
+          });
+        };
+        select?.addEventListener("change", applyFilter);
+        applyFilter();
+
+        el.querySelectorAll("[data-pick-id]").forEach((btn) => {
+          btn.addEventListener("click", async () => {
+            const chosen = docs.find((d) => d.id === btn.dataset.pickId);
+            if (chosen) await this._assignUniqueCompendiumItem(chosen);
+            dialog.close();
+          });
+        });
+      },
+      buttons: [
+        {
+          action: "cancel",
+          label: game.i18n.localize("CATTHULHU.Dialog.Cancel"),
+          icon: "fas fa-times",
+        },
+      ],
+    });
   }
 
   static async _onReviveCat() {

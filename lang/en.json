@@ -56,6 +56,11 @@
       "NoExperiences": "No Experiences yet. Drag from the compendium or create one after your first adventure.",
       "DropArchetype": "Drag an Archetype here from the compendium (Catcrobat, Puss, Scrapper, Tigerdreamer, Twofootologist) or create a custom one.",
       "DropBackground": "Drag a Cat History here from the compendium (30 official stories) or craft your own.",
+      "FromCompendium": "Pick",
+      "PickArchetypeTooltip": "Pick one of the 5 official Roles from the compendium",
+      "AutoBackground": "Auto-match",
+      "SuggestBackgroundTooltip": "Automatically assigns the Cat History matching your Role, Lifestyle, and Pedigree from the compendium",
+      "PickBackgroundTooltip": "Browse all 30 Cat Histories from the compendium filtered by Role",
       "CreateCustom": "Create custom",
       "EditItem": "Edit",
       "RemoveItem": "Remove",
@@ -304,6 +309,10 @@
       "ExtremeWarningBody": "No automatic success and Treats cannot be spent. Each Sad Cat inflicts 1 injury (or equivalent harm at GM's discretion).",
       "GloriaToggle": "GLORY! (Glorious Try: roll 3dC by spending 1 Life)",
       "GloriaSpendLife": "Automatically spend 1 Life from the sheet",
+      "GloriaSingleToggle": "GLORY! Automatically spend 1 Life to roll 3dC",
+      "GloriaSingleHelp": "Extreme Challenges only (RCFJ). Adds a 3rd Cat Die; each failure still inflicts 1 injury.",
+      "GloriaLastLifeWarning": "You are on your 7th and final life: you cannot spend lives on Glory (you may still roll 2dC Extreme or go out in a Blaze of Glory).",
+      "BlazeExplain": "Blaze of Glory (any challenge): sacrifice ALL remaining lives for an automatic spectacular success (Midnight), dying heroically on the spot.",
       "WoundReminder": "Injury reminder",
       "RollCatDice": "Roll Cat Dice",
       "BlazeOfGlory": "Blaze of Glory",
@@ -322,6 +331,7 @@
       "Desc": "Sacrifice 1 irreplaceable life and roll 3dC (no Treats). 3 successes: unscathed · 2 successes: escapes with 1 injury · 0–1 successes: dies.",
       "Placeholder": "Fall from the bell tower, jaws of a shoggoth...",
       "SpendLife": "Spend 1 Life automatically ({vidas} remaining)",
+      "AutoSpendNotice": "Rolling automatically spends 1 Life (moving to life #{nextOrdinal}; {vidas} remaining).",
       "RollButton": "Cheat Death (3dC)"
     },
     "Blaze": {
@@ -442,10 +452,19 @@
       "ItemAssigned": "{item} assigned to {actor}.",
       "WoundsApplied": "{name} takes {count} injury(ies)."
     },
+    "Picker": {
+      "ArchetypeTitle": "Pick a Role from the Compendium",
+      "BackgroundTitle": "Pick a Cat History (Background)",
+      "FilterByArchetype": "Filter by Role",
+      "AllArchetypes": "All Roles (30 histories)",
+      "NoArchetypeHint": "Pick a Role first for instant auto-matching, or choose any Cat History below."
+    },
     "Warnings": {
       "NoChuches": "You have no Treats left to spend.",
       "MaxChuches": "A cat cannot hold more than three Treats at once.",
       "NoLives": "This cat has spent all of its lives.",
+      "CatDeceased": "This cat has spent all its lives and hunts alongside Fftar-Axlan. Restore a life to roll again.",
+      "LastLifeCannotSpend": "You are on your 7th and final life: you cannot spend a life on Glory, healing, or Death's Door (only Blaze of Glory remains).",
       "NoChucheExtreme": "Remember! Treats cannot be used on Extreme Challenges or Death's Door.",
       "NotOwner": "You do not have permission to edit this cat.",
       "GMOnly": "Only the Cat Herder (GM) can open this assistant.",

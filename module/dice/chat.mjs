@@ -12,6 +12,8 @@ export class CatthulhuChat {
 
     const diceDisplay = evaluation.dice.map((d) => {
       let img = d.isHappy ? CATTHULHU.ICONS.dieHappy : CATTHULHU.ICONS.dieSad;
+      if (d.value === 1) img = CATTHULHU.ICONS.dieOne;
+      else if (d.value === 6) img = CATTHULHU.ICONS.dieSix;
       if (d.autoUpgraded) img = CATTHULHU.ICONS.dieAuto;
       return {
         ...d,

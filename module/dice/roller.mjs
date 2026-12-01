@@ -23,6 +23,11 @@ export class CatthulhuRoller {
     secret = false,
     gastarVidaAuto = false,
   } = {}) {
+    if (actor?.type === "gato" && actor.system.sinVidas) {
+      ui.notifications?.warn(game.i18n.localize("CATTHULHU.Warnings.CatDeceased"));
+      return null;
+    }
+
     const esNoGato = actor?.type === "criatura" && actor.system.usaLogicaInvertida;
     const ruleDoubles = getSetting("ruleDoubles", true);
     const ruleSilence = getSetting("ruleSilence", true);
@@ -136,6 +141,10 @@ export class CatthulhuRoller {
    */
   static async blazeOfGlory(actor, motivo = "") {
     if (!actor || actor.type !== "gato") return null;
+    if (actor.system.sinVidas) {
+      ui.notifications?.warn(game.i18n.localize("CATTHULHU.Warnings.CatDeceased"));
+      return null;
+    }
     await actor.activarDestelloGloria();
     return CatthulhuChat.postBlazeOfGloryCard({ actor, motivo });
   }

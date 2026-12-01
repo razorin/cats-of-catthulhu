@@ -102,6 +102,9 @@
         <div class="cat-panel-head">
           <h3><img src="{{icons.paw}}" alt="" class="cat-inline-icon" /> {{localize "CATTHULHU.Sheet.Archetype"}}</h3>
           <div class="cat-panel-tools">
+            <button type="button" class="cat-btn-mini" data-action="pickArchetype" data-tooltip="{{localize 'CATTHULHU.Sheet.PickArchetypeTooltip'}}">
+              <i class="fas fa-book-open"></i> {{localize "CATTHULHU.Sheet.FromCompendium"}}
+            </button>
             {{#if arquetipo}}
             <button type="button" class="cat-icon-btn" data-action="postItemToChat" data-item-id="{{arquetipo.id}}" data-tooltip="{{localize 'CATTHULHU.Sheet.SendToChat'}}">
               <i class="fas fa-comment-alt"></i>
@@ -174,6 +177,12 @@
         <div class="cat-panel-head">
           <h3><i class="fas fa-scroll"></i> {{localize "CATTHULHU.Sheet.Background"}}</h3>
           <div class="cat-panel-tools">
+            <button type="button" class="cat-btn-mini" data-action="suggestBackground" data-tooltip="{{localize 'CATTHULHU.Sheet.SuggestBackgroundTooltip'}}">
+              <i class="fas fa-magic"></i> {{localize "CATTHULHU.Sheet.AutoBackground"}}
+            </button>
+            <button type="button" class="cat-icon-btn" data-action="pickBackground" data-tooltip="{{localize 'CATTHULHU.Sheet.PickBackgroundTooltip'}}">
+              <i class="fas fa-book-open"></i>
+            </button>
             {{#if trasfondo}}
             <button
               type="button"
@@ -194,8 +203,8 @@
               <i class="fas fa-trash"></i>
             </button>
             {{else}}
-            <button type="button" class="cat-btn-mini" data-action="createItem" data-type="trasfondo">
-              <i class="fas fa-plus"></i> {{localize "CATTHULHU.Sheet.CreateCustom"}}
+            <button type="button" class="cat-icon-btn" data-action="createItem" data-type="trasfondo" data-tooltip="{{localize 'CATTHULHU.Sheet.CreateCustom'}}">
+              <i class="fas fa-plus"></i>
             </button>
             {{/if}}
           </div>

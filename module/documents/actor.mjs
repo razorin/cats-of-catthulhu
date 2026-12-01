@@ -82,12 +82,19 @@ export class CatthulhuActor extends Actor {
     return true;
   }
 
-  /** Gasta una de las 7 vidas irremplazables. */
-  async gastarVida(cantidad = 1) {
+  /**
+   * Gasta una de las 7 vidas irremplazables (1.ª a 6.ª -> máximo hasta quedar en la 7.ª y última).
+   * La 7.ª vida es la última; sacrificarla definitivamente corresponde al Destello de Gloria.
+   */
+  async gastarVida(cantidad = 1, { permitirUltima = false } = {}) {
     if (this.type !== "gato") return false;
     const actual = this.system.vidas.value;
-    if (actual <= 0) {
-      ui.notifications?.warn(game.i18n.localize("CATTHULHU.Warnings.NoLives"));
+    if (actual <= 0 || this.system.sinVidas) {
+      ui.notifications?.warn(game.i18n.localize("CATTHULHU.Warnings.CatDeceased"));
+      return false;
+    }
+    if (!permitirUltima && actual <= 1) {
+      ui.notifications?.warn(game.i18n.localize("CATTHULHU.Warnings.LastLifeCannotSpend"));
       return false;
     }
     const nueva = Math.max(0, actual - cantidad);

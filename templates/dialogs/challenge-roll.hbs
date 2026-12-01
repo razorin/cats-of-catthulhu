@@ -54,14 +54,24 @@
     </div>
   </div>
 
+  {{!-- Gloria: solo disponible en Desafíos Extremos. Un único checkbox que descuenta 1 Vida automáticamente. --}}
   <div class="cat-gloria-box" data-gloria-row style="display:none;">
+    {{#if puedeGastarVida}}
     <label class="cat-check-row strong">
       <input type="checkbox" name="esGloria" />
-      <span>{{localize "CATTHULHU.Dialog.GloriaToggle"}}</span>
+      <span>{{localize "CATTHULHU.Dialog.GloriaSingleToggle"}} ({{vidasRestantes}}/7)</span>
     </label>
-    <label class="cat-check-row sub">
-      <input type="checkbox" name="gastarVidaAuto" checked />
-      <span>{{localize "CATTHULHU.Dialog.GloriaSpendLife"}} ({{vidasRestantes}}/7)</span>
-    </label>
+    <p class="cat-dialog-help">{{localize "CATTHULHU.Dialog.GloriaSingleHelp"}}</p>
+    {{else}}
+    <p class="cat-dialog-help is-warning">
+      <i class="fas fa-exclamation-triangle"></i> {{localize "CATTHULHU.Dialog.GloriaLastLifeWarning"}}
+    </p>
+    {{/if}}
   </div>
+
+  {{#if isCat}}
+  <p class="cat-blaze-note">
+    <i class="fas fa-fire"></i> {{localize "CATTHULHU.Dialog.BlazeExplain"}}
+  </p>
+  {{/if}}
 </form>

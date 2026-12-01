@@ -9,14 +9,28 @@ const { renderTemplate } = foundry.applications.handlebars;
  */
 export class CatthulhuDialogs {
   /**
+   * Comprueba si un Personaje Gato está fallecido / sin vidas y avisa antes de abrir cualquier diálogo.
+   */
+  static _checkCatAlive(actor) {
+    if (actor?.type === "gato" && actor.system.sinVidas) {
+      ui.notifications?.warn(game.i18n.localize("CATTHULHU.Warnings.CatDeceased"));
+      return false;
+    }
+    return true;
+  }
+
+  /**
    * Diálogo de Desafío para un Personaje Gato (Fácil, Normal, Difícil, Extremo + GATET + Gloria + Destello).
    */
   static async openChallengeDialog(actor, { defaultDifficulty = "normal" } = {}) {
+    if (!this._checkCatAlive(actor)) return null;
+
     const isCat = actor?.type === "gato";
     const arquetipo = isCat ? actor.arquetipo : null;
     const trasfondo = isCat ? actor.trasfondo : null;
     const experiencias = isCat ? actor.experiencias : [];
     const woundLevel = isCat ? actor.system.heridas.value : 0;
+    const vidasRestantes = isCat ? actor.system.vidas.value : 0;
 
     const content = await renderTemplate(
       "systems/cats-of-catthulhu/templates/dialogs/challenge-roll.hbs",
@@ -27,7 +41,8 @@ export class CatthulhuDialogs {
         arquetipo,
         trasfondo,
         experiencias,
-        vidasRestantes: isCat ? actor.system.vidas.value : 0,
+        vidasRestantes,
+        puedeGastarVida: vidasRestantes > 1,
         chuchesRestantes: isCat ? actor.system.chuches.value : 0,
         woundNotice:
           woundLevel > 0
@@ -82,7 +97,6 @@ export class CatthulhuDialogs {
             const dificultad = String(fd.get("dificultad") || "normal");
             const esGatet = fd.get("esGatet") === "on";
             const esGloria = dificultad === "extremo" && fd.get("esGloria") === "on";
-            const gastarVidaAuto = esGloria && fd.get("gastarVidaAuto") === "on";
 
             return CatthulhuRoller.roll({
               actor,
@@ -90,7 +104,7 @@ export class CatthulhuDialogs {
               dificultad,
               esGatet,
               esGloria,
-              gastarVidaAuto,
+              gastarVidaAuto: esGloria,
             });
           },
         },
@@ -125,6 +139,8 @@ export class CatthulhuDialogs {
    * Diálogo de Gaterío (Pelea) válido para Gatos y Criaturas/No-Gatos.
    */
   static async openScuffleDialog(actor) {
+    if (!this._checkCatAlive(actor)) return null;
+
     const isCat = actor?.type === "gato";
     const isCreature = actor?.type === "criatura";
     const defaultGatet = isCat
@@ -187,11 +203,18 @@ export class CatthulhuDialogs {
   }
 
   /**
-   * Diálogo de Encuentro con la Muerte (gasta 1 vida y tira 3dG).
+   * Diálogo de Encuentro con la Muerte (gasta automáticamente 1 vida y tira 3dG).
    */
   static async openDeathsDoorDialog(actor) {
     if (!actor || actor.type !== "gato") return null;
+    if (!this._checkCatAlive(actor)) return null;
 
+    if (actor.system.vidas.value <= 1) {
+      ui.notifications?.warn(game.i18n.localize("CATTHULHU.Warnings.LastLifeCannotSpend"));
+      return null;
+    }
+
+    const nextOrdinal = Math.min(7, actor.system.vidaOrdinal + 1);
     const content = `
       <form class="catthulhu-dialog-form">
         <div class="cat-dialog-banner banner-plum">
@@ -201,10 +224,12 @@ export class CatthulhuDialogs {
             <p>${game.i18n.localize("CATTHULHU.DeathsDoor.Desc")}</p>
           </div>
         </div>
-        <label class="cat-check-row strong">
-          <input type="checkbox" name="gastarVidaAuto" checked />
-          <span>${game.i18n.format("CATTHULHU.DeathsDoor.SpendLife", { vidas: actor.system.vidas.value })}</span>
-        </label>
+        <p class="cat-dialog-help is-warning">
+          <i class="fas fa-eye"></i> ${game.i18n.format("CATTHULHU.DeathsDoor.AutoSpendNotice", {
+            nextOrdinal,
+            vidas: actor.system.vidas.value - 1,
+          })}
+        </p>
       </form>
     `;
 
@@ -221,13 +246,11 @@ export class CatthulhuDialogs {
           label: game.i18n.localize("CATTHULHU.DeathsDoor.RollButton"),
           icon: "fas fa-dice",
           default: true,
-          callback: async (_event, _button, dialog) => {
-            const form = dialog.element.querySelector("form");
-            const fd = new FormData(form);
+          callback: async () => {
             return CatthulhuRoller.roll({
               actor,
               mode: "muerte",
-              gastarVidaAuto: fd.get("gastarVidaAuto") === "on",
+              gastarVidaAuto: true,
             });
           },
         },

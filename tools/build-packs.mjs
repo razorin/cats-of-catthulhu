@@ -48,13 +48,42 @@ async function openFreshPack(packName) {
   return db;
 }
 
-async function buildItemPack(packName) {
+const HISTORIAS_FOLDERS = {
+  "Bipedólogo": { _id: "catFoldArch00001", name: "Bipedólogo", color: "#1d5c64", sort: 100000 },
+  "Gatillo": { _id: "catFoldArch00002", name: "Gatillo", color: "#6c2848", sort: 200000 },
+  "Gatóbata": { _id: "catFoldArch00003", name: "Gatóbata", color: "#1b6b63", sort: 300000 },
+  "Mimiado": { _id: "catFoldArch00004", name: "Mimiado", color: "#7d3559", sort: 400000 },
+  "Profeta Tigre": { _id: "catFoldArch00005", name: "Profeta Tigre", color: "#5c5a1f", sort: 500000 },
+};
+
+async function buildItemPack(packName, { groupByArchetype = false } = {}) {
   const db = await openFreshPack(packName);
   if (!db) return;
   try {
     const entries = JSON.parse(await fs.readFile(path.join(SRC_DIR, `${packName}.json`), "utf8"));
     const batch = db.batch();
+
+    if (groupByArchetype) {
+      for (const folderMeta of Object.values(HISTORIAS_FOLDERS)) {
+        const folderDoc = {
+          _id: folderMeta._id,
+          name: folderMeta.name,
+          type: "Item",
+          folder: null,
+          sorting: "a",
+          sort: folderMeta.sort,
+          color: folderMeta.color,
+          flags: {},
+          _stats: makeStats(),
+        };
+        batch.put(`!folders!${folderDoc._id}`, folderDoc);
+      }
+    }
+
     entries.forEach((entry, idx) => {
+      const folderId = groupByArchetype
+        ? (HISTORIAS_FOLDERS[entry.system?.arquetipoSugerido]?._id ?? null)
+        : null;
       const doc = {
         _id: entry._id,
         name: entry.name,
@@ -62,7 +91,7 @@ async function buildItemPack(packName) {
         img: entry.img,
         system: entry.system,
         effects: [],
-        folder: null,
+        folder: folderId,
         sort: (idx + 1) * 100000,
         ownership: { default: 0 },
         flags: {},
@@ -71,7 +100,10 @@ async function buildItemPack(packName) {
       batch.put(`!items!${doc._id}`, doc);
     });
     await batch.write();
-    console.log(`Compilado pack Item "${packName}": ${entries.length} documentos`);
+    console.log(
+      `Compilado pack Item "${packName}": ${entries.length} documentos` +
+        (groupByArchetype ? ` (en ${Object.keys(HISTORIAS_FOLDERS).length} carpetas por Arquetipo)` : "")
+    );
   } finally {
     await db.close();
   }
@@ -197,7 +229,7 @@ async function buildMacroPack(packName) {
 }
 
 await buildItemPack("arquetipos");
-await buildItemPack("historias-gatunas");
+await buildItemPack("historias-gatunas", { groupByArchetype: true });
 await buildItemPack("experiencias");
 await buildJournalPack("reglas-nekonomicon");
 await buildActorPack("criaturas");

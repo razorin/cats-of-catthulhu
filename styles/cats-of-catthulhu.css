@@ -301,6 +301,13 @@
   filter: brightness(1.1);
 }
 
+.cat-btn:disabled {
+  opacity: 0.38;
+  cursor: not-allowed;
+  transform: none;
+  filter: grayscale(0.5);
+}
+
 .cat-btn-die {
   width: 18px;
   height: 18px;
@@ -1997,4 +2004,114 @@
   font-style: italic;
   font-size: 12px;
   color: var(--cat-gold);
+}
+
+/* ============================================================
+   SELECTORES DE COMPENDIO Y AVISOS DE GLORIA / DESTELLO
+   ============================================================ */
+
+.cat-dialog-help.is-warning {
+  color: #f6b2c6;
+  font-weight: 600;
+}
+
+.cat-blaze-note {
+  margin: 0;
+  padding: 6px 9px;
+  border-radius: 5px;
+  background: rgba(89, 35, 61, 0.28);
+  border-left: 3px solid var(--cat-plum-rose);
+  color: #e8c7d4;
+  font-size: 12px;
+  line-height: 1.3;
+}
+
+.cat-picker-filter {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  margin-bottom: 8px;
+}
+
+.cat-picker-filter label {
+  font-family: var(--cat-font-display);
+  font-size: 11.5px;
+  color: var(--cat-gold);
+  white-space: nowrap;
+}
+
+.cat-picker-filter select {
+  flex: 1;
+}
+
+.cat-picker-list {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  max-height: 360px;
+  overflow-y: auto;
+  padding-right: 4px;
+}
+
+.cat-picker-row {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  width: 100%;
+  text-align: left;
+  padding: 7px 9px;
+  border-radius: 6px;
+  background: rgba(12, 22, 25, 0.88);
+  border: 1px solid rgba(78, 184, 174, 0.26);
+  color: var(--cat-text);
+  cursor: pointer;
+  transition: border-color 0.14s ease, background 0.14s ease;
+}
+
+.cat-picker-row:hover {
+  border-color: var(--cat-gold);
+  background: rgba(24, 66, 72, 0.65);
+}
+
+.cat-picker-row.is-exact,
+.cat-picker-row.is-selected {
+  border-color: var(--cat-gold);
+  background: linear-gradient(135deg, rgba(28, 86, 92, 0.72), rgba(15, 28, 32, 0.94));
+}
+
+.cat-picker-row img {
+  width: 34px;
+  height: 34px;
+  border-radius: 5px;
+  border: 1px solid var(--cat-border-gold);
+  object-fit: contain;
+  background: #0a1012;
+  flex-shrink: 0;
+}
+
+.cat-picker-info {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  min-width: 0;
+}
+
+.cat-picker-info strong {
+  font-family: var(--cat-font-display);
+  font-size: 13px;
+  color: var(--cat-gold-bright);
+}
+
+.cat-picker-info strong em {
+  font-family: var(--cat-font-body);
+  font-style: italic;
+  color: var(--cat-teal);
+  font-weight: 400;
+}
+
+.cat-picker-info span {
+  font-size: 12px;
+  color: var(--cat-text-muted);
+  line-height: 1.25;
 }

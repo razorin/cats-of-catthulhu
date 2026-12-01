@@ -56,6 +56,11 @@
       "NoExperiences": "Aún no tiene Experiencias. Arrastra desde el compendio o crea una nueva tras vuestra primera aventura.",
       "DropArchetype": "Arrastra aquí un Arquetipo del compendio (Gatóbata, Mimiado, Gatillo, Profeta Tigre o Bipedólogo) o crea uno personalizado.",
       "DropBackground": "Arrastra aquí una Historia Gatuna del compendio (30 historias oficiales) o crea la tuya propia.",
+      "FromCompendium": "Elegir",
+      "PickArchetypeTooltip": "Elegir uno de los 5 Arquetipos oficiales del compendio",
+      "AutoBackground": "Asignar sugerida",
+      "SuggestBackgroundTooltip": "Asigna automáticamente del compendio la Historia Gatuna que corresponde a tu Arquetipo, Estilo de vida y Linaje",
+      "PickBackgroundTooltip": "Explorar las 30 Historias Gatunas del compendio filtradas por Arquetipo",
       "CreateCustom": "Crear propio",
       "EditItem": "Editar",
       "RemoveItem": "Quitar",
@@ -304,6 +309,10 @@
       "ExtremeWarningBody": "No cuenta con éxito automático ni permite usar Chuches. Cada Gatito Triste provoca 1 herida (o daño equivalente a criterio del DG).",
       "GloriaToggle": "¡GLORIA! (Intento glorioso: tira 3dG gastando 1 Vida)",
       "GloriaSpendLife": "Descontar 1 Vida automáticamente de la ficha",
+      "GloriaSingleToggle": "¡GLORIA! Descuenta 1 Vida automáticamente para tirar 3dG",
+      "GloriaSingleHelp": "Solo en Desafíos Extremos (GATET). Añade un 3.º Dado de Gato; cada fallo sigue provocando 1 herida.",
+      "GloriaLastLifeWarning": "Estás en tu 7.ª y última vida: ya no puedes gastar vidas en Gloria (puedes tirar Extremo con 2dG o sacrificarte en un Destello de Gloria).",
+      "BlazeExplain": "Destello de Gloria (cualquier desafío): sacrifica TODAS tus vidas restantes para lograr un éxito espectacular automático (Medianoche) muriendo heroicamente en el acto.",
       "WoundReminder": "Recordatorio de herida",
       "RollCatDice": "Tirar Dados de Gato",
       "BlazeOfGlory": "Destello de Gloria",
@@ -322,6 +331,7 @@
       "Desc": "Sacrifica 1 de las siete vidas irremplazables y tira 3dG (sin Chuches). 3 éxitos: ileso · 2 éxitos: escapa con 1 herida · 0–1 éxitos: muere.",
       "Placeholder": "Caída desde el campanario, fauces de un chuchgoth...",
       "SpendLife": "Tachar 1 Vida automáticamente ({vidas} restantes)",
+      "AutoSpendNotice": "Al lanzar la tirada se descontará automáticamente 1 Vida (pasarás a tu {nextOrdinal}.ª vida; te quedarán {vidas} vidas).",
       "RollButton": "Tentar a la muerte (3dG)"
     },
     "Blaze": {
@@ -442,10 +452,19 @@
       "ItemAssigned": "{item} asignado a {actor}.",
       "WoundsApplied": "{name} recibe {count} herida(s)."
     },
+    "Picker": {
+      "ArchetypeTitle": "Elegir Arquetipo del compendio",
+      "BackgroundTitle": "Elegir Historia Gatuna (Trasfondo)",
+      "FilterByArchetype": "Filtrar por Arquetipo",
+      "AllArchetypes": "Todos los Arquetipos (30 historias)",
+      "NoArchetypeHint": "Elige primero un Arquetipo para asignación directa o selecciona aquí cualquier Historia Gatuna."
+    },
     "Warnings": {
       "NoChuches": "No te quedan Chuches para gastar.",
       "MaxChuches": "Un gato no puede tener más de tres Chuches a la vez.",
       "NoLives": "Este gato ya ha agotado todas sus vidas.",
+      "CatDeceased": "Este gato ha agotado todas sus vidas y caza junto a Fftar-Axlan. Restaura una vida si deseas volver a tirar.",
+      "LastLifeCannotSpend": "Estás en tu 7.ª y última vida: no puedes gastar una vida en Gloria, curación ni Encuentro con la muerte (solo queda el Destello de Gloria).",
       "NoChucheExtreme": "¡Recuerda! Las Chuches no funcionan en Desafíos Extremos ni Encuentros con la muerte.",
       "NotOwner": "No tienes permisos para modificar este gato.",
       "GMOnly": "Solo el Director de Gatos puede abrir este asistente.",
